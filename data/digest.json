@@ -1,9 +1,31 @@
 {
-  "updated": "2026-12-12T02:16:38.922244+00:00",
+  "updated": "2026-12-12T16:39:03.909640+00:00",
   "news_window_hours": 72,
   "hook": "",
   "hook_for": "",
   "top5": [
+    {
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "desc": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "publication": "Wired",
+      "date": "2026-12-12T10:30:00+00:00",
+      "cat": "Model Releases",
+      "score": 33.0,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "desc": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "publication": "Wired",
+      "date": "2026-12-12T13:00:00+00:00",
+      "cat": "AI Security",
+      "score": 28.4,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "Maryland unemployment portal taken offline in response to cybersecurity incident",
       "desc": "Maryland's unemployment portal was temporarily taken offline in response to a cybersecurity incident affecting more than a dozen unemployment systems across the country, according to state officials.",
@@ -11,19 +33,8 @@
       "publication": "CBS News",
       "date": "2026-12-10T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 27.8,
+      "score": 25.4,
       "sources": 2,
-      "angle": ""
-    },
-    {
-      "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
-      "desc": "As AI-powered hacks run roughshod, experts pointed to years of technical debt while Democrats decried the Trump administration’s pullback on AI safety and workforce purges.",
-      "link": "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/",
-      "publication": "CyberScoop",
-      "date": "2026-12-10T22:56:15+00:00",
-      "cat": "AI Security",
-      "score": 27.4,
-      "sources": 1,
       "angle": ""
     },
     {
@@ -33,97 +44,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-11T20:57:05+00:00",
       "cat": "AI Policy",
-      "score": 26.1,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-      "desc": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
-      "link": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-      "publication": "Wired",
-      "date": "2026-12-09T19:45:00+00:00",
-      "cat": "Industry",
-      "score": 24.9,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "desc": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "publication": "TechCrunch",
-      "date": "2026-12-11T07:41:20+00:00",
-      "cat": "Model Releases",
-      "score": 13.9,
-      "sources": 1,
-      "angle": ""
-    }
-  ],
-  "pool": [
-    {
-      "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-      "desc": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Press on Wednesday.",
-      "link": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
-      "publication": "AP",
-      "date": "2026-12-10T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 26.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Trump memo directs agencies to improve security with AI ‘wherever possible’",
-      "desc": "The directive comes as AI-fueled cybersecurity threats stoke fears in the public and private sectors.",
-      "link": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
-      "publication": "FedScoop",
-      "date": "2026-12-11T22:09:35+00:00",
-      "cat": "AI Security",
-      "score": 26.3,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-      "desc": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
-      "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-      "publication": "Wired",
-      "date": "2026-12-09T13:00:00+00:00",
-      "cat": "AI Security",
-      "score": 23.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
-      "desc": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
-      "publication": "Dark Reading",
-      "date": "2026-12-09T16:58:35+00:00",
-      "cat": "AI Security",
-      "score": 22.4,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-      "desc": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-      "publication": "Dark Reading",
-      "date": "2026-12-10T21:43:49+00:00",
-      "cat": "AI Security",
-      "score": 22.2,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Texas Workforce Commission portal down as officials respond to 'cyber incident,' agency confirms",
-      "desc": "The Texas Workforce Commission's unemployment benefits portal was down Thursday morning as unemployment systems in at least 17 states were reportedly targeted by Artificial Intelligence attacks.",
-      "link": "https://www.houstonchronicle.com/news/houston-texas/trending/article/texas-workforce-commission-portal-down-22574127.php",
-      "publication": "Houston Chronicle",
-      "date": "2026-12-10T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 21.6,
+      "score": 23.7,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +55,75 @@
       "publication": "Wired",
       "date": "2026-12-09T22:45:59+00:00",
       "cat": "AI Policy",
-      "score": 20.4,
+      "score": 18.0,
+      "sources": 1,
+      "angle": ""
+    }
+  ],
+  "pool": [
+    {
+      "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
+      "desc": "As AI-powered hacks run roughshod, experts pointed to years of technical debt while Democrats decried the Trump administration’s pullback on AI safety and workforce purges.",
+      "link": "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/",
+      "publication": "CyberScoop",
+      "date": "2026-12-10T22:56:15+00:00",
+      "cat": "AI Security",
+      "score": 25.0,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+      "desc": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Press on Wednesday.",
+      "link": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+      "publication": "AP",
+      "date": "2026-12-10T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 24.2,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Trump memo directs agencies to improve security with AI ‘wherever possible’",
+      "desc": "The directive comes as AI-fueled cybersecurity threats stoke fears in the public and private sectors.",
+      "link": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
+      "publication": "FedScoop",
+      "date": "2026-12-11T22:09:35+00:00",
+      "cat": "AI Security",
+      "score": 23.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+      "desc": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+      "publication": "Dark Reading",
+      "date": "2026-12-09T16:58:35+00:00",
+      "cat": "AI Security",
+      "score": 20.1,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+      "desc": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+      "publication": "Dark Reading",
+      "date": "2026-12-10T21:43:49+00:00",
+      "cat": "AI Security",
+      "score": 19.8,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Texas Workforce Commission portal down as officials respond to 'cyber incident,' agency confirms",
+      "desc": "The Texas Workforce Commission's unemployment benefits portal was down Thursday morning as unemployment systems in at least 17 states were reportedly targeted by Artificial Intelligence attacks.",
+      "link": "https://www.houstonchronicle.com/news/houston-texas/trending/article/texas-workforce-commission-portal-down-22574127.php",
+      "publication": "Houston Chronicle",
+      "date": "2026-12-10T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 19.2,
       "sources": 1,
       "angle": ""
     },
@@ -145,7 +134,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-10T00:38:14+00:00",
       "cat": "Industry",
-      "score": 18.7,
+      "score": 16.3,
       "sources": 1,
       "angle": ""
     },
@@ -156,18 +145,29 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-11T18:23:07+00:00",
       "cat": "Industry",
-      "score": 17.7,
+      "score": 15.3,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-      "desc": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
-      "publication": "Dark Reading",
-      "date": "2026-12-09T15:41:45+00:00",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "desc": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "publication": "TechCrunch",
+      "date": "2026-12-12T00:11:21+00:00",
+      "cat": "Industry",
+      "score": 14.3,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
+      "desc": "NEW YORK, Dec 9 (Reuters) - The ​US Labor Department's inspector general said on Thursday that federal and state authorities were responding to cybersecurity incidents affecting state workforce ‌agencies, after unemployment insurance…",
+      "link": "https://www.reuters.com/legal/litigation/unemployment-insurance-websites-down-several-us-states-after-suspected-2026-12-10/",
+      "publication": "Reuters",
+      "date": "2026-12-10T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 17.2,
+      "score": 14.2,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +180,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-08T07:30:59-05:00",
       "cat": "",
-      "score": 10.0,
+      "score": 9.6,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -192,7 +192,7 @@
       "publication": "Google",
       "date": "2026-12-10T16:00:00+00:00",
       "cat": "",
-      "score": 9.2,
+      "score": 8.8,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
@@ -204,7 +204,7 @@
       "publication": "MIT News",
       "date": "2026-12-09T05:00:00-05:00",
       "cat": "",
-      "score": 9.0,
+      "score": 8.6,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -218,7 +218,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-09T22:19:32+00:00",
       "cat": "",
-      "score": 5.8,
+      "score": 5.4,
       "sources": 1,
       "angle": "",
       "topic": "Health"
