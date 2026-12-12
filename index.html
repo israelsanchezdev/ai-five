@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>The AI Five · Builder</title>
+<style>
+  :root{
+    --bg:#0e1116; --panel:#161b22; --line:#262d38; --text:#e6edf3; --muted:#8b949e;
+    --accent:#f0b429; --accent-ink:#1a1405; --good:#3fb97f; --link:#8ab4ff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  a{color:var(--link)}
+  button{font:inherit;cursor:pointer}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 22px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+  .top h1{margin:0;font:700 20px/1 Georgia,"Times New Roman",serif;letter-spacing:.01em}
+  .top .sub{color:var(--muted);font-size:13px;margin-left:8px}
+  .meta{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:13px}
+  .primary{background:var(--accent);color:var(--accent-ink);border:0;border-radius:8px;padding:9px 16px;font-weight:700}
+  .primary:hover{filter:brightness(1.07)}
+  .secondary{background:transparent;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 14px}
+  .secondary:hover{border-color:var(--muted)}
+  .ghost{background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:3px 9px;font-size:12px}
+  .ghost:hover{color:var(--text);border-color:var(--muted)}
+  .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:26px;max-width:1280px;margin:0 auto;padding:22px}
+  .top h1{white-space:nowrap}
+  @media (max-width:980px){.grid{grid-template-columns:1fr}.meta .hide-sm{display:none}}
+  @media (max-width:640px){
+    .top{padding:10px 14px}.top .sub{display:none}.meta{gap:8px}
+    .meta .secondary,.meta .primary{padding:7px 10px;font-size:13px;white-space:nowrap}
+    .grid{padding:14px}.paper{padding:18px}
+  }
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .panel h2{margin:0 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .field{display:flex;gap:8px;margin-bottom:10px}
+  .field label{display:block;font-size:12px;color:var(--muted);margin-bottom:3px}
+  .field .grow{flex:1;min-width:0}
+  input[type=text]{width:100%;background:var(--bg);border:1px solid var(--line);color:var(--text);border-radius:8px;padding:8px 10px;font:inherit}
+  input[type=text]:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:-1px}
+  .field button{align-self:flex-end}
+  .check{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:14px}
+  .sec{margin:26px 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:10px}
+  .sec.good{color:var(--good)}
+  .card{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;padding:14px 16px;margin-bottom:12px}
+  .card.good{border-left-color:var(--good)}
+  .card .row{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+  .card .row .ghost{margin-left:auto}
+  .tag{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+  .card.good .tag{color:var(--good)}
+  .chip{font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:1px 8px}
+  .title{display:block;font:700 17px/1.3 Georgia,"Times New Roman",serif;color:var(--text);text-decoration:none;margin-bottom:6px}
+  .title:hover{text-decoration:underline}
+  .desc{margin:0 0 6px;color:#c9d1d9;font-size:14px}
+  .byline{font-size:12px;color:var(--muted);margin-bottom:10px}
+  .angle span{display:block;font-size:12px;color:var(--muted);margin-bottom:3px}
+  textarea{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit;font-size:14px;resize:vertical}
+  .foot{color:var(--muted);font-size:13px;margin:18px 2px}
+  .foot button{background:none;border:0;color:var(--link);padding:0;text-decoration:underline}
+  .warn{max-width:1236px;margin:14px auto 0;padding:10px 14px;background:#2a2110;border:1px solid #5c4a1a;color:#e8d29a;border-radius:10px;font-size:13px}
+  .empty{max-width:640px;margin:60px auto;text-align:center;color:var(--muted);padding:0 20px}
+  aside .sticky{position:sticky;top:76px}
+  .actions{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+  .hint{margin:0 0 12px;color:var(--muted);font-size:13px}
+  .paper{background:#fff;color:#111;border-radius:8px;padding:26px 28px;max-height:calc(100vh - 260px);overflow:auto;font:16px/1.55 Georgia,"Times New Roman",serif}
+  .paper h2{font:700 22px/1.25 Georgia,serif;margin:18px 0 6px;text-transform:none;letter-spacing:0;color:#111}
+  .paper h2 a{color:#111;text-decoration:none}
+  .paper p{margin:6px 0}
+  .paper a{color:#1a56c4}
+  .paper hr{border:0;border-top:1px solid #ddd;margin:20px 0}
+  #toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);background:#e6edf3;color:#0e1116;padding:10px 16px;border-radius:10px;font-weight:600;opacity:0;pointer-events:none;transition:.2s}
+  #toast.show{opacity:1;transform:translateX(-50%)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div><span class="h"><h1 style="display:inline">The AI Five</h1></span><span class="sub">Builder</span></div>
+  <div class="meta">
+    <span id="updated" class="hide-sm"></span>
+    <button class="secondary" id="reload">↻ Reload</button>
+    <button class="primary copy-html">Copy for Substack</button>
+  </div>
+</header>
+<div id="warn" class="warn" hidden></div>
+<div id="empty" class="empty" hidden></div>
+
+<main class="grid" id="app" hidden>
+  <section>
+    <div class="panel">
+      <h2>Issue</h2>
+      <div class="field">
+        <div class="grow"><label for="subject">Substack title</label><input id="subject" type="text"></div>
+        <button class="ghost" data-copy="subject">Copy</button>
+      </div>
+      <div class="field">
+        <div class="grow"><label for="subtitle">Substack subtitle (email preview line)</label><input id="subtitle" type="text"></div>
+        <button class="ghost" data-copy="subtitle">Copy</button>
+      </div>
+      <label class="check"><input type="checkbox" id="useGood" checked> Include the Good news in AI section</label>
+    </div>
+
+    <h2 class="sec">Top 5</h2>
+    <div id="news"></div>
+
+    <h2 class="sec good">Good news in AI</h2>
+    <div id="good"></div>
+
+    <p class="foot" id="foot"></p>
+  </section>
+
+  <aside>
+    <div class="panel sticky">
+      <h2>Preview</h2>
+      <div class="actions">
+        <button class="primary copy-html">Copy for Substack</button>
+        <button class="secondary" id="copyText">Copy plain text</button>
+      </div>
+      <p class="hint">Click Copy, open a new Substack post, click in the body, and paste (Cmd+V).</p>
+      <div class="paper" id="preview"></div>
+    </div>
+  </aside>
+</main>
+<div id="toast"></div>
+
+<script>
+const TZ = 'America/Chicago', LS = 'aifive.v1';
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+let D = null, subjEdited = false, subtEdited = false;
+let S = { hidden: [], angles: {} };
+try { Object.assign(S, JSON.parse(localStorage.getItem(LS) || '{}')); } catch (e) {}
+const save = () => { try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) {} };
+
+/* ---------- data ---------- */
+async function load() {
+  $('#empty').hidden = true;
+  try {
+    const r = await fetch('data/digest.json?_=' + Date.now());
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    D = await r.json();
+  } catch (e) {
+    return showEmpty('Could not load data/digest.json (' + e.message + '). If you opened this file from your computer, open the page from its GitHub Pages address instead.');
+  }
+  if (!D.top5 || !D.top5.length) {
+    return showEmpty('No stories yet. In your GitHub repository, open the Actions tab, choose "Update AI Five digest", click Run workflow, wait a minute, then press Reload here.');
+  }
+  $('#app').hidden = false;
+  render();
+}
+function showEmpty(msg) { $('#app').hidden = true; $('#empty').hidden = false; $('#empty').textContent = msg; }
+
+function pick(list, pool, n) {
+  const h = new Set(S.hidden);
+  const out = list.filter(s => !h.has(s.link));
+  for (const p of pool) {
+    if (out.length >= n) break;
+    if (!h.has(p.link) && !out.some(o => o.link === p.link)) out.push(p);
+  }
+  return out.slice(0, n);
+}
+const newsShown = () => pick(D.top5, D.pool || [], 5);
+const goodShown = () => pick(D.good || [], D.good_pool || [], 3);
+const angleOf = s => (s.link in S.angles) ? S.angles[s.link] : (s.angle || '');
+
+/* ---------- dates ---------- */
+const ymd = d => new Date(d).toLocaleDateString('en-CA', { timeZone: TZ });
+function ageLabel(d) {
+  if (!d) return '';
+  const days = Math.round((Date.parse(ymd(Date.now())) - Date.parse(ymd(d))) / 864e5);
+  return days <= 0 ? 'today' : days === 1 ? 'yesterday' : days + ' days ago';
+}
+const dateLabel = () => new Date().toLocaleDateString('en-US', { timeZone: TZ, weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+
+/* ---------- subject / subtitle ---------- */
+function hookFor(s) {
+  if (D.hook && D.hook_for === s.link) return D.hook;
+  let h = s.title; const pre = h.split(', ')[0];
+  if (pre.length >= 25) h = pre;
+  if (h.length > 52) h = h.slice(0, 52).replace(/\s+\S*$/, '').replace(/[,;:\-\s]+$/, '') + '…';
+  return h;
+}
+function shortT(t, n = 48) {
+  const pre = t.split(', ')[0]; let x = pre.length >= 25 ? pre : t;
+  return x.length <= n ? x : x.slice(0, n).replace(/\s+\S*$/, '').replace(/[,;:\-\s]+$/, '') + '…';
+}
+function subtitleFor(list) {
+  let out = 'Also: ', first = true;
+  for (const s of list.slice(1)) {
+    const nxt = (first ? '' : ' · ') + shortT(s.title);
+    if ((out + nxt).length > 140) break;
+    out += nxt; first = false;
+  }
+  return out;
+}
+
+/* ---------- render ---------- */
+function card(s, i, kind) {
+  const isNews = kind === 'news';
+  const label = isNews ? (i === 0 ? 'Lead story' : '#' + (i + 1)) : (s.topic || 'AI for good');
+  return `<article class="card ${kind}">
+    <div class="row"><span class="tag">${esc(label)}</span>${isNews && s.cat ? `<span class="chip">${esc(s.cat)}</span>` : ''}
+      <button class="ghost swap" data-link="${esc(s.link)}" title="Drop this story and bring in the next best one">Swap out</button></div>
+    <a class="title" href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.title)}</a>
+    <p class="desc">${esc(s.desc)}</p>
+    <div class="byline">${esc(s.publication)}${s.date ? ' · ' + esc(ageLabel(s.date)) : ''}${s.sources > 1 ? ' · ' + s.sources + ' outlets' : ''}</div>
+    <label class="angle"><span>${isNews ? 'Founder angle' : 'Why it matters'}</span>
+      <textarea rows="2" data-link="${esc(s.link)}" placeholder="One sentence (optional)">${esc(angleOf(s))}</textarea></label>
+  </article>`;
+}
+
+function render() {
+  const N = newsShown(), G = goodShown();
+  $('#news').innerHTML = N.map((s, i) => card(s, i, 'news')).join('');
+  $('#good').innerHTML = G.length ? G.map((s, i) => card(s, i, 'good')).join('')
+    : '<p class="foot">No good-news stories passed the filter in the last 7 days.</p>';
+  if (!subjEdited) $('#subject').value = 'The AI Five: ' + hookFor(N[0]);
+  if (!subtEdited) $('#subtitle').value = subtitleFor(N);
+  const when = new Date(D.updated).toLocaleString('en-US', { timeZone: TZ, weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+  $('#updated').textContent = 'Updated ' + when + ' CT';
+
+  const nh = S.hidden.length;
+  $('#foot').innerHTML = (nh ? `${nh} story${nh > 1 ? 's' : ''} swapped out on this browser. <button id="unhide">Bring them back</button>` : 'Stories you swap out stay hidden on this browser only. To drop one for everyone, add a line to data/exclude.txt in the repository.');
+  const f = (D.feeds && D.feeds.failed) || [];
+  const w = $('#warn');
+  w.hidden = !f.length;
+  if (f.length) w.textContent = `${f.length} feed${f.length > 1 ? 's' : ''} didn't load on the last update: ${f.map(x => x.name).join(', ')}. The rest worked.`;
+  updatePreview();
+}
+
+/* ---------- the issue (what gets copied) ---------- */
+function issueHTML() {
+  const N = newsShown(), G = $('#useGood').checked ? goodShown() : [];
+  let h = `<p><em>${esc(dateLabel())}</em></p>`;
+  N.forEach((s, i) => {
+    const a = angleOf(s).trim(), age = s.date ? ', ' + ageLabel(s.date) : '';
+    h += `<h2><a href="${esc(s.link)}">${esc(s.title)}</a></h2>`;
+    h += `<p><em>${i === 0 ? 'Lead story' : '#' + (i + 1)}${s.cat ? ' · ' + esc(s.cat) : ''}</em></p>`;
+    h += `<p>${esc(s.desc)}</p>`;
+    if (a) h += `<p><strong>Founder angle:</strong> ${esc(a)}</p>`;
+    h += `<p>${esc(s.publication)}${esc(age)} · <a href="${esc(s.link)}">Read the story</a></p>`;
+    if (i < N.length - 1 || G.length) h += '<hr>';
+  });
+  if (G.length) {
+    h += '<h2>Good news in AI</h2>';
+    G.forEach((s, i) => {
+      const a = angleOf(s).trim();
+      h += `<p><strong><a href="${esc(s.link)}">${esc(s.title)}</a></strong></p>`;
+      h += `<p><em>${esc(s.topic || 'AI for good')} · ${esc(s.publication)}</em></p>`;
+      h += `<p>${esc(s.desc)}</p>`;
+      if (a) h += `<p><strong>Why it matters:</strong> ${esc(a)}</p>`;
+      if (i < G.length - 1) h += '<hr>';
+    });
+  }
+  return h;
+}
+function issueText() {
+  const N = newsShown(), G = $('#useGood').checked ? goodShown() : [];
+  const L = [`The AI Five - ${dateLabel()}`, ''];
+  N.forEach((s, i) => {
+    L.push(`${i + 1}. ${s.title}`, `   ${s.desc}`);
+    if (angleOf(s).trim()) L.push(`   Founder angle: ${angleOf(s).trim()}`);
+    L.push(`   ${s.publication} - ${s.link}`, '');
+  });
+  if (G.length) {
+    L.push('GOOD NEWS IN AI', '');
+    G.forEach(s => {
+      L.push(s.title, `   ${s.desc}`);
+      if (angleOf(s).trim()) L.push(`   Why it matters: ${angleOf(s).trim()}`);
+      L.push(`   ${s.publication} - ${s.link}`, '');
+    });
+  }
+  return L.join('\n');
+}
+const updatePreview = () => { $('#preview').innerHTML = issueHTML(); };
+
+/* ---------- copy ---------- */
+let toastT;
+function toast(msg) {
+  const t = $('#toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600);
+}
+async function copyHTML() {
+  const html = issueHTML(), text = issueText();
+  try {
+    await navigator.clipboard.write([new ClipboardItem({
+      'text/html': new Blob([html], { type: 'text/html' }),
+      'text/plain': new Blob([text], { type: 'text/plain' }),
+    })]);
+    toast('Copied. Now paste into a new Substack post.');
+  } catch (e) {
+    const r = document.createRange(); r.selectNodeContents($('#preview'));
+    const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+    const ok = document.execCommand('copy'); sel.removeAllRanges();
+    toast(ok ? 'Copied. Now paste into a new Substack post.' : 'Copy was blocked. Select the preview text and press Cmd+C.');
+  }
+}
+async function copyPlain(txt, msg) {
+  try { await navigator.clipboard.writeText(txt); toast(msg); } catch (e) { toast('Copy was blocked by the browser.'); }
+}
+
+/* ---------- events ---------- */
+document.querySelectorAll('.copy-html').forEach(b => b.addEventListener('click', copyHTML));
+$('#copyText').addEventListener('click', () => copyPlain(issueText(), 'Plain text copied.'));
+document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => copyPlain($('#' + b.dataset.copy).value, 'Copied.')));
+$('#subject').addEventListener('input', () => { subjEdited = true; });
+$('#subtitle').addEventListener('input', () => { subtEdited = true; });
+$('#useGood').addEventListener('change', updatePreview);
+$('#reload').addEventListener('click', () => { load(); toast('Reloaded.'); });
+document.addEventListener('click', e => {
+  const sw = e.target.closest('.swap');
+  if (sw) { S.hidden.push(sw.dataset.link); save(); render(); return; }
+  if (e.target.id === 'unhide') { S.hidden = []; save(); render(); }
+});
+document.addEventListener('input', e => {
+  if (e.target.matches('textarea[data-link]')) { S.angles[e.target.dataset.link] = e.target.value; save(); updatePreview(); }
+});
+load();
+</script>
+</body>
+</html>

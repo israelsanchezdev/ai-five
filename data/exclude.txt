@@ -1,0 +1,6 @@
+# Stories whose TITLE matches any line here are never picked. One pattern per line (regex, case-insensitive).
+# Add sponsored posts or topics you don't want. Edit this file on github.com and the next update applies it.
+Fraud prevention as a catalyst
+pornograph
+\bcsam\b
+child sexual
