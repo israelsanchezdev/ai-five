@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T16:39:03.909640+00:00",
-  "news_window_hours": 72,
+  "updated": "2026-12-12T16:47:40.118844+00:00",
+  "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
@@ -11,7 +11,7 @@
       "publication": "Wired",
       "date": "2026-12-12T10:30:00+00:00",
       "cat": "Model Releases",
-      "score": 33.0,
+      "score": 31.9,
       "sources": 1,
       "angle": ""
     },
@@ -22,64 +22,7 @@
       "publication": "Wired",
       "date": "2026-12-12T13:00:00+00:00",
       "cat": "AI Security",
-      "score": 28.4,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Maryland unemployment portal taken offline in response to cybersecurity incident",
-      "desc": "Maryland's unemployment portal was temporarily taken offline in response to a cybersecurity incident affecting more than a dozen unemployment systems across the country, according to state officials.",
-      "link": "https://www.cbsnews.com/baltimore/news/maryland-unemployment-portal-taken-offline-in-response-to-cybersecurity-incident/",
-      "publication": "CBS News",
-      "date": "2026-12-10T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 25.4,
-      "sources": 2,
-      "angle": ""
-    },
-    {
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "desc": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "publication": "TechCrunch",
-      "date": "2026-12-11T20:57:05+00:00",
-      "cat": "AI Policy",
-      "score": 23.7,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-      "desc": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
-      "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-      "publication": "Wired",
-      "date": "2026-12-09T22:45:59+00:00",
-      "cat": "AI Policy",
-      "score": 18.0,
-      "sources": 1,
-      "angle": ""
-    }
-  ],
-  "pool": [
-    {
-      "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
-      "desc": "As AI-powered hacks run roughshod, experts pointed to years of technical debt while Democrats decried the Trump administration’s pullback on AI safety and workforce purges.",
-      "link": "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/",
-      "publication": "CyberScoop",
-      "date": "2026-12-10T22:56:15+00:00",
-      "cat": "AI Security",
-      "score": 25.0,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-      "desc": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Press on Wednesday.",
-      "link": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
-      "publication": "AP",
-      "date": "2026-12-10T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 24.2,
+      "score": 27.7,
       "sources": 1,
       "angle": ""
     },
@@ -90,51 +33,18 @@
       "publication": "FedScoop",
       "date": "2026-12-11T22:09:35+00:00",
       "cat": "AI Security",
-      "score": 23.9,
+      "score": 20.8,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
-      "desc": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
-      "publication": "Dark Reading",
-      "date": "2026-12-09T16:58:35+00:00",
-      "cat": "AI Security",
-      "score": 20.1,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-      "desc": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-      "publication": "Dark Reading",
-      "date": "2026-12-10T21:43:49+00:00",
-      "cat": "AI Security",
-      "score": 19.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Texas Workforce Commission portal down as officials respond to 'cyber incident,' agency confirms",
-      "desc": "The Texas Workforce Commission's unemployment benefits portal was down Thursday morning as unemployment systems in at least 17 states were reportedly targeted by Artificial Intelligence attacks.",
-      "link": "https://www.houstonchronicle.com/news/houston-texas/trending/article/texas-workforce-commission-portal-down-22574127.php",
-      "publication": "Houston Chronicle",
-      "date": "2026-12-10T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 19.2,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "desc": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "desc": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "publication": "TechCrunch",
-      "date": "2026-12-10T00:38:14+00:00",
-      "cat": "Industry",
-      "score": 16.3,
+      "date": "2026-12-11T20:57:05+00:00",
+      "cat": "AI Policy",
+      "score": 20.4,
       "sources": 1,
       "angle": ""
     },
@@ -145,10 +55,12 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-11T18:23:07+00:00",
       "cat": "Industry",
-      "score": 15.3,
+      "score": 11.5,
       "sources": 1,
       "angle": ""
-    },
+    }
+  ],
+  "pool": [
     {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "desc": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
@@ -156,18 +68,51 @@
       "publication": "TechCrunch",
       "date": "2026-12-12T00:11:21+00:00",
       "cat": "Industry",
-      "score": 14.3,
+      "score": 11.5,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
-      "desc": "NEW YORK, Dec 9 (Reuters) - The ​US Labor Department's inspector general said on Thursday that federal and state authorities were responding to cybersecurity incidents affecting state workforce ‌agencies, after unemployment insurance…",
-      "link": "https://www.reuters.com/legal/litigation/unemployment-insurance-websites-down-several-us-states-after-suspected-2026-12-10/",
-      "publication": "Reuters",
-      "date": "2026-12-10T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 14.2,
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "desc": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "publication": "TechCrunch",
+      "date": "2026-12-11T16:10:27+00:00",
+      "cat": "Industry",
+      "score": 8.8,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "desc": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "publication": "TechCrunch",
+      "date": "2026-12-11T16:05:06+00:00",
+      "cat": "Industry",
+      "score": 8.8,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Jensen Huang had another bad day in Congress",
+      "desc": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "publication": "TechCrunch",
+      "date": "2026-12-11T15:59:27+00:00",
+      "cat": "AI Policy",
+      "score": 8.7,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "desc": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "publication": "TechCrunch",
+      "date": "2026-12-11T07:41:20+00:00",
+      "cat": "Model Releases",
+      "score": 6.0,
       "sources": 1,
       "angle": ""
     }
