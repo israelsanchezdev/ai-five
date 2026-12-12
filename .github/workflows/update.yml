@@ -2,7 +2,7 @@ name: Update AI Five digest
 
 on:
   schedule:
-    - cron: '17 */3 * * *'     # every 3 hours, at an off-peak minute
+    - cron: '17 * * * *'     # hourly, at an off-peak minute
   workflow_dispatch:           # lets you run it by hand from the Actions tab
   push:
     branches: [main]
