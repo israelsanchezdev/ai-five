@@ -31,7 +31,8 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; AI-Five/1.0; +https://github.
 OUT = Path("data/digest.json")
 EXCLUDE_FILE = Path("data/exclude.txt")
 
-NEWS_HOURS = 72      # news older than this is ignored
+NEWS_HOURS = 36      # news older than this is ignored (Mondays use MONDAY_HOURS)
+MONDAY_HOURS = 84    # Monday issue also covers Friday evening and the weekend
 GOOD_HOURS = 24 * 7  # good news moves slower
 TOP_N, POOL_N = 5, 10
 GOOD_N, GOOD_POOL_N = 3, 8
@@ -276,7 +277,13 @@ def age_hours(item, now):
         return 24.0
 
 
+def news_window(now):
+    from zoneinfo import ZoneInfo
+    return MONDAY_HOURS if now.astimezone(ZoneInfo("America/Chicago")).weekday() == 0 else NEWS_HOURS
+
+
 def build_news(raw, now, bad_rx):
+    window = news_window(now)
     items = []
     for it in raw:
         if not it["title"] or not it["link"] or (bad_rx and bad_rx.search(it["title"])):
@@ -284,7 +291,7 @@ def build_news(raw, now, bad_rx):
         if it["source"] in POSITIVE_SOURCES:  # good-news feeds are for the Good News section only
             continue
         age = age_hours(it, now)
-        if age > NEWS_HOURS or not is_ai(it):
+        if age > window or not is_ai(it):
             continue
         cat, sev = classify(it["title"], it["desc"])
         items.append({**it, "cat": cat, "sev": sev, "_age": age, "_tok": tokens(it["title"] + " " + it["desc"][:160])})
@@ -305,7 +312,7 @@ def build_news(raw, now, bad_rx):
         srcs = {m["source"] for m in c}
         newest = min(m["_age"] for m in c)
         score = (SEV_POINTS[lead["sev"]] + 8 * min(len(srcs) - 1, 3) + max(SOURCE_WEIGHT.get(s, 0) for s in srcs)
-                 + max(0.0, 12 * (1 - newest / NEWS_HOURS)))
+                 + max(0.0, 12 * (1 - newest / window)))
         out.append(story(lead, score, len(srcs)))
     out.sort(key=lambda x: -x["score"])
     return out
@@ -499,7 +506,7 @@ def main():
                 if p["link"] == s["link"] and p.get("angle"):
                     s["angle"] = p["angle"]
 
-    digest = {"updated": now.isoformat(), "news_window_hours": NEWS_HOURS, "hook": hook, "hook_for": hook_for,
+    digest = {"updated": now.isoformat(), "news_window_hours": news_window(now), "hook": hook, "hook_for": hook_for,
               "top5": top, "pool": pool, "good": good, "good_pool": good_pool,
               "feeds": {"ok": ok, "failed": failed}}
     out = Path(args.out)
