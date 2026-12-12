@@ -1,1 +1,253 @@
-{"updated": "", "hook": "", "hook_for": "", "top5": [], "pool": [], "good": [], "good_pool": [], "feeds": {"ok": [], "failed": []}}
+{
+  "updated": "2026-12-12T02:16:38.922244+00:00",
+  "news_window_hours": 72,
+  "hook": "",
+  "hook_for": "",
+  "top5": [
+    {
+      "title": "Maryland unemployment portal taken offline in response to cybersecurity incident",
+      "desc": "Maryland's unemployment portal was temporarily taken offline in response to a cybersecurity incident affecting more than a dozen unemployment systems across the country, according to state officials.",
+      "link": "https://www.cbsnews.com/baltimore/news/maryland-unemployment-portal-taken-offline-in-response-to-cybersecurity-incident/",
+      "publication": "CBS News",
+      "date": "2026-12-10T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 27.8,
+      "sources": 2,
+      "angle": ""
+    },
+    {
+      "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
+      "desc": "As AI-powered hacks run roughshod, experts pointed to years of technical debt while Democrats decried the Trump administration’s pullback on AI safety and workforce purges.",
+      "link": "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/",
+      "publication": "CyberScoop",
+      "date": "2026-12-10T22:56:15+00:00",
+      "cat": "AI Security",
+      "score": 27.4,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "desc": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "publication": "TechCrunch",
+      "date": "2026-12-11T20:57:05+00:00",
+      "cat": "AI Policy",
+      "score": 26.1,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+      "desc": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+      "link": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+      "publication": "Wired",
+      "date": "2026-12-09T19:45:00+00:00",
+      "cat": "Industry",
+      "score": 24.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "desc": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "publication": "TechCrunch",
+      "date": "2026-12-11T07:41:20+00:00",
+      "cat": "Model Releases",
+      "score": 13.9,
+      "sources": 1,
+      "angle": ""
+    }
+  ],
+  "pool": [
+    {
+      "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+      "desc": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Press on Wednesday.",
+      "link": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+      "publication": "AP",
+      "date": "2026-12-10T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 26.6,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Trump memo directs agencies to improve security with AI ‘wherever possible’",
+      "desc": "The directive comes as AI-fueled cybersecurity threats stoke fears in the public and private sectors.",
+      "link": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
+      "publication": "FedScoop",
+      "date": "2026-12-11T22:09:35+00:00",
+      "cat": "AI Security",
+      "score": 26.3,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "desc": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
+      "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "publication": "Wired",
+      "date": "2026-12-09T13:00:00+00:00",
+      "cat": "AI Security",
+      "score": 23.8,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+      "desc": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+      "publication": "Dark Reading",
+      "date": "2026-12-09T16:58:35+00:00",
+      "cat": "AI Security",
+      "score": 22.4,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+      "desc": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+      "publication": "Dark Reading",
+      "date": "2026-12-10T21:43:49+00:00",
+      "cat": "AI Security",
+      "score": 22.2,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Texas Workforce Commission portal down as officials respond to 'cyber incident,' agency confirms",
+      "desc": "The Texas Workforce Commission's unemployment benefits portal was down Thursday morning as unemployment systems in at least 17 states were reportedly targeted by Artificial Intelligence attacks.",
+      "link": "https://www.houstonchronicle.com/news/houston-texas/trending/article/texas-workforce-commission-portal-down-22574127.php",
+      "publication": "Houston Chronicle",
+      "date": "2026-12-10T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 21.6,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+      "desc": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+      "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "publication": "Wired",
+      "date": "2026-12-09T22:45:59+00:00",
+      "cat": "AI Policy",
+      "score": 20.4,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "desc": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "publication": "TechCrunch",
+      "date": "2026-12-10T00:38:14+00:00",
+      "cat": "Industry",
+      "score": 18.7,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Why dim software factories are the way forward",
+      "desc": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work.",
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "publication": "MIT Technology Review",
+      "date": "2026-12-11T18:23:07+00:00",
+      "cat": "Industry",
+      "score": 17.7,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+      "desc": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+      "publication": "Dark Reading",
+      "date": "2026-12-09T15:41:45+00:00",
+      "cat": "AI Security",
+      "score": 17.2,
+      "sources": 1,
+      "angle": ""
+    }
+  ],
+  "good": [
+    {
+      "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+      "desc": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+      "publication": "ScienceDaily",
+      "date": "2026-12-08T07:30:59-05:00",
+      "cat": "",
+      "score": 10.0,
+      "sources": 1,
+      "angle": "",
+      "topic": "Health"
+    },
+    {
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "desc": "A barn in a grass field",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "publication": "Google",
+      "date": "2026-12-10T16:00:00+00:00",
+      "cat": "",
+      "score": 9.2,
+      "sources": 1,
+      "angle": "",
+      "topic": "Climate"
+    },
+    {
+      "title": "A better way to identify unknown molecules",
+      "desc": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
+      "link": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "publication": "MIT News",
+      "date": "2026-12-09T05:00:00-05:00",
+      "cat": "",
+      "score": 9.0,
+      "sources": 1,
+      "angle": "",
+      "topic": "Health"
+    }
+  ],
+  "good_pool": [
+    {
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "desc": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "publication": "TechCrunch",
+      "date": "2026-12-09T22:19:32+00:00",
+      "cat": "",
+      "score": 5.8,
+      "sources": 1,
+      "angle": "",
+      "topic": "Health"
+    }
+  ],
+  "feeds": {
+    "ok": [
+      "Wired",
+      "MIT Tech Review",
+      "TechCrunch",
+      "Ars Technica",
+      "CyberScoop",
+      "Dark Reading",
+      "AI Incident DB",
+      "MIT News",
+      "Google AI Blog",
+      "Google DeepMind",
+      "ScienceDaily",
+      "Good News Network"
+    ],
+    "failed": [
+      {
+        "name": "The Verge",
+        "error": "HTTP 404, 0 entries"
+      },
+      {
+        "name": "VentureBeat",
+        "error": "HTTP 429, 0 entries"
+      }
+    ]
+  }
+}
