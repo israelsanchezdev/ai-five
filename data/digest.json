@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T16:47:40.118844+00:00",
+  "updated": "2026-12-13T06:53:28.922990+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "Wired",
       "date": "2026-12-12T10:30:00+00:00",
       "cat": "Model Releases",
-      "score": 31.9,
+      "score": 27.2,
       "sources": 1,
       "angle": ""
     },
@@ -22,18 +22,18 @@
       "publication": "Wired",
       "date": "2026-12-12T13:00:00+00:00",
       "cat": "AI Security",
-      "score": 27.7,
+      "score": 23.0,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Trump memo directs agencies to improve security with AI ‘wherever possible’",
-      "desc": "The directive comes as AI-fueled cybersecurity threats stoke fears in the public and private sectors.",
-      "link": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
-      "publication": "FedScoop",
-      "date": "2026-12-11T22:09:35+00:00",
-      "cat": "AI Security",
-      "score": 20.8,
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "desc": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "publication": "TechCrunch",
+      "date": "2026-12-12T18:00:00+00:00",
+      "cat": "AI Safety",
+      "score": 22.7,
       "sources": 1,
       "angle": ""
     },
@@ -44,23 +44,45 @@
       "publication": "TechCrunch",
       "date": "2026-12-11T20:57:05+00:00",
       "cat": "AI Policy",
-      "score": 20.4,
+      "score": 15.7,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Why dim software factories are the way forward",
-      "desc": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work.",
-      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "publication": "MIT Technology Review",
-      "date": "2026-12-11T18:23:07+00:00",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "desc": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "publication": "TechCrunch",
+      "date": "2026-12-12T20:50:56+00:00",
       "cat": "Industry",
-      "score": 11.5,
+      "score": 13.7,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
+    {
+      "title": "Trump memo directs agencies to improve security with AI ‘wherever possible’",
+      "desc": "The directive comes as AI-fueled cybersecurity threats stoke fears in the public and private sectors.",
+      "link": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
+      "publication": "FedScoop",
+      "date": "2026-12-11T22:09:35+00:00",
+      "cat": "AI Security",
+      "score": 16.1,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "desc": "OpenAI reportedly missed most of its revenue targets in November.",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "publication": "TechCrunch",
+      "date": "2026-12-12T17:27:55+00:00",
+      "cat": "Industry",
+      "score": 12.5,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "desc": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
@@ -68,51 +90,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-12T00:11:21+00:00",
       "cat": "Industry",
-      "score": 11.5,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "desc": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "publication": "TechCrunch",
-      "date": "2026-12-11T16:10:27+00:00",
-      "cat": "Industry",
-      "score": 8.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "desc": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "publication": "TechCrunch",
-      "date": "2026-12-11T16:05:06+00:00",
-      "cat": "Industry",
-      "score": 8.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Jensen Huang had another bad day in Congress",
-      "desc": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "publication": "TechCrunch",
-      "date": "2026-12-11T15:59:27+00:00",
-      "cat": "AI Policy",
-      "score": 8.7,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "desc": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "publication": "TechCrunch",
-      "date": "2026-12-11T07:41:20+00:00",
-      "cat": "Model Releases",
-      "score": 6.0,
+      "score": 6.8,
       "sources": 1,
       "angle": ""
     }
@@ -125,7 +103,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-08T07:30:59-05:00",
       "cat": "",
-      "score": 9.6,
+      "score": 9.3,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -137,7 +115,7 @@
       "publication": "Google",
       "date": "2026-12-10T16:00:00+00:00",
       "cat": "",
-      "score": 8.8,
+      "score": 8.5,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
@@ -149,26 +127,13 @@
       "publication": "MIT News",
       "date": "2026-12-09T05:00:00-05:00",
       "cat": "",
-      "score": 8.6,
+      "score": 8.3,
       "sources": 1,
       "angle": "",
       "topic": "Health"
     }
   ],
-  "good_pool": [
-    {
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "desc": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "publication": "TechCrunch",
-      "date": "2026-12-09T22:19:32+00:00",
-      "cat": "",
-      "score": 5.4,
-      "sources": 1,
-      "angle": "",
-      "topic": "Health"
-    }
-  ],
+  "good_pool": [],
   "feeds": {
     "ok": [
       "Wired",
