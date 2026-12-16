@@ -1,9 +1,132 @@
 {
-  "updated": "2026-12-15T08:43:07.794172+00:00",
+  "updated": "2026-12-16T04:22:16.675474+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
+    {
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "desc": "In early December 2026, Microsoft Threat Intelligence investigated a software supply chain attack that delivered credential-stealing malware to endpoints across hundreds of organizations.",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "publication": "microsoft.com",
+      "date": "2026-12-15T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 40.9,
+      "sources": 2,
+      "angle": ""
+    },
+    {
+      "title": "Credential-stealing VBS malware references DEUTZ",
+      "desc": "At a glance: Field Effect has observed Visual Basic Script (VBS) malware on Windows endpoints across multiple client environments, written to the \\*C:\\ProgramData\\zz9911probe\\* directory.",
+      "link": "https://fieldeffect.com/blog/credential-stealing-vbs-malware-deutz",
+      "publication": "fieldeffect.com",
+      "date": "2026-12-15T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 25.5,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "desc": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "publication": "TechCrunch",
+      "date": "2026-12-15T12:41:58+00:00",
+      "cat": "Industry",
+      "score": 21.8,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "DEUTZ SerDia: Über 1.000 Geräte, 7 Skripte in 103 Min",
+      "desc": "Am 14. Dezember 2026 veröffentlichte Microsoft Threat Intelligence eine Analyse, die den DEUTZ SerDia Supply-Chain-Angriff erstmals im Detail beschreibt: Der Update-Kanal der Diagnosesoftware des deutschen Motorenherstellers DEUTZ AG…",
+      "link": "https://shattered.io/at/deutz-serdia-supply-chain-angriff-microsoft-1000-geraete/",
+      "publication": "shattered.io",
+      "date": "2026-12-15T00:00:00+00:00",
+      "cat": "Industry",
+      "score": 20.5,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "desc": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "publication": "TechCrunch",
+      "date": "2026-12-15T23:35:00+00:00",
+      "cat": "AI Safety",
+      "score": 20.4,
+      "sources": 1,
+      "angle": ""
+    }
+  ],
+  "pool": [
+    {
+      "title": "Kazakhstan-linked hackers used AI to steal Tajik government documents, researchers say",
+      "desc": "WASHINGTON, Nov 11 (Reuters) - A hacking group tied to Kazakhstan recently used AI to steal more than 2,000 national security-related documents from neighboring ​Tajikistan, a cybersecurity company said in a report it published on…",
+      "link": "https://www.reuters.com/legal/government/kazakhstan-linked-hackers-used-ai-steal-tajik-government-documents-researchers-2026-11-11/",
+      "publication": "Reuters",
+      "date": "2026-12-15T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 25.5,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Kazakhstan-linked hackers used AI agent to spy on Central Asian governments",
+      "desc": "Suspected Kazakhstan-linked hackers used an artificial intelligence agent to help spy on Central Asian governments, steal sensitive documents and infiltrate critical infrastructure networks, according to new research.",
+      "link": "https://therecord.media/kazakhstan-hackers-central-asia",
+      "publication": "therecord.media",
+      "date": "2026-12-15T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 25.5,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Hacker erbeuten Backups von Infomaniak-Kunden",
+      "desc": "Der Genfer Cloud- und Hosting-Anbieter Infomaniak muss einen Datenabfluss eingestehen. Unbekannte Angreifer gelangten an verschlüsselte Kunden-Backups samt Sicherheitsschlüssel. «Am 4.",
+      "link": "https://www.watson.ch/digital/datenschutz/158942868-hacker-erbeuten-datenbank-backups-von-infomaniak-kunden",
+      "publication": "watson.ch",
+      "date": "2026-12-15T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 25.5,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Hackers steal customer database backups from Infomaniak, using AI tools",
+      "desc": "Infomaniak, the Geneva-based web host, has reported a security incident in which attackers downloaded part of the backups of its customers’ website databases.",
+      "link": "https://nothuman.ch/ai-news/infomaniak-database-backups-stolen-ai-tools/",
+      "publication": "nothuman.ch",
+      "date": "2026-12-15T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 25.5,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Greece tightens cybersecurity after major AI-assisted attack, concerns raised ahead of election year",
+      "desc": "ATHENS, Greece (AP) — Greece announced additional measures Thursday to strengthen the security of its online services following an AI-assisted cyberattack described as one of the most serious in the country’s history.",
+      "link": "https://apnews.com/article/greece-cyberattack-security-ai-0e82fc4057e979e8eac8507888899074",
+      "publication": "AP",
+      "date": "2026-12-15T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 25.5,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "desc": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "publication": "TechCrunch",
+      "date": "2026-12-15T23:48:41+00:00",
+      "cat": "AI Security",
+      "score": 25.5,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
       "desc": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
@@ -11,163 +134,40 @@
       "publication": "Dark Reading",
       "date": "2026-12-14T22:32:08+00:00",
       "cat": "AI Security",
-      "score": 28.6,
+      "score": 22.1,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "desc": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person.",
-      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "publication": "MIT Technology Review",
-      "date": "2026-12-15T08:24:23+00:00",
-      "cat": "Industry",
-      "score": 18.9,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Researchers baited AI agents with retro video games. It worked.",
-      "desc": "Tracebit planted six games in a mock AWS environment to distract AI agents during simulated cyberattacks. The gambit slowed them down, though some found ways to cheat.",
-      "link": "https://cyberscoop.com/tracebit-research-retro-video-games-distract-ai-hacking-agents/",
-      "publication": "CyberScoop",
-      "date": "2026-12-14T19:18:13+00:00",
+      "title": "Infomaniak : des sauvegardes de bases de données téléchargées",
+      "desc": "Mise à jour du 8 décembre 2026 : selon Infomaniak, cité par Le Temps, le téléchargement illicite s’est limité à un seul serveur de sauvegarde.",
+      "link": "https://geneveinfos.ch/2026/12/06/infomaniak-des-sauvegardes-de-bases-de-donnees-telechargees/",
+      "publication": "geneveinfos.ch",
+      "date": "2026-12-15T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 17.5,
+      "score": 20.5,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "desc": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "publication": "TechCrunch",
-      "date": "2026-12-15T00:46:47+00:00",
-      "cat": "Industry",
-      "score": 14.4,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "desc": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "publication": "TechCrunch",
-      "date": "2026-12-13T21:51:05+00:00",
-      "cat": "Model Releases",
-      "score": 5.4,
-      "sources": 1,
-      "angle": ""
-    }
-  ],
-  "pool": [
-    {
-      "title": "The FCC must secure the nervous system of the AI age",
-      "desc": "Securing advanced chips means little if AI data centers rely on geopolitical competitors for the optical transceivers connecting them—and the FCC is right to consider restrictions.",
-      "link": "https://cyberscoop.com/fcc-chinese-optical-transceivers-ai-data-center-security-op-ed/",
-      "publication": "CyberScoop",
-      "date": "2026-12-14T11:00:00+00:00",
+      "title": "Infomaniak: database backups downloaded without authorisation",
+      "desc": "Updated on 8 December 2026 : according to Infomaniak, quoted by Le Temps, the unauthorised download was limited to a single server for backups.",
+      "link": "https://geneveinfos.ch/en/2026/12/06/infomaniak-des-sauvegardes-de-bases-de-donnees-telechargees/",
+      "publication": "geneveinfos.ch",
+      "date": "2026-12-15T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 14.8,
+      "score": 20.5,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "The AI clone economy",
-      "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
-      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "publication": "MIT Technology Review",
-      "date": "2026-12-14T18:07:49+00:00",
-      "cat": "Industry",
-      "score": 14.1,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Google Takes on Meta’s Muse With Gemini Agent",
-      "desc": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
-      "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-      "publication": "Wired",
-      "date": "2026-12-14T17:01:57+00:00",
-      "cat": "Industry",
-      "score": 13.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "desc": "Perplexity's pivot to enterprise AI is working.",
-      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "desc": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
       "publication": "TechCrunch",
-      "date": "2026-12-14T20:41:52+00:00",
-      "cat": "Industry",
-      "score": 13.0,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "desc": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "publication": "TechCrunch",
-      "date": "2026-12-14T19:38:11+00:00",
-      "cat": "Industry",
-      "score": 12.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "desc": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "publication": "TechCrunch",
-      "date": "2026-12-14T19:32:28+00:00",
-      "cat": "Industry",
-      "score": 12.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-      "desc": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
-      "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-      "publication": "Wired",
-      "date": "2026-12-14T12:00:00+00:00",
-      "cat": "Industry",
-      "score": 12.1,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-      "desc": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
-      "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-      "publication": "Wired",
-      "date": "2026-12-14T11:30:00+00:00",
-      "cat": "Industry",
-      "score": 11.9,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
-      "desc": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
-      "link": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
-      "publication": "Wired",
-      "date": "2026-12-14T11:00:00+00:00",
-      "cat": "Industry",
-      "score": 11.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "desc": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "publication": "TechCrunch",
-      "date": "2026-12-14T17:00:00+00:00",
-      "cat": "Industry",
-      "score": 11.8,
+      "date": "2026-12-15T20:49:47+00:00",
+      "cat": "AI Security",
+      "score": 19.5,
       "sources": 1,
       "angle": ""
     }
@@ -180,22 +180,10 @@
       "publication": "ScienceDaily",
       "date": "2026-12-14T06:31:17-05:00",
       "cat": "",
-      "score": 10.0,
+      "score": 9.5,
       "sources": 1,
       "angle": "",
       "topic": "Science"
-    },
-    {
-      "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
-      "desc": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
-      "publication": "ScienceDaily",
-      "date": "2026-12-08T07:30:59-05:00",
-      "cat": "",
-      "score": 8.1,
-      "sources": 1,
-      "angle": "",
-      "topic": "Health"
     },
     {
       "title": "Our work with the Farm Bureau to support U.S. farmers",
@@ -204,13 +192,11 @@
       "publication": "Google",
       "date": "2026-12-10T16:00:00+00:00",
       "cat": "",
-      "score": 7.3,
+      "score": 6.8,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
-    }
-  ],
-  "good_pool": [
+    },
     {
       "title": "A better way to identify unknown molecules",
       "desc": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
@@ -218,12 +204,13 @@
       "publication": "MIT News",
       "date": "2026-12-09T05:00:00-05:00",
       "cat": "",
-      "score": 7.1,
+      "score": 6.6,
       "sources": 1,
       "angle": "",
       "topic": "Health"
     }
   ],
+  "good_pool": [],
   "feeds": {
     "ok": [
       "Wired",
