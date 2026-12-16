@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:24:58.499516+00:00",
+  "updated": "2026-12-16T21:16:28.469550+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,29 +11,29 @@
       "publication": "CyberScoop",
       "date": "2026-12-16T16:47:08+00:00",
       "cat": "AI Security",
-      "score": 30.8,
+      "score": 30.5,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "desc": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "desc": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "publication": "TechCrunch",
-      "date": "2026-12-16T15:34:04+00:00",
+      "date": "2026-12-16T20:48:54+00:00",
       "cat": "AI Safety",
-      "score": 20.4,
+      "score": 26.8,
       "sources": 1,
       "angle": ""
     },
     {
       "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-      "desc": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.",
+      "desc": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
       "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
       "publication": "Dark Reading",
       "date": "2026-12-15T22:23:42+00:00",
       "cat": "Industry",
-      "score": 19.7,
+      "score": 19.4,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T17:39:53+00:00",
       "cat": "AI Policy",
-      "score": 16.1,
+      "score": 15.8,
       "sources": 1,
       "angle": ""
     },
@@ -55,7 +55,7 @@
       "publication": "Wired",
       "date": "2026-12-16T11:00:00+00:00",
       "cat": "Model Releases",
-      "score": 15.9,
+      "score": 15.6,
       "sources": 1,
       "angle": ""
     }
@@ -68,7 +68,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-15T22:06:45+00:00",
       "cat": "AI Security",
-      "score": 24.6,
+      "score": 24.3,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-16T19:52:28+00:00",
       "cat": "AI Security",
-      "score": 21.8,
+      "score": 21.5,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +90,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T19:13:34+00:00",
       "cat": "AI Security",
-      "score": 21.6,
+      "score": 21.3,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T18:00:00+00:00",
       "cat": "AI Security",
-      "score": 21.2,
+      "score": 20.9,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +112,18 @@
       "publication": "CyberScoop",
       "date": "2026-12-16T16:43:53+00:00",
       "cat": "AI Security",
-      "score": 20.8,
+      "score": 20.5,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "desc": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "publication": "TechCrunch",
+      "date": "2026-12-16T15:34:04+00:00",
+      "cat": "AI Safety",
+      "score": 20.1,
       "sources": 1,
       "angle": ""
     },
@@ -123,51 +134,40 @@
       "publication": "TechCrunch",
       "date": "2026-12-15T23:48:41+00:00",
       "cat": "AI Security",
-      "score": 20.1,
+      "score": 19.8,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Bots have taken over the internet. The data confirms it",
-      "desc": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.",
-      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "publication": "MIT Technology Review",
-      "date": "2026-12-16T14:00:00+00:00",
+      "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
+      "desc": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+      "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "publication": "Wired",
+      "date": "2026-12-16T20:45:00+00:00",
       "cat": "Industry",
-      "score": 16.9,
+      "score": 18.8,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Modernizing enterprise infrastructure for AI",
-      "desc": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception.",
-      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "publication": "MIT Technology Review",
-      "date": "2026-12-16T13:30:00+00:00",
-      "cat": "Industry",
-      "score": 16.7,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Making data security an advantage in the AI era",
-      "desc": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data.",
-      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "publication": "MIT Technology Review",
-      "date": "2026-12-16T13:00:00+00:00",
-      "cat": "Industry",
-      "score": 16.5,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "desc": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "desc": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
       "publication": "TechCrunch",
-      "date": "2026-12-15T12:41:58+00:00",
+      "date": "2026-12-16T20:40:00+00:00",
       "cat": "Industry",
-      "score": 16.4,
+      "score": 16.8,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "desc": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "publication": "TechCrunch",
+      "date": "2026-12-16T20:38:07+00:00",
+      "cat": "Industry",
+      "score": 16.8,
       "sources": 1,
       "angle": ""
     }
@@ -192,7 +192,7 @@
       "publication": "Google",
       "date": "2026-12-10T16:00:00+00:00",
       "cat": "",
-      "score": 6.5,
+      "score": 6.4,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
