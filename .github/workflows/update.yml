@@ -12,6 +12,7 @@ on:
     paths:
       - 'scripts/**'
       - 'data/exclude.txt'
+      - 'data/ping.txt'        # a daily marker commit starts the refresh reliably
       - '.github/workflows/update.yml'
 
 permissions:
