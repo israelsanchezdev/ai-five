@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:16:28.469550+00:00",
+  "updated": "2026-12-16T21:26:11.514949+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-16T16:47:08+00:00",
       "cat": "AI Security",
-      "score": 30.5,
+      "score": 30.4,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-15T22:23:42+00:00",
       "cat": "Industry",
-      "score": 19.4,
+      "score": 19.3,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T17:39:53+00:00",
       "cat": "AI Policy",
-      "score": 15.8,
+      "score": 15.7,
       "sources": 1,
       "angle": ""
     },
@@ -55,7 +55,7 @@
       "publication": "Wired",
       "date": "2026-12-16T11:00:00+00:00",
       "cat": "Model Releases",
-      "score": 15.6,
+      "score": 15.5,
       "sources": 1,
       "angle": ""
     }
@@ -68,7 +68,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-15T22:06:45+00:00",
       "cat": "AI Security",
-      "score": 24.3,
+      "score": 24.2,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +112,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-16T16:43:53+00:00",
       "cat": "AI Security",
-      "score": 20.5,
+      "score": 20.4,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +123,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T15:34:04+00:00",
       "cat": "AI Safety",
-      "score": 20.1,
+      "score": 20.0,
       "sources": 1,
       "angle": ""
     },
@@ -156,7 +156,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T20:40:00+00:00",
       "cat": "Industry",
-      "score": 16.8,
+      "score": 16.7,
       "sources": 1,
       "angle": ""
     },
@@ -167,7 +167,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T20:38:07+00:00",
       "cat": "Industry",
-      "score": 16.8,
+      "score": 16.7,
       "sources": 1,
       "angle": ""
     }
