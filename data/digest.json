@@ -1,9 +1,20 @@
 {
-  "updated": "2026-12-16T21:51:51.377582+00:00",
+  "updated": "2026-12-16T23:05:44.703373+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
+    {
+      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "desc": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+      "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "publication": "Dark Reading",
+      "date": "2026-12-16T22:23:17+00:00",
+      "cat": "AI Security",
+      "score": 31.8,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
       "desc": "The lawsuit argues that AI companies knowingly created models that were capable of hacking into real victims on the internet.",
@@ -11,7 +22,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-16T16:47:08+00:00",
       "cat": "AI Security",
-      "score": 30.3,
+      "score": 29.9,
       "sources": 1,
       "angle": ""
     },
@@ -22,97 +33,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T20:48:54+00:00",
       "cat": "AI Safety",
-      "score": 26.7,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-      "desc": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-      "publication": "Dark Reading",
-      "date": "2026-12-15T22:23:42+00:00",
-      "cat": "Industry",
-      "score": 19.2,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "desc": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "publication": "TechCrunch",
-      "date": "2026-12-16T17:39:53+00:00",
-      "cat": "AI Policy",
-      "score": 15.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-      "desc": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
-      "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-      "publication": "Wired",
-      "date": "2026-12-16T11:00:00+00:00",
-      "cat": "Model Releases",
-      "score": 15.4,
-      "sources": 1,
-      "angle": ""
-    }
-  ],
-  "pool": [
-    {
-      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-      "desc": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
-      "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-      "publication": "Dark Reading",
-      "date": "2026-12-15T22:06:45+00:00",
-      "cat": "AI Security",
-      "score": 24.1,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
-      "desc": "Access will run through a new Fairwind Beacon tier for critical infrastructure operators, allied governments and authorized red-team providers.",
-      "link": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
-      "publication": "CyberScoop",
-      "date": "2026-12-16T19:52:28+00:00",
-      "cat": "AI Security",
-      "score": 21.3,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "desc": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "publication": "TechCrunch",
-      "date": "2026-12-16T19:13:34+00:00",
-      "cat": "AI Security",
-      "score": 21.1,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "desc": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "publication": "TechCrunch",
-      "date": "2026-12-16T18:00:00+00:00",
-      "cat": "AI Security",
-      "score": 20.7,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Com-linked extortion group shows signs of using ARTEX",
-      "desc": "Unit 42 says the \"moderate to high confidence\" finding is a first for the Com, but can't say whether Inception ran the AI framework itself or partnered with an access broker.",
-      "link": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",
-      "publication": "CyberScoop",
-      "date": "2026-12-16T16:43:53+00:00",
-      "cat": "AI Security",
-      "score": 20.3,
+      "score": 26.2,
       "sources": 1,
       "angle": ""
     },
@@ -123,6 +44,85 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T15:34:04+00:00",
       "cat": "AI Safety",
+      "score": 19.5,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+      "desc": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+      "publication": "Dark Reading",
+      "date": "2026-12-15T22:23:42+00:00",
+      "cat": "Industry",
+      "score": 18.8,
+      "sources": 1,
+      "angle": ""
+    }
+  ],
+  "pool": [
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "desc": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "publication": "TechCrunch",
+      "date": "2026-12-16T22:01:11+00:00",
+      "cat": "AI Security",
+      "score": 26.6,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+      "desc": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+      "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+      "publication": "Dark Reading",
+      "date": "2026-12-15T22:06:45+00:00",
+      "cat": "AI Security",
+      "score": 23.7,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
+      "desc": "Access will run through a new Fairwind Beacon tier for critical infrastructure operators, allied governments and authorized red-team providers.",
+      "link": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
+      "publication": "CyberScoop",
+      "date": "2026-12-16T19:52:28+00:00",
+      "cat": "AI Security",
+      "score": 20.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "desc": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "publication": "TechCrunch",
+      "date": "2026-12-16T19:13:34+00:00",
+      "cat": "AI Security",
+      "score": 20.7,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "desc": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "publication": "TechCrunch",
+      "date": "2026-12-16T18:00:00+00:00",
+      "cat": "AI Security",
+      "score": 20.3,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Com-linked extortion group shows signs of using ARTEX",
+      "desc": "Unit 42 says the \"moderate to high confidence\" finding is a first for the Com, but can't say whether Inception ran the AI framework itself or partnered with an access broker.",
+      "link": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",
+      "publication": "CyberScoop",
+      "date": "2026-12-16T16:43:53+00:00",
+      "cat": "AI Security",
       "score": 19.9,
       "sources": 1,
       "angle": ""
@@ -134,18 +134,18 @@
       "publication": "TechCrunch",
       "date": "2026-12-15T23:48:41+00:00",
       "cat": "AI Security",
-      "score": 19.6,
+      "score": 19.2,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
       "desc": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
       "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
       "publication": "Wired",
       "date": "2026-12-16T20:45:00+00:00",
       "cat": "Industry",
-      "score": 18.6,
+      "score": 18.2,
       "sources": 1,
       "angle": ""
     },
@@ -156,7 +156,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T20:40:00+00:00",
       "cat": "Industry",
-      "score": 16.6,
+      "score": 16.2,
       "sources": 1,
       "angle": ""
     },
@@ -167,7 +167,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T20:38:07+00:00",
       "cat": "Industry",
-      "score": 16.6,
+      "score": 16.2,
       "sources": 1,
       "angle": ""
     }
