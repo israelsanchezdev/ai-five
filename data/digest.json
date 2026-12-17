@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:59:32.915262+00:00",
+  "updated": "2026-12-17T12:14:02.338457+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,18 +11,18 @@
       "publication": "Dark Reading",
       "date": "2026-12-16T22:23:17+00:00",
       "cat": "AI Security",
-      "score": 27.8,
+      "score": 27.4,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
-      "desc": "The lawsuit argues that AI companies knowingly created models that were capable of hacking into real victims on the internet.",
-      "link": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/",
+      "title": "Vibecoding comes to the mercenary spyware business",
+      "desc": "Candiru’s use of AI might have helped researchers uncover an exploit, but it could be a sign of things to come, with firms becoming more agile.",
+      "link": "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/",
       "publication": "CyberScoop",
-      "date": "2026-12-16T16:47:08+00:00",
+      "date": "2026-12-17T12:00:00+00:00",
       "cat": "AI Security",
-      "score": 25.9,
+      "score": 26.9,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,18 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T20:48:54+00:00",
       "cat": "AI Safety",
-      "score": 22.3,
+      "score": 21.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+      "desc": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+      "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "publication": "Wired",
+      "date": "2026-12-17T11:45:00+00:00",
+      "cat": "Industry",
+      "score": 18.8,
       "sources": 1,
       "angle": ""
     },
@@ -44,23 +55,23 @@
       "publication": "Wired",
       "date": "2026-12-17T10:00:00+00:00",
       "cat": "Industry",
-      "score": 18.7,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "desc": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety…",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "publication": "TechCrunch",
-      "date": "2026-12-17T00:21:58+00:00",
-      "cat": "AI Safety",
-      "score": 18.5,
+      "score": 18.3,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
+    {
+      "title": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
+      "desc": "The lawsuit argues that AI companies knowingly created models that were capable of hacking into real victims on the internet.",
+      "link": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/",
+      "publication": "CyberScoop",
+      "date": "2026-12-16T16:47:08+00:00",
+      "cat": "AI Security",
+      "score": 25.5,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "These 10 charts show what changed in AI in 2026",
       "desc": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
@@ -68,7 +79,7 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-17T09:40:09+00:00",
       "cat": "AI Security",
-      "score": 23.6,
+      "score": 23.1,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +90,18 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T22:01:11+00:00",
       "cat": "AI Security",
-      "score": 22.7,
+      "score": 22.3,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "desc": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety…",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "publication": "TechCrunch",
+      "date": "2026-12-17T00:21:58+00:00",
+      "cat": "AI Safety",
+      "score": 18.0,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +112,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-16T19:52:28+00:00",
       "cat": "AI Security",
-      "score": 17.0,
+      "score": 16.5,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +123,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T19:13:34+00:00",
       "cat": "AI Security",
-      "score": 16.7,
+      "score": 16.3,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +134,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T18:00:00+00:00",
       "cat": "AI Security",
-      "score": 16.3,
+      "score": 15.9,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +145,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-16T16:43:53+00:00",
       "cat": "AI Security",
-      "score": 15.9,
+      "score": 15.5,
       "sources": 1,
       "angle": ""
     },
@@ -134,18 +156,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T15:34:04+00:00",
       "cat": "AI Safety",
-      "score": 15.5,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "desc": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "publication": "TechCrunch",
-      "date": "2026-12-15T23:48:41+00:00",
-      "cat": "AI Security",
-      "score": 15.3,
+      "score": 15.1,
       "sources": 1,
       "angle": ""
     },
@@ -156,18 +167,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-17T04:53:24+00:00",
       "cat": "Industry",
-      "score": 15.0,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-      "desc": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
-      "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-      "publication": "Wired",
-      "date": "2026-12-16T20:45:00+00:00",
-      "cat": "Industry",
-      "score": 14.3,
+      "score": 14.6,
       "sources": 1,
       "angle": ""
     }
