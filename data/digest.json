@@ -1,9 +1,20 @@
 {
-  "updated": "2026-12-17T18:32:30.370332+00:00",
+  "updated": "2026-12-17T21:18:08.481203+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
+    {
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "desc": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "publication": "TechCrunch",
+      "date": "2026-12-17T19:55:41+00:00",
+      "cat": "Industry",
+      "score": 26.5,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
       "desc": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
@@ -11,7 +22,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-16T22:23:17+00:00",
       "cat": "AI Security",
-      "score": 25.3,
+      "score": 24.4,
       "sources": 1,
       "angle": ""
     },
@@ -22,29 +33,18 @@
       "publication": "TechCrunch",
       "date": "2026-12-17T15:21:16+00:00",
       "cat": "AI Safety",
-      "score": 20.9,
+      "score": 20.0,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "desc": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "desc": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
       "publication": "Wired",
-      "date": "2026-12-17T18:16:09+00:00",
-      "cat": "Industry",
-      "score": 18.9,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "desc": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "publication": "TechCrunch",
-      "date": "2026-12-17T18:29:37+00:00",
+      "date": "2026-12-17T18:42:51+00:00",
       "cat": "Model Releases",
-      "score": 17.0,
+      "score": 18.1,
       "sources": 1,
       "angle": ""
     },
@@ -55,7 +55,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-17T17:42:57+00:00",
       "cat": "AI Policy",
-      "score": 16.7,
+      "score": 15.8,
       "sources": 1,
       "angle": ""
     }
@@ -68,7 +68,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-17T12:00:00+00:00",
       "cat": "AI Security",
-      "score": 24.8,
+      "score": 23.9,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-16T16:47:08+00:00",
       "cat": "AI Security",
-      "score": 23.4,
+      "score": 22.5,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +90,7 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-17T09:40:09+00:00",
       "cat": "AI Security",
-      "score": 21.0,
+      "score": 20.1,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T22:01:11+00:00",
       "cat": "AI Security",
-      "score": 20.2,
+      "score": 19.2,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +112,18 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T20:48:54+00:00",
       "cat": "AI Safety",
-      "score": 19.8,
+      "score": 18.8,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "desc": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "publication": "Wired",
+      "date": "2026-12-17T18:16:09+00:00",
+      "cat": "Industry",
+      "score": 18.0,
       "sources": 1,
       "angle": ""
     },
@@ -123,51 +134,40 @@
       "publication": "Wired",
       "date": "2026-12-17T17:00:00+00:00",
       "cat": "Industry",
-      "score": 18.5,
+      "score": 17.6,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "desc": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "desc": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
       "publication": "TechCrunch",
-      "date": "2026-12-17T18:09:35+00:00",
+      "date": "2026-12-17T20:58:38+00:00",
       "cat": "Industry",
       "score": 16.9,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "desc": "The same model powering Muse's voice interactions is now available to developers.",
-      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "desc": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
       "publication": "TechCrunch",
-      "date": "2026-12-17T18:00:31+00:00",
+      "date": "2026-12-17T20:52:29+00:00",
       "cat": "Industry",
-      "score": 16.8,
+      "score": 16.9,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "desc": "Claude can also now live translate a conversation with another person",
-      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "desc": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to…",
+      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "publication": "TechCrunch",
-      "date": "2026-12-17T18:00:08+00:00",
+      "date": "2026-12-17T19:30:32+00:00",
       "cat": "Industry",
-      "score": 16.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-      "desc": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
-      "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-      "publication": "Wired",
-      "date": "2026-12-17T11:45:00+00:00",
-      "cat": "Industry",
-      "score": 16.7,
+      "score": 16.4,
       "sources": 1,
       "angle": ""
     }
