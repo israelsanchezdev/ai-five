@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:05:44.703373+00:00",
+  "updated": "2026-12-17T03:17:23.249734+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-16T22:23:17+00:00",
       "cat": "AI Security",
-      "score": 31.8,
+      "score": 30.4,
       "sources": 1,
       "angle": ""
     },
@@ -22,29 +22,29 @@
       "publication": "CyberScoop",
       "date": "2026-12-16T16:47:08+00:00",
       "cat": "AI Security",
-      "score": 29.9,
+      "score": 28.5,
       "sources": 1,
       "angle": ""
     },
     {
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "desc": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "desc": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
       "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "publication": "TechCrunch",
       "date": "2026-12-16T20:48:54+00:00",
       "cat": "AI Safety",
-      "score": 26.2,
+      "score": 24.8,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "desc": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "desc": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety…",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
       "publication": "TechCrunch",
-      "date": "2026-12-16T15:34:04+00:00",
+      "date": "2026-12-17T00:21:58+00:00",
       "cat": "AI Safety",
-      "score": 19.5,
+      "score": 21.0,
       "sources": 1,
       "angle": ""
     },
@@ -55,7 +55,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-15T22:23:42+00:00",
       "cat": "Industry",
-      "score": 18.8,
+      "score": 17.4,
       "sources": 1,
       "angle": ""
     }
@@ -68,7 +68,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T22:01:11+00:00",
       "cat": "AI Security",
-      "score": 26.6,
+      "score": 25.2,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-15T22:06:45+00:00",
       "cat": "AI Security",
-      "score": 23.7,
+      "score": 22.3,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +90,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-16T19:52:28+00:00",
       "cat": "AI Security",
-      "score": 20.9,
+      "score": 19.5,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T19:13:34+00:00",
       "cat": "AI Security",
-      "score": 20.7,
+      "score": 19.3,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +112,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T18:00:00+00:00",
       "cat": "AI Security",
-      "score": 20.3,
+      "score": 18.9,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +123,18 @@
       "publication": "CyberScoop",
       "date": "2026-12-16T16:43:53+00:00",
       "cat": "AI Security",
-      "score": 19.9,
+      "score": 18.5,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "desc": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "publication": "TechCrunch",
+      "date": "2026-12-16T15:34:04+00:00",
+      "cat": "AI Safety",
+      "score": 18.1,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +145,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-15T23:48:41+00:00",
       "cat": "AI Security",
-      "score": 19.2,
+      "score": 17.8,
       "sources": 1,
       "angle": ""
     },
@@ -145,29 +156,18 @@
       "publication": "Wired",
       "date": "2026-12-16T20:45:00+00:00",
       "cat": "Industry",
-      "score": 18.2,
+      "score": 16.8,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "desc": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "desc": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "publication": "TechCrunch",
-      "date": "2026-12-16T20:40:00+00:00",
+      "date": "2026-12-17T01:09:22+00:00",
       "cat": "Industry",
-      "score": 16.2,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "desc": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "publication": "TechCrunch",
-      "date": "2026-12-16T20:38:07+00:00",
-      "cat": "Industry",
-      "score": 16.2,
+      "score": 16.3,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +180,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-14T06:31:17-05:00",
       "cat": "",
-      "score": 9.1,
+      "score": 9.0,
       "sources": 1,
       "angle": "",
       "topic": "Science"
@@ -192,7 +192,7 @@
       "publication": "Google",
       "date": "2026-12-10T16:00:00+00:00",
       "cat": "",
-      "score": 6.4,
+      "score": 6.3,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
