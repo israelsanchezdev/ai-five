@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:17:23.249734+00:00",
+  "updated": "2026-12-17T10:59:32.915262+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-16T22:23:17+00:00",
       "cat": "AI Security",
-      "score": 30.4,
+      "score": 27.8,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-16T16:47:08+00:00",
       "cat": "AI Security",
-      "score": 28.5,
+      "score": 25.9,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,18 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T20:48:54+00:00",
       "cat": "AI Safety",
-      "score": 24.8,
+      "score": 22.3,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+      "desc": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+      "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "publication": "Wired",
+      "date": "2026-12-17T10:00:00+00:00",
+      "cat": "Industry",
+      "score": 18.7,
       "sources": 1,
       "angle": ""
     },
@@ -44,23 +55,23 @@
       "publication": "TechCrunch",
       "date": "2026-12-17T00:21:58+00:00",
       "cat": "AI Safety",
-      "score": 21.0,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-      "desc": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-      "publication": "Dark Reading",
-      "date": "2026-12-15T22:23:42+00:00",
-      "cat": "Industry",
-      "score": 17.4,
+      "score": 18.5,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "desc": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "publication": "MIT Technology Review",
+      "date": "2026-12-17T09:40:09+00:00",
+      "cat": "AI Security",
+      "score": 23.6,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
       "desc": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
@@ -68,18 +79,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T22:01:11+00:00",
       "cat": "AI Security",
-      "score": 25.2,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-      "desc": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
-      "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-      "publication": "Dark Reading",
-      "date": "2026-12-15T22:06:45+00:00",
-      "cat": "AI Security",
-      "score": 22.3,
+      "score": 22.7,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +90,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-16T19:52:28+00:00",
       "cat": "AI Security",
-      "score": 19.5,
+      "score": 17.0,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T19:13:34+00:00",
       "cat": "AI Security",
-      "score": 19.3,
+      "score": 16.7,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +112,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T18:00:00+00:00",
       "cat": "AI Security",
-      "score": 18.9,
+      "score": 16.3,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +123,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-16T16:43:53+00:00",
       "cat": "AI Security",
-      "score": 18.5,
+      "score": 15.9,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +134,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-16T15:34:04+00:00",
       "cat": "AI Safety",
-      "score": 18.1,
+      "score": 15.5,
       "sources": 1,
       "angle": ""
     },
@@ -145,7 +145,18 @@
       "publication": "TechCrunch",
       "date": "2026-12-15T23:48:41+00:00",
       "cat": "AI Security",
-      "score": 17.8,
+      "score": 15.3,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "desc": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "publication": "TechCrunch",
+      "date": "2026-12-17T04:53:24+00:00",
+      "cat": "Industry",
+      "score": 15.0,
       "sources": 1,
       "angle": ""
     },
@@ -156,18 +167,7 @@
       "publication": "Wired",
       "date": "2026-12-16T20:45:00+00:00",
       "cat": "Industry",
-      "score": 16.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "desc": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "publication": "TechCrunch",
-      "date": "2026-12-17T01:09:22+00:00",
-      "cat": "Industry",
-      "score": 16.3,
+      "score": 14.3,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +180,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-14T06:31:17-05:00",
       "cat": "",
-      "score": 9.0,
+      "score": 8.8,
       "sources": 1,
       "angle": "",
       "topic": "Science"
@@ -192,7 +192,7 @@
       "publication": "Google",
       "date": "2026-12-10T16:00:00+00:00",
       "cat": "",
-      "score": 6.3,
+      "score": 6.1,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
