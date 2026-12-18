@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:14:10.711741+00:00",
+  "updated": "2026-12-18T15:48:04.308721+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-17T22:16:36+00:00",
       "cat": "AI Security",
-      "score": 22.3,
+      "score": 21.2,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-17T19:55:41+00:00",
       "cat": "Industry",
-      "score": 21.6,
+      "score": 20.4,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-17T15:21:16+00:00",
       "cat": "AI Safety",
-      "score": 15.0,
+      "score": 13.9,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "Wired",
       "date": "2026-12-17T21:19:42+00:00",
       "cat": "AI Policy",
-      "score": 14.0,
+      "score": 12.8,
       "sources": 1,
       "angle": ""
     },
@@ -55,7 +55,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T01:32:25+00:00",
       "cat": "Model Releases",
-      "score": 13.4,
+      "score": 12.2,
       "sources": 1,
       "angle": ""
     }
@@ -68,7 +68,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-17T21:30:07+00:00",
       "cat": "AI Security",
-      "score": 22.1,
+      "score": 20.9,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-17T12:00:00+00:00",
       "cat": "AI Security",
-      "score": 18.9,
+      "score": 17.7,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +90,7 @@
       "publication": "Wired",
       "date": "2026-12-18T12:00:00+00:00",
       "cat": "Industry",
-      "score": 18.9,
+      "score": 17.7,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,7 @@
       "publication": "Wired",
       "date": "2026-12-18T11:00:00+00:00",
       "cat": "Industry",
-      "score": 18.6,
+      "score": 17.4,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +112,7 @@
       "publication": "Wired",
       "date": "2026-12-18T10:30:00+00:00",
       "cat": "Industry",
-      "score": 18.4,
+      "score": 17.2,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +123,7 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-17T09:40:09+00:00",
       "cat": "AI Security",
-      "score": 15.1,
+      "score": 14.0,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +134,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T01:02:00+00:00",
       "cat": "Industry",
-      "score": 13.3,
+      "score": 12.1,
       "sources": 1,
       "angle": ""
     },
@@ -145,7 +145,7 @@
       "publication": "Wired",
       "date": "2026-12-17T18:42:51+00:00",
       "cat": "Model Releases",
-      "score": 13.2,
+      "score": 12.0,
       "sources": 1,
       "angle": ""
     },
@@ -156,7 +156,7 @@
       "publication": "Wired",
       "date": "2026-12-17T18:16:09+00:00",
       "cat": "Industry",
-      "score": 13.0,
+      "score": 11.8,
       "sources": 1,
       "angle": ""
     },
@@ -167,12 +167,24 @@
       "publication": "Wired",
       "date": "2026-12-17T17:00:00+00:00",
       "cat": "Industry",
-      "score": 12.6,
+      "score": 11.4,
       "sources": 1,
       "angle": ""
     }
   ],
   "good": [
+    {
+      "title": "AI could spot early signs of Alzheimer’s in under a minute",
+      "desc": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+      "publication": "ScienceDaily",
+      "date": "2026-12-18T07:53:19-05:00",
+      "cat": "",
+      "score": 11.4,
+      "sources": 1,
+      "angle": "",
+      "topic": "Health"
+    },
     {
       "title": "Tiny wires that outperform copper could revolutionize computer chips",
       "desc": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring.",
@@ -180,7 +192,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-14T06:31:17-05:00",
       "cat": "",
-      "score": 8.2,
+      "score": 8.1,
       "sources": 1,
       "angle": "",
       "topic": "Science"
