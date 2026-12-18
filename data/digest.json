@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:21:16.468861+00:00",
+  "updated": "2026-12-18T12:14:10.711741+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-17T22:16:36+00:00",
       "cat": "AI Security",
-      "score": 23.6,
+      "score": 22.3,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-17T19:55:41+00:00",
       "cat": "Industry",
-      "score": 22.9,
+      "score": 21.6,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-17T15:21:16+00:00",
       "cat": "AI Safety",
-      "score": 16.3,
+      "score": 15.0,
       "sources": 1,
       "angle": ""
     },
@@ -44,18 +44,18 @@
       "publication": "Wired",
       "date": "2026-12-17T21:19:42+00:00",
       "cat": "AI Policy",
-      "score": 15.3,
+      "score": 14.0,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "desc": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "publication": "TechCrunch",
       "date": "2026-12-18T01:32:25+00:00",
       "cat": "Model Releases",
-      "score": 14.7,
+      "score": 13.4,
       "sources": 1,
       "angle": ""
     }
@@ -68,18 +68,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-17T21:30:07+00:00",
       "cat": "AI Security",
-      "score": 23.4,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-      "desc": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-      "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-      "publication": "Dark Reading",
-      "date": "2026-12-16T22:23:17+00:00",
-      "cat": "AI Security",
-      "score": 20.7,
+      "score": 22.1,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +79,40 @@
       "publication": "CyberScoop",
       "date": "2026-12-17T12:00:00+00:00",
       "cat": "AI Security",
-      "score": 20.2,
+      "score": 18.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "desc": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+      "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "publication": "Wired",
+      "date": "2026-12-18T12:00:00+00:00",
+      "cat": "Industry",
+      "score": 18.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "desc": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+      "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+      "publication": "Wired",
+      "date": "2026-12-18T11:00:00+00:00",
+      "cat": "Industry",
+      "score": 18.6,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+      "desc": "As Long as You’re Honest About Your Polycule and Don’t Care if Your Mom Finds Out",
+      "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+      "publication": "Wired",
+      "date": "2026-12-18T10:30:00+00:00",
+      "cat": "Industry",
+      "score": 18.4,
       "sources": 1,
       "angle": ""
     },
@@ -101,29 +123,7 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-17T09:40:09+00:00",
       "cat": "AI Security",
-      "score": 16.4,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "desc": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "publication": "TechCrunch",
-      "date": "2026-12-16T22:01:11+00:00",
-      "cat": "AI Security",
-      "score": 15.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "desc": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "publication": "TechCrunch",
-      "date": "2026-12-16T20:48:54+00:00",
-      "cat": "AI Safety",
-      "score": 15.2,
+      "score": 15.1,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +134,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T01:02:00+00:00",
       "cat": "Industry",
-      "score": 14.6,
+      "score": 13.3,
       "sources": 1,
       "angle": ""
     },
@@ -145,7 +145,7 @@
       "publication": "Wired",
       "date": "2026-12-17T18:42:51+00:00",
       "cat": "Model Releases",
-      "score": 14.5,
+      "score": 13.2,
       "sources": 1,
       "angle": ""
     },
@@ -156,7 +156,7 @@
       "publication": "Wired",
       "date": "2026-12-17T18:16:09+00:00",
       "cat": "Industry",
-      "score": 14.3,
+      "score": 13.0,
       "sources": 1,
       "angle": ""
     },
@@ -167,7 +167,7 @@
       "publication": "Wired",
       "date": "2026-12-17T17:00:00+00:00",
       "cat": "Industry",
-      "score": 13.9,
+      "score": 12.6,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +180,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-14T06:31:17-05:00",
       "cat": "",
-      "score": 8.3,
+      "score": 8.2,
       "sources": 1,
       "angle": "",
       "topic": "Science"
