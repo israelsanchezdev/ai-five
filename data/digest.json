@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:14:44.610555+00:00",
+  "updated": "2026-12-18T20:33:34.027499+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,29 +11,29 @@
       "publication": "CyberScoop",
       "date": "2026-12-18T17:00:00+00:00",
       "cat": "AI Security",
-      "score": 26.6,
+      "score": 25.8,
       "sources": 1,
       "angle": ""
     },
     {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "desc": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "desc": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "publication": "TechCrunch",
       "date": "2026-12-17T22:16:36+00:00",
       "cat": "AI Security",
-      "score": 20.3,
+      "score": 19.6,
       "sources": 1,
       "angle": ""
     },
     {
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "desc": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "desc": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
       "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "publication": "TechCrunch",
       "date": "2026-12-17T19:55:41+00:00",
       "cat": "Industry",
-      "score": 19.6,
+      "score": 18.8,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "Wired",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "AI Policy",
-      "score": 18.3,
+      "score": 17.5,
       "sources": 1,
       "angle": ""
     },
@@ -55,7 +55,7 @@
       "publication": "Wired",
       "date": "2026-12-18T12:00:00+00:00",
       "cat": "Industry",
-      "score": 16.9,
+      "score": 16.1,
       "sources": 1,
       "angle": ""
     }
@@ -68,7 +68,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-17T21:30:07+00:00",
       "cat": "AI Security",
-      "score": 20.1,
+      "score": 19.3,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-17T12:00:00+00:00",
       "cat": "AI Security",
-      "score": 16.9,
+      "score": 16.1,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +90,7 @@
       "publication": "Wired",
       "date": "2026-12-18T11:00:00+00:00",
       "cat": "Industry",
-      "score": 16.6,
+      "score": 15.8,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,7 @@
       "publication": "Wired",
       "date": "2026-12-18T10:30:00+00:00",
       "cat": "Industry",
-      "score": 16.4,
+      "score": 15.6,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +112,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "Industry",
-      "score": 16.3,
+      "score": 15.5,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +123,7 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-17T09:40:09+00:00",
       "cat": "AI Security",
-      "score": 13.1,
+      "score": 12.4,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +134,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-17T15:21:16+00:00",
       "cat": "AI Safety",
-      "score": 13.0,
+      "score": 12.3,
       "sources": 1,
       "angle": ""
     },
@@ -145,7 +145,7 @@
       "publication": "Wired",
       "date": "2026-12-17T21:19:42+00:00",
       "cat": "AI Policy",
-      "score": 12.0,
+      "score": 11.3,
       "sources": 1,
       "angle": ""
     },
@@ -156,7 +156,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T01:32:25+00:00",
       "cat": "Model Releases",
-      "score": 11.4,
+      "score": 10.7,
       "sources": 1,
       "angle": ""
     },
@@ -167,7 +167,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T01:02:00+00:00",
       "cat": "Industry",
-      "score": 11.3,
+      "score": 10.5,
       "sources": 1,
       "angle": ""
     }
@@ -180,10 +180,22 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 11.4,
+      "score": 11.3,
       "sources": 1,
       "angle": "",
       "topic": "Health"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "desc": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "publication": "Google",
+      "date": "2026-12-18T16:00:00+00:00",
+      "cat": "",
+      "score": 9.9,
+      "sources": 1,
+      "angle": "",
+      "topic": "AI for good"
     },
     {
       "title": "Tiny wires that outperform copper could revolutionize computer chips",
@@ -192,7 +204,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-14T06:31:17-05:00",
       "cat": "",
-      "score": 8.1,
+      "score": 8.0,
       "sources": 1,
       "angle": "",
       "topic": "Science"
