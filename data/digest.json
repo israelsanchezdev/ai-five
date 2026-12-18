@@ -1,9 +1,20 @@
 {
-  "updated": "2026-12-18T16:54:09.048263+00:00",
+  "updated": "2026-12-18T17:55:11.823259+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
+    {
+      "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
+      "desc": "Citing an AI-accelerated threat landscape, Microsoft moves up its migration deadline to the end of 2027 and joins a Linux Foundation alliance to standardize the switch.",
+      "link": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+      "publication": "CyberScoop",
+      "date": "2026-12-18T17:00:00+00:00",
+      "cat": "AI Security",
+      "score": 26.7,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "desc": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
@@ -11,7 +22,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-17T22:16:36+00:00",
       "cat": "AI Security",
-      "score": 20.8,
+      "score": 20.5,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +33,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-17T19:55:41+00:00",
       "cat": "Industry",
-      "score": 20.0,
+      "score": 19.7,
       "sources": 1,
       "angle": ""
     },
@@ -33,29 +44,18 @@
       "publication": "Wired",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "AI Policy",
-      "score": 18.7,
+      "score": 18.4,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "desc": "The feature is powered by a new model called GPT-Live-1.2",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "publication": "TechCrunch",
-      "date": "2026-12-18T16:00:00+00:00",
-      "cat": "Model Releases",
-      "score": 16.7,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "desc": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "publication": "TechCrunch",
-      "date": "2026-12-17T15:21:16+00:00",
-      "cat": "AI Safety",
-      "score": 13.5,
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "desc": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+      "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "publication": "Wired",
+      "date": "2026-12-18T12:00:00+00:00",
+      "cat": "Industry",
+      "score": 17.0,
       "sources": 1,
       "angle": ""
     }
@@ -68,7 +68,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-17T21:30:07+00:00",
       "cat": "AI Security",
-      "score": 20.5,
+      "score": 20.2,
       "sources": 1,
       "angle": ""
     },
@@ -79,18 +79,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-17T12:00:00+00:00",
       "cat": "AI Security",
-      "score": 17.4,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-      "desc": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-      "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-      "publication": "Wired",
-      "date": "2026-12-18T12:00:00+00:00",
-      "cat": "Industry",
-      "score": 17.4,
+      "score": 17.0,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +90,7 @@
       "publication": "Wired",
       "date": "2026-12-18T11:00:00+00:00",
       "cat": "Industry",
-      "score": 17.0,
+      "score": 16.7,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +101,18 @@
       "publication": "Wired",
       "date": "2026-12-18T10:30:00+00:00",
       "cat": "Industry",
-      "score": 16.9,
+      "score": 16.5,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "desc": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "publication": "TechCrunch",
+      "date": "2026-12-18T16:00:00+00:00",
+      "cat": "Industry",
+      "score": 16.4,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +123,18 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-17T09:40:09+00:00",
       "cat": "AI Security",
-      "score": 13.6,
+      "score": 13.2,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "desc": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "publication": "TechCrunch",
+      "date": "2026-12-17T15:21:16+00:00",
+      "cat": "AI Safety",
+      "score": 13.1,
       "sources": 1,
       "angle": ""
     },
@@ -134,18 +145,18 @@
       "publication": "Wired",
       "date": "2026-12-17T21:19:42+00:00",
       "cat": "AI Policy",
-      "score": 12.5,
+      "score": 12.1,
       "sources": 1,
       "angle": ""
     },
     {
       "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "desc": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "desc": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "publication": "TechCrunch",
       "date": "2026-12-18T01:32:25+00:00",
       "cat": "Model Releases",
-      "score": 11.9,
+      "score": 11.5,
       "sources": 1,
       "angle": ""
     },
@@ -156,18 +167,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T01:02:00+00:00",
       "cat": "Industry",
-      "score": 11.7,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "desc": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-      "publication": "Wired",
-      "date": "2026-12-17T18:42:51+00:00",
-      "cat": "Model Releases",
-      "score": 11.6,
+      "score": 11.4,
       "sources": 1,
       "angle": ""
     }
