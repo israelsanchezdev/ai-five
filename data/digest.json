@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:32:58.477933+00:00",
+  "updated": "2026-12-19T06:17:13.896933+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,18 @@
       "publication": "Dark Reading",
       "date": "2026-12-18T21:36:22+00:00",
       "cat": "AI Security",
-      "score": 31.0,
+      "score": 29.1,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
+      "desc": "Citing an AI-accelerated threat landscape, Microsoft moves up its migration deadline to the end of 2027 and joins a Linux Foundation alliance to standardize the switch.",
+      "link": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+      "publication": "CyberScoop",
+      "date": "2026-12-18T17:00:00+00:00",
+      "cat": "AI Security",
+      "score": 22.6,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +33,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T20:48:26+00:00",
       "cat": "AI Safety",
-      "score": 20.8,
+      "score": 18.8,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +44,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-17T19:55:41+00:00",
       "cat": "Industry",
-      "score": 17.5,
+      "score": 15.5,
       "sources": 1,
       "angle": ""
     },
@@ -44,34 +55,12 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T22:19:44+00:00",
       "cat": "Model Releases",
-      "score": 16.3,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "desc": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "publication": "Wired",
-      "date": "2026-12-18T16:00:00+00:00",
-      "cat": "AI Policy",
-      "score": 16.2,
+      "score": 14.3,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
-    {
-      "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
-      "desc": "Citing an AI-accelerated threat landscape, Microsoft moves up its migration deadline to the end of 2027 and joins a Linux Foundation alliance to standardize the switch.",
-      "link": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
-      "publication": "CyberScoop",
-      "date": "2026-12-18T17:00:00+00:00",
-      "cat": "AI Security",
-      "score": 24.5,
-      "sources": 1,
-      "angle": ""
-    },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "desc": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
@@ -79,7 +68,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T23:43:27+00:00",
       "cat": "AI Security",
-      "score": 21.7,
+      "score": 19.8,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +79,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-17T22:16:36+00:00",
       "cat": "AI Security",
-      "score": 18.2,
+      "score": 16.3,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +90,18 @@
       "publication": "Dark Reading",
       "date": "2026-12-17T21:30:07+00:00",
       "cat": "AI Security",
-      "score": 18.0,
+      "score": 16.1,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "desc": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "publication": "Wired",
+      "date": "2026-12-18T16:00:00+00:00",
+      "cat": "AI Policy",
+      "score": 14.2,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +112,7 @@
       "publication": "Wired",
       "date": "2026-12-18T12:00:00+00:00",
       "cat": "Industry",
-      "score": 14.8,
+      "score": 12.9,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +123,7 @@
       "publication": "Wired",
       "date": "2026-12-18T11:00:00+00:00",
       "cat": "Industry",
-      "score": 14.5,
+      "score": 12.6,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +134,7 @@
       "publication": "Wired",
       "date": "2026-12-18T10:30:00+00:00",
       "cat": "Industry",
-      "score": 14.3,
+      "score": 12.4,
       "sources": 1,
       "angle": ""
     },
@@ -145,18 +145,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "Industry",
-      "score": 14.2,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "desc": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "publication": "TechCrunch",
-      "date": "2026-12-17T15:21:16+00:00",
-      "cat": "AI Safety",
-      "score": 10.9,
+      "score": 12.2,
       "sources": 1,
       "angle": ""
     },
@@ -167,7 +156,18 @@
       "publication": "Wired",
       "date": "2026-12-17T21:19:42+00:00",
       "cat": "AI Policy",
-      "score": 9.9,
+      "score": 8.0,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "desc": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "publication": "TechCrunch",
+      "date": "2026-12-18T01:32:25+00:00",
+      "cat": "Model Releases",
+      "score": 7.4,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +180,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 11.2,
+      "score": 11.1,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -192,7 +192,7 @@
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 9.8,
+      "score": 9.7,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
@@ -204,7 +204,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-14T06:31:17-05:00",
       "cat": "",
-      "score": 7.9,
+      "score": 7.8,
       "sources": 1,
       "angle": "",
       "topic": "Science"
