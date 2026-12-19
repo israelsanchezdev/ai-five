@@ -1,9 +1,31 @@
 {
-  "updated": "2026-12-19T06:17:13.896933+00:00",
+  "updated": "2026-12-19T13:16:16.217271+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
+    {
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "desc": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "publication": "Wired",
+      "date": "2026-12-19T13:00:00+00:00",
+      "cat": "Industry",
+      "score": 28.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "desc": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "publication": "Wired",
+      "date": "2026-12-19T11:00:00+00:00",
+      "cat": "Industry",
+      "score": 28.2,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
       "desc": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
@@ -11,7 +33,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-18T21:36:22+00:00",
       "cat": "AI Security",
-      "score": 29.1,
+      "score": 26.8,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +44,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-18T17:00:00+00:00",
       "cat": "AI Security",
-      "score": 22.6,
+      "score": 20.2,
       "sources": 1,
       "angle": ""
     },
@@ -33,29 +55,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T20:48:26+00:00",
       "cat": "AI Safety",
-      "score": 18.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "desc": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "publication": "TechCrunch",
-      "date": "2026-12-17T19:55:41+00:00",
-      "cat": "Industry",
-      "score": 15.5,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "desc": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "publication": "TechCrunch",
-      "date": "2026-12-18T22:19:44+00:00",
-      "cat": "Model Releases",
-      "score": 14.3,
+      "score": 16.5,
       "sources": 1,
       "angle": ""
     }
@@ -68,29 +68,18 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T23:43:27+00:00",
       "cat": "AI Security",
-      "score": 19.8,
+      "score": 17.5,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "desc": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "desc": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "publication": "TechCrunch",
-      "date": "2026-12-17T22:16:36+00:00",
-      "cat": "AI Security",
-      "score": 16.3,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-      "desc": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-      "publication": "Dark Reading",
-      "date": "2026-12-17T21:30:07+00:00",
-      "cat": "AI Security",
-      "score": 16.1,
+      "date": "2026-12-18T22:19:44+00:00",
+      "cat": "Model Releases",
+      "score": 12.0,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +90,7 @@
       "publication": "Wired",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "AI Policy",
-      "score": 14.2,
+      "score": 11.9,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +101,7 @@
       "publication": "Wired",
       "date": "2026-12-18T12:00:00+00:00",
       "cat": "Industry",
-      "score": 12.9,
+      "score": 10.6,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +112,7 @@
       "publication": "Wired",
       "date": "2026-12-18T11:00:00+00:00",
       "cat": "Industry",
-      "score": 12.6,
+      "score": 10.2,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +123,7 @@
       "publication": "Wired",
       "date": "2026-12-18T10:30:00+00:00",
       "cat": "Industry",
-      "score": 12.4,
+      "score": 10.1,
       "sources": 1,
       "angle": ""
     },
@@ -145,18 +134,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "Industry",
-      "score": 12.2,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-      "desc": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
-      "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-      "publication": "Wired",
-      "date": "2026-12-17T21:19:42+00:00",
-      "cat": "AI Policy",
-      "score": 8.0,
+      "score": 9.9,
       "sources": 1,
       "angle": ""
     },
@@ -167,7 +145,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T01:32:25+00:00",
       "cat": "Model Releases",
-      "score": 7.4,
+      "score": 5.1,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +158,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 11.1,
+      "score": 10.9,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -192,7 +170,7 @@
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 9.7,
+      "score": 9.5,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
@@ -204,7 +182,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-14T06:31:17-05:00",
       "cat": "",
-      "score": 7.8,
+      "score": 7.6,
       "sources": 1,
       "angle": "",
       "topic": "Science"
