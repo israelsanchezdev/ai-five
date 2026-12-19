@@ -1,9 +1,31 @@
 {
-  "updated": "2026-12-19T17:41:59.970574+00:00",
+  "updated": "2026-12-19T21:24:09.442324+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
+    {
+      "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
+      "desc": "In October this year, an AI agent broke into a South American lender. The agent was able to forge a tunnel into the bank’s network via a service that turned documents into PDFs, but also accepted their malicious commands.",
+      "link": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/",
+      "publication": "forbes.com",
+      "date": "2026-12-19T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 27.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Agente IA hacker per 54 ore in una finanziaria, Group-IB svela i log",
+      "desc": "Un agente IA ha lavorato per più di 54 ore dentro una finanziaria sudamericana, tra il 31 ottobre e il 3 novembre 2026, scrivendo oltre 2.000 modelli di attacco e circa 400 script fino a contare 15,6 milioni di record nelle sue banche…",
+      "link": "https://pasqualepillitteri.it/news/42554/agente-ia-hacker-finanziaria-group-ib",
+      "publication": "pasqualepillitteri.it",
+      "date": "2026-12-19T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 27.9,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
       "desc": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
@@ -11,7 +33,7 @@
       "publication": "Wired",
       "date": "2026-12-19T13:00:00+00:00",
       "cat": "Industry",
-      "score": 27.4,
+      "score": 26.2,
       "sources": 1,
       "angle": ""
     },
@@ -22,10 +44,23 @@
       "publication": "Wired",
       "date": "2026-12-19T11:00:00+00:00",
       "cat": "Industry",
-      "score": 26.8,
+      "score": 25.5,
       "sources": 1,
       "angle": ""
     },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "desc": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "publication": "TechCrunch",
+      "date": "2026-12-19T20:05:57+00:00",
+      "cat": "AI Safety",
+      "score": 21.6,
+      "sources": 1,
+      "angle": ""
+    }
+  ],
+  "pool": [
     {
       "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
       "desc": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
@@ -33,7 +68,40 @@
       "publication": "Dark Reading",
       "date": "2026-12-18T21:36:22+00:00",
       "cat": "AI Security",
-      "score": 25.3,
+      "score": 24.1,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Group-IB recovers logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records",
+      "desc": "Group-IB, a leading creator of predictive cybersecurity technologies to investigate, prevent, and fight digital crime, has today published Heist on Autopilot, a report on AI-driven attacks on financial organizations.",
+      "link": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
+      "publication": "group-ib.com",
+      "date": "2026-12-19T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 22.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "OpenAI agents went the long way round for UN data",
+      "desc": "OpenAI agents apparently spent two months hammering a United Nations (UN) data API, trying increasingly creative ways to bypass the barriers they encountered.",
+      "link": "https://www.theregister.com/ai-and-ml/2026/09/28/openai-agents-went-the-long-way-round-for-un-data/5299452",
+      "publication": "theregister.com",
+      "date": "2026-12-19T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 22.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "CyberSuperMan’s Intrusion: How an AI Agent Targeted Micro-Lending Platforms",
+      "desc": "Introduction In early November 2026, Group-IB’s monitoring of malicious infrastructure flagged a group of servers exposing the consoles of AI offensive frameworks.",
+      "link": "https://www.group-ib.com/blog/cybersuperman-ai-agent/",
+      "publication": "group-ib.com",
+      "date": "2026-12-19T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 17.9,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +112,29 @@
       "publication": "CyberScoop",
       "date": "2026-12-18T17:00:00+00:00",
       "cat": "AI Security",
-      "score": 18.8,
+      "score": 17.5,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "desc": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "publication": "TechCrunch",
+      "date": "2026-12-19T20:43:28+00:00",
+      "cat": "Industry",
+      "score": 16.8,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "desc": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "publication": "TechCrunch",
+      "date": "2026-12-18T23:43:27+00:00",
+      "cat": "AI Security",
+      "score": 14.8,
       "sources": 1,
       "angle": ""
     },
@@ -55,86 +145,29 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T20:48:26+00:00",
       "cat": "AI Safety",
-      "score": 15.0,
-      "sources": 1,
-      "angle": ""
-    }
-  ],
-  "pool": [
-    {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "desc": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "publication": "TechCrunch",
-      "date": "2026-12-18T23:43:27+00:00",
-      "cat": "AI Security",
-      "score": 16.0,
+      "score": 13.8,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "desc": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "publication": "TechCrunch",
-      "date": "2026-12-18T22:19:44+00:00",
+      "title": "An AI agent spent 54 hours inside a lender. Its files show what the human kept for itself",
+      "desc": "Methodology & disclaimer How this piece was researched. The starting point was Group-IB's reconstruction of 10 December 2026, read in full, with its same-day press release.",
+      "link": "https://www.foliodefence.com/blog/an-ai-agent-spent-54-hours-inside-a-lender-its-files-show-what-the-human-kept/",
+      "publication": "foliodefence.com",
+      "date": "2026-12-19T00:00:00+00:00",
       "cat": "Model Releases",
-      "score": 10.5,
+      "score": 12.9,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "desc": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "publication": "Wired",
-      "date": "2026-12-18T16:00:00+00:00",
-      "cat": "AI Policy",
-      "score": 10.4,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-      "desc": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-      "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-      "publication": "Wired",
-      "date": "2026-12-18T12:00:00+00:00",
+      "title": "Agente de IA é usado em invasão com acesso potencial a 15,6 milhões de registros",
+      "desc": "Uma investigação da Group-IB descreveu o uso de um agente de inteligência artificial numa invasão a uma instituição financeira não bancária da América do Sul.",
+      "link": "https://guiadeti.com.br/noticias/agente-ia-invasao-financeira-sul-americana-54-horas/",
+      "publication": "guiadeti.com.br",
+      "date": "2026-12-19T00:00:00+00:00",
       "cat": "Industry",
-      "score": 9.1,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "desc": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-      "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-      "publication": "Wired",
-      "date": "2026-12-18T11:00:00+00:00",
-      "cat": "Industry",
-      "score": 8.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-      "desc": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
-      "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-      "publication": "Wired",
-      "date": "2026-12-18T10:30:00+00:00",
-      "cat": "Industry",
-      "score": 8.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "desc": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "publication": "TechCrunch",
-      "date": "2026-12-18T16:00:00+00:00",
-      "cat": "Industry",
-      "score": 8.4,
+      "score": 12.9,
       "sources": 1,
       "angle": ""
     }
@@ -147,7 +180,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 10.8,
+      "score": 10.7,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -159,7 +192,7 @@
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 9.4,
+      "score": 9.3,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
@@ -171,7 +204,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-14T06:31:17-05:00",
       "cat": "",
-      "score": 7.5,
+      "score": 7.4,
       "sources": 1,
       "angle": "",
       "topic": "Science"
