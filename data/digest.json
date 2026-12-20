@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:28:30.804234+00:00",
+  "updated": "2026-12-20T22:27:25.650510+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-20T17:26:34+00:00",
       "cat": "AI Safety",
-      "score": 21.7,
+      "score": 20.3,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "Wired",
       "date": "2026-12-19T13:00:00+00:00",
       "cat": "Industry",
-      "score": 19.2,
+      "score": 17.8,
       "sources": 1,
       "angle": ""
     },
@@ -33,18 +33,18 @@
       "publication": "Wired",
       "date": "2026-12-19T11:00:00+00:00",
       "cat": "Industry",
-      "score": 18.5,
+      "score": 17.2,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "desc": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "publication": "Wired",
-      "date": "2026-12-20T10:30:00+00:00",
-      "cat": "Industry",
-      "score": 16.3,
+      "title": "US Senate passes new chip export controls",
+      "desc": "The House could take up the bill on Monday.",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "publication": "TechCrunch",
+      "date": "2026-12-20T21:05:06+00:00",
+      "cat": "AI Policy",
+      "score": 16.5,
       "sources": 1,
       "angle": ""
     },
@@ -55,12 +55,34 @@
       "publication": "TechCrunch",
       "date": "2026-12-19T20:05:57+00:00",
       "cat": "AI Safety",
-      "score": 14.5,
+      "score": 13.2,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "desc": "\"If it replaces human creativity, then there's a problem.\"",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "publication": "TechCrunch",
+      "date": "2026-12-20T21:48:42+00:00",
+      "cat": "Industry",
+      "score": 16.8,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "desc": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "publication": "Wired",
+      "date": "2026-12-20T10:30:00+00:00",
+      "cat": "Industry",
+      "score": 15.0,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
       "desc": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
@@ -68,7 +90,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-20T16:10:00+00:00",
       "cat": "Industry",
-      "score": 16.2,
+      "score": 14.9,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +101,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-19T20:43:28+00:00",
       "cat": "Industry",
-      "score": 9.7,
+      "score": 8.4,
       "sources": 1,
       "angle": ""
     }
@@ -92,7 +114,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 10.2,
+      "score": 10.1,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -104,7 +126,7 @@
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 8.8,
+      "score": 8.7,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
@@ -116,7 +138,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-14T06:31:17-05:00",
       "cat": "",
-      "score": 6.9,
+      "score": 6.8,
       "sources": 1,
       "angle": "",
       "topic": "Science"
