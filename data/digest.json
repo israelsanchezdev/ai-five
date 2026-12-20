@@ -1,9 +1,20 @@
 {
-  "updated": "2026-12-20T13:25:05.955652+00:00",
+  "updated": "2026-12-20T18:28:30.804234+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "desc": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "publication": "TechCrunch",
+      "date": "2026-12-20T17:26:34+00:00",
+      "cat": "AI Safety",
+      "score": 21.7,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
       "desc": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
@@ -11,7 +22,7 @@
       "publication": "Wired",
       "date": "2026-12-19T13:00:00+00:00",
       "cat": "Industry",
-      "score": 20.9,
+      "score": 19.2,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +33,7 @@
       "publication": "Wired",
       "date": "2026-12-19T11:00:00+00:00",
       "cat": "Industry",
-      "score": 20.2,
+      "score": 18.5,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +44,7 @@
       "publication": "Wired",
       "date": "2026-12-20T10:30:00+00:00",
       "cat": "Industry",
-      "score": 18.0,
+      "score": 16.3,
       "sources": 1,
       "angle": ""
     },
@@ -44,6 +55,19 @@
       "publication": "TechCrunch",
       "date": "2026-12-19T20:05:57+00:00",
       "cat": "AI Safety",
+      "score": 14.5,
+      "sources": 1,
+      "angle": ""
+    }
+  ],
+  "pool": [
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "desc": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "publication": "TechCrunch",
+      "date": "2026-12-20T16:10:00+00:00",
+      "cat": "Industry",
       "score": 16.2,
       "sources": 1,
       "angle": ""
@@ -55,12 +79,11 @@
       "publication": "TechCrunch",
       "date": "2026-12-19T20:43:28+00:00",
       "cat": "Industry",
-      "score": 11.4,
+      "score": 9.7,
       "sources": 1,
       "angle": ""
     }
   ],
-  "pool": [],
   "good": [
     {
       "title": "AI could spot early signs of Alzheimer’s in under a minute",
@@ -69,7 +92,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 10.3,
+      "score": 10.2,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -81,7 +104,7 @@
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 8.9,
+      "score": 8.8,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
@@ -93,7 +116,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-14T06:31:17-05:00",
       "cat": "",
-      "score": 7.0,
+      "score": 6.9,
       "sources": 1,
       "angle": "",
       "topic": "Science"
