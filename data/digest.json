@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:24:09.442324+00:00",
+  "updated": "2026-12-20T01:00:32.484701+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "forbes.com",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 27.9,
+      "score": 26.7,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "pasqualepillitteri.it",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 27.9,
+      "score": 26.7,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,7 @@
       "publication": "Wired",
       "date": "2026-12-19T13:00:00+00:00",
       "cat": "Industry",
-      "score": 26.2,
+      "score": 25.0,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "Wired",
       "date": "2026-12-19T11:00:00+00:00",
       "cat": "Industry",
-      "score": 25.5,
+      "score": 24.3,
       "sources": 1,
       "angle": ""
     },
@@ -55,7 +55,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-19T20:05:57+00:00",
       "cat": "AI Safety",
-      "score": 21.6,
+      "score": 20.4,
       "sources": 1,
       "angle": ""
     }
@@ -68,7 +68,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-18T21:36:22+00:00",
       "cat": "AI Security",
-      "score": 24.1,
+      "score": 22.9,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "group-ib.com",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 22.9,
+      "score": 21.7,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +90,7 @@
       "publication": "theregister.com",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 22.9,
+      "score": 21.7,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,7 @@
       "publication": "group-ib.com",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 17.9,
+      "score": 16.7,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +112,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-18T17:00:00+00:00",
       "cat": "AI Security",
-      "score": 17.5,
+      "score": 16.3,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +123,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-19T20:43:28+00:00",
       "cat": "Industry",
-      "score": 16.8,
+      "score": 15.6,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +134,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T23:43:27+00:00",
       "cat": "AI Security",
-      "score": 14.8,
+      "score": 13.6,
       "sources": 1,
       "angle": ""
     },
@@ -145,7 +145,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-18T20:48:26+00:00",
       "cat": "AI Safety",
-      "score": 13.8,
+      "score": 12.6,
       "sources": 1,
       "angle": ""
     },
@@ -156,7 +156,7 @@
       "publication": "foliodefence.com",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "Model Releases",
-      "score": 12.9,
+      "score": 11.7,
       "sources": 1,
       "angle": ""
     },
@@ -167,7 +167,7 @@
       "publication": "guiadeti.com.br",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "Industry",
-      "score": 12.9,
+      "score": 11.7,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +180,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 10.7,
+      "score": 10.6,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -192,7 +192,7 @@
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 9.3,
+      "score": 9.2,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
@@ -204,7 +204,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-14T06:31:17-05:00",
       "cat": "",
-      "score": 7.4,
+      "score": 7.3,
       "sources": 1,
       "angle": "",
       "topic": "Science"
