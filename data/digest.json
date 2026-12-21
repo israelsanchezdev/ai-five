@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:20:02.460074+00:00",
+  "updated": "2026-12-21T21:46:06.340237+00:00",
   "news_window_hours": 84,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "censys.com",
       "date": "2026-12-21T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 32.0,
+      "score": 31.9,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-21T19:59:49+00:00",
       "cat": "AI Security",
-      "score": 31.8,
+      "score": 31.7,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,7 @@
       "publication": "Wired",
       "date": "2026-12-21T12:00:00+00:00",
       "cat": "Industry",
-      "score": 27.7,
+      "score": 27.6,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-21T18:13:37+00:00",
       "cat": "AI Safety",
-      "score": 21.6,
+      "score": 21.5,
       "sources": 1,
       "angle": ""
     },
@@ -68,7 +68,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-21T11:14:11+00:00",
       "cat": "AI Security",
-      "score": 25.6,
+      "score": 25.5,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +90,7 @@
       "publication": "forbes.com",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 25.1,
+      "score": 25.0,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,18 @@
       "publication": "pasqualepillitteri.it",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 25.1,
+      "score": 25.0,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "desc": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "publication": "TechCrunch",
+      "date": "2026-12-21T21:35:40+00:00",
+      "cat": "AI Security",
+      "score": 22.0,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +123,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-18T21:36:22+00:00",
       "cat": "AI Security",
-      "score": 21.8,
+      "score": 21.7,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +134,7 @@
       "publication": "Wired",
       "date": "2026-12-19T13:00:00+00:00",
       "cat": "Industry",
-      "score": 21.0,
+      "score": 20.9,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +145,7 @@
       "publication": "Wired",
       "date": "2026-12-19T11:00:00+00:00",
       "cat": "Industry",
-      "score": 20.7,
+      "score": 20.6,
       "sources": 1,
       "angle": ""
     },
@@ -145,7 +156,7 @@
       "publication": "group-ib.com",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 20.1,
+      "score": 20.0,
       "sources": 1,
       "angle": ""
     },
@@ -156,18 +167,7 @@
       "publication": "theregister.com",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 20.1,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Anthropic Model Leaks Internal Key via ‘Spontaneous Misalignment’",
-      "desc": "Earlier this year, an early snapshot of an unreleased Anthropic frontier model leaked a live internal access token, bypassing the safety gateways, onto an external website via cURL. The guardrail monitors didn’t catch it.",
-      "link": "https://techstrong.ai/ai-governance/anthropic-model-leaks-internal-key-via-spontaneous-misalignment/",
-      "publication": "techstrong.ai",
-      "date": "2026-12-19T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 20.1,
+      "score": 20.0,
       "sources": 1,
       "angle": ""
     }
@@ -192,7 +192,7 @@
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 8.2,
+      "score": 8.1,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
