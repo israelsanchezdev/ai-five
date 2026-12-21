@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:27:25.650510+00:00",
+  "updated": "2026-12-21T02:11:14.246495+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,29 +11,29 @@
       "publication": "TechCrunch",
       "date": "2026-12-20T17:26:34+00:00",
       "cat": "AI Safety",
-      "score": 20.3,
+      "score": 19.1,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "desc": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
-      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "publication": "Wired",
-      "date": "2026-12-19T13:00:00+00:00",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "desc": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "publication": "TechCrunch",
+      "date": "2026-12-21T01:00:00+00:00",
       "cat": "Industry",
-      "score": 17.8,
+      "score": 16.6,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "desc": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-      "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-      "publication": "Wired",
-      "date": "2026-12-19T11:00:00+00:00",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "desc": "\"If it replaces human creativity, then there's a problem.\"",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "publication": "TechCrunch",
+      "date": "2026-12-20T21:48:42+00:00",
       "cat": "Industry",
-      "score": 17.2,
+      "score": 15.5,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-20T21:05:06+00:00",
       "cat": "AI Policy",
-      "score": 16.5,
+      "score": 15.3,
       "sources": 1,
       "angle": ""
     },
@@ -55,23 +55,12 @@
       "publication": "TechCrunch",
       "date": "2026-12-19T20:05:57+00:00",
       "cat": "AI Safety",
-      "score": 13.2,
+      "score": 12.0,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
-    {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "desc": "\"If it replaces human creativity, then there's a problem.\"",
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "publication": "TechCrunch",
-      "date": "2026-12-20T21:48:42+00:00",
-      "cat": "Industry",
-      "score": 16.8,
-      "sources": 1,
-      "angle": ""
-    },
     {
       "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
       "desc": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
@@ -79,7 +68,7 @@
       "publication": "Wired",
       "date": "2026-12-20T10:30:00+00:00",
       "cat": "Industry",
-      "score": 15.0,
+      "score": 13.8,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +79,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-20T16:10:00+00:00",
       "cat": "Industry",
-      "score": 14.9,
+      "score": 13.7,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +90,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-19T20:43:28+00:00",
       "cat": "Industry",
-      "score": 8.4,
+      "score": 7.2,
       "sources": 1,
       "angle": ""
     }
@@ -114,7 +103,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 10.1,
+      "score": 10.0,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -126,7 +115,7 @@
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 8.7,
+      "score": 8.6,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
@@ -138,7 +127,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-14T06:31:17-05:00",
       "cat": "",
-      "score": 6.8,
+      "score": 6.7,
       "sources": 1,
       "angle": "",
       "topic": "Science"
