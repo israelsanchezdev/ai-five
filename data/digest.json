@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-21T08:59:14.688809+00:00",
+  "updated": "2026-12-21T12:14:13.186294+00:00",
   "news_window_hours": 84,
   "hook": "",
   "hook_for": "",
   "top5": [
     {
-      "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
-      "desc": "In October this year, an AI agent broke into a South American lender. The agent was able to forge a tunnel into the bank’s network via a service that turned documents into PDFs, but also accepted their malicious commands.",
-      "link": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/",
-      "publication": "forbes.com",
-      "date": "2026-12-19T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 26.9,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Agente IA hacker per 54 ore in una finanziaria, Group-IB svela i log",
-      "desc": "Un agente IA ha lavorato per più di 54 ore dentro una finanziaria sudamericana, tra il 31 ottobre e il 3 novembre 2026, scrivendo oltre 2.000 modelli di attacco e circa 400 script fino a contare 15,6 milioni di record nelle sue banche…",
-      "link": "https://pasqualepillitteri.it/news/42554/agente-ia-hacker-finanziaria-group-ib",
-      "publication": "pasqualepillitteri.it",
-      "date": "2026-12-19T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 26.9,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "desc": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
-      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+      "desc": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+      "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
       "publication": "Wired",
-      "date": "2026-12-19T13:00:00+00:00",
+      "date": "2026-12-21T12:00:00+00:00",
       "cat": "Industry",
-      "score": 22.7,
+      "score": 29.0,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+      "desc": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+      "publication": "Dark Reading",
+      "date": "2026-12-21T11:14:11+00:00",
+      "cat": "AI Security",
+      "score": 26.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+      "desc": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+      "publication": "Dark Reading",
+      "date": "2026-12-21T11:05:15+00:00",
+      "cat": "AI Security",
+      "score": 26.8,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-20T17:26:34+00:00",
       "cat": "AI Safety",
-      "score": 19.8,
+      "score": 19.3,
       "sources": 1,
       "angle": ""
     },
@@ -55,12 +55,34 @@
       "publication": "TechCrunch",
       "date": "2026-12-20T21:05:06+00:00",
       "cat": "AI Policy",
-      "score": 15.3,
+      "score": 14.8,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
+    {
+      "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
+      "desc": "In October this year, an AI agent broke into a South American lender. The agent was able to forge a tunnel into the bank’s network via a service that turned documents into PDFs, but also accepted their malicious commands.",
+      "link": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/",
+      "publication": "forbes.com",
+      "date": "2026-12-19T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 26.4,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Agente IA hacker per 54 ore in una finanziaria, Group-IB svela i log",
+      "desc": "Un agente IA ha lavorato per più di 54 ore dentro una finanziaria sudamericana, tra il 31 ottobre e il 3 novembre 2026, scrivendo oltre 2.000 modelli di attacco e circa 400 script fino a contare 15,6 milioni di record nelle sue banche…",
+      "link": "https://pasqualepillitteri.it/news/42554/agente-ia-hacker-finanziaria-group-ib",
+      "publication": "pasqualepillitteri.it",
+      "date": "2026-12-19T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 26.4,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
       "desc": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
@@ -68,7 +90,18 @@
       "publication": "Dark Reading",
       "date": "2026-12-18T21:36:22+00:00",
       "cat": "AI Security",
-      "score": 23.5,
+      "score": 23.1,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "desc": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "publication": "Wired",
+      "date": "2026-12-19T13:00:00+00:00",
+      "cat": "Industry",
+      "score": 22.3,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +112,7 @@
       "publication": "Wired",
       "date": "2026-12-19T11:00:00+00:00",
       "cat": "Industry",
-      "score": 22.4,
+      "score": 22.0,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +123,7 @@
       "publication": "group-ib.com",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 21.9,
+      "score": 21.4,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +134,7 @@
       "publication": "theregister.com",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 21.9,
+      "score": 21.4,
       "sources": 1,
       "angle": ""
     },
@@ -112,62 +145,29 @@
       "publication": "techstrong.ai",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 21.9,
+      "score": 21.4,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
-      "desc": "Citing an AI-accelerated threat landscape, Microsoft moves up its migration deadline to the end of 2027 and joins a Linux Foundation alliance to standardize the switch.",
-      "link": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
-      "publication": "CyberScoop",
-      "date": "2026-12-18T17:00:00+00:00",
-      "cat": "AI Security",
-      "score": 17.9,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "CyberSuperMan’s Intrusion: How an AI Agent Targeted Micro-Lending Platforms",
-      "desc": "Introduction In early November 2026, Group-IB’s monitoring of malicious infrastructure flagged a group of servers exposing the consoles of AI offensive frameworks.",
-      "link": "https://www.group-ib.com/blog/cybersuperman-ai-agent/",
-      "publication": "group-ib.com",
-      "date": "2026-12-19T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 16.9,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "desc": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "publication": "TechCrunch",
-      "date": "2026-12-19T20:05:57+00:00",
-      "cat": "AI Safety",
-      "score": 16.7,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "desc": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "publication": "TechCrunch",
-      "date": "2026-12-21T01:00:00+00:00",
-      "cat": "Industry",
-      "score": 15.9,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "desc": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "title": "Why People Hate Data Centers This Time Around",
+      "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
       "publication": "Wired",
-      "date": "2026-12-20T10:30:00+00:00",
+      "date": "2026-12-21T11:00:00+00:00",
       "cat": "Industry",
-      "score": 15.8,
+      "score": 18.8,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "desc": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "publication": "Wired",
+      "date": "2026-12-21T11:00:00+00:00",
+      "cat": "Industry",
+      "score": 18.8,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +180,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 9.9,
+      "score": 9.8,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -192,22 +192,10 @@
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 8.5,
+      "score": 8.4,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
-    },
-    {
-      "title": "Tiny wires that outperform copper could revolutionize computer chips",
-      "desc": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
-      "publication": "ScienceDaily",
-      "date": "2026-12-14T06:31:17-05:00",
-      "cat": "",
-      "score": 6.6,
-      "sources": 1,
-      "angle": "",
-      "topic": "Science"
     }
   ],
   "good_pool": [],
