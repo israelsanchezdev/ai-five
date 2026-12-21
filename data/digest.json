@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:14:13.186294+00:00",
+  "updated": "2026-12-21T19:02:01.094087+00:00",
   "news_window_hours": 84,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "Wired",
       "date": "2026-12-21T12:00:00+00:00",
       "cat": "Industry",
-      "score": 29.0,
+      "score": 28.0,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-21T11:14:11+00:00",
       "cat": "AI Security",
-      "score": 26.9,
+      "score": 25.9,
       "sources": 1,
       "angle": ""
     },
@@ -33,29 +33,29 @@
       "publication": "Dark Reading",
       "date": "2026-12-21T11:05:15+00:00",
       "cat": "AI Security",
-      "score": 26.8,
+      "score": 25.9,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "desc": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "desc": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
       "publication": "TechCrunch",
-      "date": "2026-12-20T17:26:34+00:00",
+      "date": "2026-12-21T18:13:37+00:00",
       "cat": "AI Safety",
-      "score": 19.3,
+      "score": 21.9,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "US Senate passes new chip export controls",
-      "desc": "The House could take up the bill on Monday.",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "desc": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
       "publication": "TechCrunch",
-      "date": "2026-12-20T21:05:06+00:00",
-      "cat": "AI Policy",
-      "score": 14.8,
+      "date": "2026-12-21T17:00:00+00:00",
+      "cat": "Model Releases",
+      "score": 16.7,
       "sources": 1,
       "angle": ""
     }
@@ -68,7 +68,7 @@
       "publication": "forbes.com",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 26.4,
+      "score": 25.4,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "pasqualepillitteri.it",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 26.4,
+      "score": 25.4,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +90,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-18T21:36:22+00:00",
       "cat": "AI Security",
-      "score": 23.1,
+      "score": 22.1,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,7 @@
       "publication": "Wired",
       "date": "2026-12-19T13:00:00+00:00",
       "cat": "Industry",
-      "score": 22.3,
+      "score": 21.3,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +112,7 @@
       "publication": "Wired",
       "date": "2026-12-19T11:00:00+00:00",
       "cat": "Industry",
-      "score": 22.0,
+      "score": 21.0,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +123,7 @@
       "publication": "group-ib.com",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 21.4,
+      "score": 20.4,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +134,7 @@
       "publication": "theregister.com",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 21.4,
+      "score": 20.4,
       "sources": 1,
       "angle": ""
     },
@@ -145,18 +145,18 @@
       "publication": "techstrong.ai",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 21.4,
+      "score": 20.4,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Why People Hate Data Centers This Time Around",
-      "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "publication": "Wired",
-      "date": "2026-12-21T11:00:00+00:00",
-      "cat": "Industry",
-      "score": 18.8,
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "desc": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "publication": "TechCrunch",
+      "date": "2026-12-20T17:26:34+00:00",
+      "cat": "AI Safety",
+      "score": 18.3,
       "sources": 1,
       "angle": ""
     },
@@ -167,7 +167,7 @@
       "publication": "Wired",
       "date": "2026-12-21T11:00:00+00:00",
       "cat": "Industry",
-      "score": 18.8,
+      "score": 17.9,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +180,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 9.8,
+      "score": 9.6,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -192,10 +192,22 @@
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 8.4,
+      "score": 8.2,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
+    },
+    {
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "publication": "TechCrunch",
+      "date": "2026-12-21T14:34:10+00:00",
+      "cat": "",
+      "score": 7.4,
+      "sources": 1,
+      "angle": "",
+      "topic": "Accessibility"
     }
   ],
   "good_pool": [],
