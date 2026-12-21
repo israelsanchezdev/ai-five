@@ -1,9 +1,42 @@
 {
-  "updated": "2026-12-21T02:11:14.246495+00:00",
-  "news_window_hours": 36,
+  "updated": "2026-12-21T08:59:14.688809+00:00",
+  "news_window_hours": 84,
   "hook": "",
   "hook_for": "",
   "top5": [
+    {
+      "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
+      "desc": "In October this year, an AI agent broke into a South American lender. The agent was able to forge a tunnel into the bank’s network via a service that turned documents into PDFs, but also accepted their malicious commands.",
+      "link": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/",
+      "publication": "forbes.com",
+      "date": "2026-12-19T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 26.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Agente IA hacker per 54 ore in una finanziaria, Group-IB svela i log",
+      "desc": "Un agente IA ha lavorato per più di 54 ore dentro una finanziaria sudamericana, tra il 31 ottobre e il 3 novembre 2026, scrivendo oltre 2.000 modelli di attacco e circa 400 script fino a contare 15,6 milioni di record nelle sue banche…",
+      "link": "https://pasqualepillitteri.it/news/42554/agente-ia-hacker-finanziaria-group-ib",
+      "publication": "pasqualepillitteri.it",
+      "date": "2026-12-19T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 26.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "desc": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "publication": "Wired",
+      "date": "2026-12-19T13:00:00+00:00",
+      "cat": "Industry",
+      "score": 22.7,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
       "desc": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
@@ -11,29 +44,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-20T17:26:34+00:00",
       "cat": "AI Safety",
-      "score": 19.1,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "desc": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "publication": "TechCrunch",
-      "date": "2026-12-21T01:00:00+00:00",
-      "cat": "Industry",
-      "score": 16.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "desc": "\"If it replaces human creativity, then there's a problem.\"",
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "publication": "TechCrunch",
-      "date": "2026-12-20T21:48:42+00:00",
-      "cat": "Industry",
-      "score": 15.5,
+      "score": 19.8,
       "sources": 1,
       "angle": ""
     },
@@ -47,6 +58,85 @@
       "score": 15.3,
       "sources": 1,
       "angle": ""
+    }
+  ],
+  "pool": [
+    {
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "desc": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "publication": "Dark Reading",
+      "date": "2026-12-18T21:36:22+00:00",
+      "cat": "AI Security",
+      "score": 23.5,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "desc": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "publication": "Wired",
+      "date": "2026-12-19T11:00:00+00:00",
+      "cat": "Industry",
+      "score": 22.4,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Group-IB recovers logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records",
+      "desc": "Group-IB, a leading creator of predictive cybersecurity technologies to investigate, prevent, and fight digital crime, has today published Heist on Autopilot, a report on AI-driven attacks on financial organizations.",
+      "link": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
+      "publication": "group-ib.com",
+      "date": "2026-12-19T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 21.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "OpenAI agents went the long way round for UN data",
+      "desc": "OpenAI agents apparently spent two months hammering a United Nations (UN) data API, trying increasingly creative ways to bypass the barriers they encountered.",
+      "link": "https://www.theregister.com/ai-and-ml/2026/09/28/openai-agents-went-the-long-way-round-for-un-data/5299452",
+      "publication": "theregister.com",
+      "date": "2026-12-19T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 21.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Anthropic Model Leaks Internal Key via ‘Spontaneous Misalignment’",
+      "desc": "Earlier this year, an early snapshot of an unreleased Anthropic frontier model leaked a live internal access token, bypassing the safety gateways, onto an external website via cURL. The guardrail monitors didn’t catch it.",
+      "link": "https://techstrong.ai/ai-governance/anthropic-model-leaks-internal-key-via-spontaneous-misalignment/",
+      "publication": "techstrong.ai",
+      "date": "2026-12-19T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 21.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
+      "desc": "Citing an AI-accelerated threat landscape, Microsoft moves up its migration deadline to the end of 2027 and joins a Linux Foundation alliance to standardize the switch.",
+      "link": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+      "publication": "CyberScoop",
+      "date": "2026-12-18T17:00:00+00:00",
+      "cat": "AI Security",
+      "score": 17.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "CyberSuperMan’s Intrusion: How an AI Agent Targeted Micro-Lending Platforms",
+      "desc": "Introduction In early November 2026, Group-IB’s monitoring of malicious infrastructure flagged a group of servers exposing the consoles of AI offensive frameworks.",
+      "link": "https://www.group-ib.com/blog/cybersuperman-ai-agent/",
+      "publication": "group-ib.com",
+      "date": "2026-12-19T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 16.9,
+      "sources": 1,
+      "angle": ""
     },
     {
       "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
@@ -55,12 +145,21 @@
       "publication": "TechCrunch",
       "date": "2026-12-19T20:05:57+00:00",
       "cat": "AI Safety",
-      "score": 12.0,
+      "score": 16.7,
       "sources": 1,
       "angle": ""
-    }
-  ],
-  "pool": [
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "desc": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "publication": "TechCrunch",
+      "date": "2026-12-21T01:00:00+00:00",
+      "cat": "Industry",
+      "score": 15.9,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
       "desc": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
@@ -68,29 +167,7 @@
       "publication": "Wired",
       "date": "2026-12-20T10:30:00+00:00",
       "cat": "Industry",
-      "score": 13.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "desc": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "publication": "TechCrunch",
-      "date": "2026-12-20T16:10:00+00:00",
-      "cat": "Industry",
-      "score": 13.7,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "desc": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "publication": "TechCrunch",
-      "date": "2026-12-19T20:43:28+00:00",
-      "cat": "Industry",
-      "score": 7.2,
+      "score": 15.8,
       "sources": 1,
       "angle": ""
     }
@@ -103,7 +180,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 10.0,
+      "score": 9.9,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -115,7 +192,7 @@
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 8.6,
+      "score": 8.5,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
@@ -127,7 +204,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-14T06:31:17-05:00",
       "cat": "",
-      "score": 6.7,
+      "score": 6.6,
       "sources": 1,
       "angle": "",
       "topic": "Science"
