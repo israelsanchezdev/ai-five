@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-22T01:29:33.997144+00:00",
-  "news_window_hours": 84,
+  "updated": "2026-12-22T08:58:33.309922+00:00",
+  "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
     {
-      "title": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
-      "desc": "Executive Summary In July 2026, a cyberattack hit multiple water and wastewater facilities in the U.S. Some facilities switched to manual operations and issued boil water advisories.",
-      "link": "https://censys.com/blog/turntag-by-the-numbers-internet-scan-data-versus-attacker-logs/",
-      "publication": "censys.com",
-      "date": "2026-12-21T00:00:00+00:00",
+      "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
+      "desc": "Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage.",
+      "link": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
+      "publication": "CyberScoop",
+      "date": "2026-12-21T19:59:49+00:00",
       "cat": "AI Security",
-      "score": 31.4,
+      "score": 27.7,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "Wired",
       "date": "2026-12-21T12:00:00+00:00",
       "cat": "Industry",
-      "score": 27.1,
+      "score": 22.0,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-21T18:13:37+00:00",
       "cat": "AI Safety",
-      "score": 21.0,
+      "score": 17.1,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "Wired",
       "date": "2026-12-21T21:52:38+00:00",
       "cat": "AI Policy",
-      "score": 18.5,
+      "score": 15.3,
       "sources": 1,
       "angle": ""
     },
@@ -55,20 +55,20 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-21T19:26:41+00:00",
       "cat": "Model Releases",
-      "score": 18.1,
+      "score": 14.5,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
     {
-      "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
-      "desc": "Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage.",
-      "link": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
-      "publication": "CyberScoop",
-      "date": "2026-12-21T19:59:49+00:00",
+      "title": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
+      "desc": "Executive Summary In July 2026, a cyberattack hit multiple water and wastewater facilities in the U.S. Some facilities switched to manual operations and issued boil water advisories.",
+      "link": "https://censys.com/blog/turntag-by-the-numbers-internet-scan-data-versus-attacker-logs/",
+      "publication": "censys.com",
+      "date": "2026-12-21T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 31.2,
+      "score": 24.0,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-21T11:14:11+00:00",
       "cat": "AI Security",
-      "score": 25.0,
+      "score": 19.8,
       "sources": 1,
       "angle": ""
     },
@@ -90,29 +90,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-21T11:05:15+00:00",
       "cat": "AI Security",
-      "score": 24.9,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
-      "desc": "In October this year, an AI agent broke into a South American lender. The agent was able to forge a tunnel into the bank’s network via a service that turned documents into PDFs, but also accepted their malicious commands.",
-      "link": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/",
-      "publication": "forbes.com",
-      "date": "2026-12-19T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 24.5,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Agente IA hacker per 54 ore in una finanziaria, Group-IB svela i log",
-      "desc": "Un agente IA ha lavorato per più di 54 ore dentro una finanziaria sudamericana, tra il 31 ottobre e il 3 novembre 2026, scrivendo oltre 2.000 modelli di attacco e circa 400 script fino a contare 15,6 milioni di record nelle sue banche…",
-      "link": "https://pasqualepillitteri.it/news/42554/agente-ia-hacker-finanziaria-group-ib",
-      "publication": "pasqualepillitteri.it",
-      "date": "2026-12-19T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 24.5,
+      "score": 19.7,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +101,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-21T21:55:48+00:00",
       "cat": "AI Security",
-      "score": 21.5,
+      "score": 18.3,
       "sources": 1,
       "angle": ""
     },
@@ -134,40 +112,62 @@
       "publication": "TechCrunch",
       "date": "2026-12-21T21:35:40+00:00",
       "cat": "AI Security",
-      "score": 21.4,
+      "score": 18.2,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-      "desc": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-      "publication": "Dark Reading",
-      "date": "2026-12-18T21:36:22+00:00",
-      "cat": "AI Security",
-      "score": 21.2,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "desc": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
-      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "publication": "Wired",
-      "date": "2026-12-19T13:00:00+00:00",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "desc": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "publication": "TechCrunch",
+      "date": "2026-12-21T20:14:47+00:00",
       "cat": "Industry",
-      "score": 20.4,
+      "score": 12.8,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "desc": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-      "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-      "publication": "Wired",
-      "date": "2026-12-19T11:00:00+00:00",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "desc": "Pricing will remain the same for both models.",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "publication": "TechCrunch",
+      "date": "2026-12-21T19:30:00+00:00",
+      "cat": "Model Releases",
+      "score": 12.5,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "desc": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "publication": "TechCrunch",
+      "date": "2026-12-21T18:05:35+00:00",
       "cat": "Industry",
-      "score": 20.1,
+      "score": 12.0,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "desc": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "publication": "TechCrunch",
+      "date": "2026-12-21T17:42:29+00:00",
+      "cat": "Industry",
+      "score": 11.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Why People Hate Data Centers This Time Around",
+      "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "publication": "Wired",
+      "date": "2026-12-21T11:00:00+00:00",
+      "cat": "Industry",
+      "score": 11.7,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +180,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 9.5,
+      "score": 9.3,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -192,7 +192,7 @@
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 8.1,
+      "score": 7.9,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
@@ -204,7 +204,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-21T14:34:10+00:00",
       "cat": "",
-      "score": 7.2,
+      "score": 7.1,
       "sources": 1,
       "angle": "",
       "topic": "Accessibility"
