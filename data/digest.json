@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:46:06.340237+00:00",
+  "updated": "2026-12-22T01:29:33.997144+00:00",
   "news_window_hours": 84,
   "hook": "",
   "hook_for": "",
@@ -11,18 +11,7 @@
       "publication": "censys.com",
       "date": "2026-12-21T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 31.9,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
-      "desc": "Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage.",
-      "link": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
-      "publication": "CyberScoop",
-      "date": "2026-12-21T19:59:49+00:00",
-      "cat": "AI Security",
-      "score": 31.7,
+      "score": 31.4,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +22,7 @@
       "publication": "Wired",
       "date": "2026-12-21T12:00:00+00:00",
       "cat": "Industry",
-      "score": 27.6,
+      "score": 27.1,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +33,18 @@
       "publication": "TechCrunch",
       "date": "2026-12-21T18:13:37+00:00",
       "cat": "AI Safety",
-      "score": 21.5,
+      "score": 21.0,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "desc": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "publication": "Wired",
+      "date": "2026-12-21T21:52:38+00:00",
+      "cat": "AI Policy",
+      "score": 18.5,
       "sources": 1,
       "angle": ""
     },
@@ -55,12 +55,23 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-21T19:26:41+00:00",
       "cat": "Model Releases",
-      "score": 18.7,
+      "score": 18.1,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
+    {
+      "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
+      "desc": "Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage.",
+      "link": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
+      "publication": "CyberScoop",
+      "date": "2026-12-21T19:59:49+00:00",
+      "cat": "AI Security",
+      "score": 31.2,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
       "desc": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
@@ -68,7 +79,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-21T11:14:11+00:00",
       "cat": "AI Security",
-      "score": 25.5,
+      "score": 25.0,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +90,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-21T11:05:15+00:00",
       "cat": "AI Security",
-      "score": 25.5,
+      "score": 24.9,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +101,7 @@
       "publication": "forbes.com",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 25.0,
+      "score": 24.5,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +112,18 @@
       "publication": "pasqualepillitteri.it",
       "date": "2026-12-19T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 25.0,
+      "score": 24.5,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "desc": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "publication": "TechCrunch",
+      "date": "2026-12-21T21:55:48+00:00",
+      "cat": "AI Security",
+      "score": 21.5,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +134,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-21T21:35:40+00:00",
       "cat": "AI Security",
-      "score": 22.0,
+      "score": 21.4,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +145,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-18T21:36:22+00:00",
       "cat": "AI Security",
-      "score": 21.7,
+      "score": 21.2,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +156,7 @@
       "publication": "Wired",
       "date": "2026-12-19T13:00:00+00:00",
       "cat": "Industry",
-      "score": 20.9,
+      "score": 20.4,
       "sources": 1,
       "angle": ""
     },
@@ -145,29 +167,7 @@
       "publication": "Wired",
       "date": "2026-12-19T11:00:00+00:00",
       "cat": "Industry",
-      "score": 20.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Group-IB recovers logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records",
-      "desc": "Group-IB, a leading creator of predictive cybersecurity technologies to investigate, prevent, and fight digital crime, has today published Heist on Autopilot, a report on AI-driven attacks on financial organizations.",
-      "link": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
-      "publication": "group-ib.com",
-      "date": "2026-12-19T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 20.0,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "OpenAI agents went the long way round for UN data",
-      "desc": "OpenAI agents apparently spent two months hammering a United Nations (UN) data API, trying increasingly creative ways to bypass the barriers they encountered.",
-      "link": "https://www.theregister.com/ai-and-ml/2026/09/28/openai-agents-went-the-long-way-round-for-un-data/5299452",
-      "publication": "theregister.com",
-      "date": "2026-12-19T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 20.0,
+      "score": 20.1,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +180,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 9.6,
+      "score": 9.5,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -204,7 +204,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-21T14:34:10+00:00",
       "cat": "",
-      "score": 7.3,
+      "score": 7.2,
       "sources": 1,
       "angle": "",
       "topic": "Accessibility"
