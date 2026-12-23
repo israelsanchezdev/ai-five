@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T02:26:45.273175+00:00",
+  "updated": "2026-12-23T10:10:37.551530+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-22T15:46:05+00:00",
       "cat": "AI Security",
-      "score": 28.4,
+      "score": 25.9,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "Wired",
       "date": "2026-12-22T18:00:43+00:00",
       "cat": "AI Security",
-      "score": 26.2,
+      "score": 23.6,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,18 @@
       "publication": "TechCrunch",
       "date": "2026-12-22T13:33:18+00:00",
       "cat": "AI Policy",
-      "score": 22.7,
+      "score": 20.1,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+      "desc": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+      "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+      "publication": "Wired",
+      "date": "2026-12-23T07:00:00+00:00",
+      "cat": "Industry",
+      "score": 17.9,
       "sources": 1,
       "angle": ""
     },
@@ -44,34 +55,12 @@
       "publication": "TechCrunch",
       "date": "2026-12-22T21:13:30+00:00",
       "cat": "Industry",
-      "score": 15.3,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "desc": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "publication": "TechCrunch",
-      "date": "2026-12-22T20:43:51+00:00",
-      "cat": "Industry",
-      "score": 15.1,
+      "score": 12.7,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
-    {
-      "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
-      "desc": "Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage.",
-      "link": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
-      "publication": "CyberScoop",
-      "date": "2026-12-21T19:59:49+00:00",
-      "cat": "AI Security",
-      "score": 21.9,
-      "sources": 1,
-      "angle": ""
-    },
     {
       "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
       "desc": "",
@@ -79,7 +68,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-22T19:43:22+00:00",
       "cat": "AI Security",
-      "score": 19.8,
+      "score": 17.2,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +79,18 @@
       "publication": "CyberScoop",
       "date": "2026-12-22T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 16.9,
+      "score": 14.3,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "desc": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "publication": "TechCrunch",
+      "date": "2026-12-22T20:43:51+00:00",
+      "cat": "Industry",
+      "score": 12.5,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,7 @@
       "publication": "Wired",
       "date": "2026-12-22T11:00:00+00:00",
       "cat": "Industry",
-      "score": 13.9,
+      "score": 11.3,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +112,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-22T16:41:50+00:00",
       "cat": "Industry",
-      "score": 13.8,
+      "score": 11.2,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +123,7 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-22T10:00:00+00:00",
       "cat": "Industry",
-      "score": 13.5,
+      "score": 10.9,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +134,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-22T15:45:15+00:00",
       "cat": "Industry",
-      "score": 13.4,
+      "score": 10.9,
       "sources": 1,
       "angle": ""
     },
@@ -145,29 +145,18 @@
       "publication": "TechCrunch",
       "date": "2026-12-22T15:00:00+00:00",
       "cat": "Industry",
-      "score": 13.2,
+      "score": 10.6,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "desc": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "publication": "TechCrunch",
-      "date": "2026-12-21T21:55:48+00:00",
-      "cat": "AI Security",
-      "score": 12.5,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "desc": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "publication": "TechCrunch",
-      "date": "2026-12-21T21:35:40+00:00",
-      "cat": "AI Security",
-      "score": 12.4,
+      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
+      "desc": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
+      "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+      "publication": "Dark Reading",
+      "date": "2026-12-21T23:18:38+00:00",
+      "cat": "Industry",
+      "score": 5.4,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +169,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 8.9,
+      "score": 8.7,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -192,7 +181,7 @@
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 7.5,
+      "score": 7.3,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
@@ -204,7 +193,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-21T14:34:10+00:00",
       "cat": "",
-      "score": 6.6,
+      "score": 6.5,
       "sources": 1,
       "angle": "",
       "topic": "Accessibility"
