@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:00:30.282164+00:00",
+  "updated": "2026-12-23T02:26:45.273175+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-22T15:46:05+00:00",
       "cat": "AI Security",
-      "score": 29.9,
+      "score": 28.4,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "Wired",
       "date": "2026-12-22T18:00:43+00:00",
       "cat": "AI Security",
-      "score": 27.7,
+      "score": 26.2,
       "sources": 1,
       "angle": ""
     },
@@ -33,18 +33,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-22T13:33:18+00:00",
       "cat": "AI Policy",
-      "score": 24.2,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-      "desc": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-      "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-      "publication": "Wired",
-      "date": "2026-12-21T12:00:00+00:00",
-      "cat": "Industry",
-      "score": 17.7,
+      "score": 22.7,
       "sources": 1,
       "angle": ""
     },
@@ -55,7 +44,18 @@
       "publication": "TechCrunch",
       "date": "2026-12-22T21:13:30+00:00",
       "cat": "Industry",
-      "score": 16.7,
+      "score": 15.3,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "desc": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "publication": "TechCrunch",
+      "date": "2026-12-22T20:43:51+00:00",
+      "cat": "Industry",
+      "score": 15.1,
       "sources": 1,
       "angle": ""
     }
@@ -68,7 +68,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-21T19:59:49+00:00",
       "cat": "AI Security",
-      "score": 23.3,
+      "score": 21.9,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-22T19:43:22+00:00",
       "cat": "AI Security",
-      "score": 21.2,
+      "score": 19.8,
       "sources": 1,
       "angle": ""
     },
@@ -90,40 +90,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-22T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 18.3,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "desc": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "publication": "TechCrunch",
-      "date": "2026-12-22T20:43:51+00:00",
-      "cat": "Industry",
-      "score": 16.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-      "desc": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-      "publication": "Dark Reading",
-      "date": "2026-12-21T11:14:11+00:00",
-      "cat": "AI Security",
-      "score": 15.4,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-      "desc": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-      "publication": "Dark Reading",
-      "date": "2026-12-21T11:05:15+00:00",
-      "cat": "AI Security",
-      "score": 15.4,
+      "score": 16.9,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +101,7 @@
       "publication": "Wired",
       "date": "2026-12-22T11:00:00+00:00",
       "cat": "Industry",
-      "score": 15.3,
+      "score": 13.9,
       "sources": 1,
       "angle": ""
     },
@@ -145,7 +112,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-22T16:41:50+00:00",
       "cat": "Industry",
-      "score": 15.2,
+      "score": 13.8,
       "sources": 1,
       "angle": ""
     },
@@ -156,7 +123,7 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-22T10:00:00+00:00",
       "cat": "Industry",
-      "score": 15.0,
+      "score": 13.5,
       "sources": 1,
       "angle": ""
     },
@@ -167,7 +134,40 @@
       "publication": "TechCrunch",
       "date": "2026-12-22T15:45:15+00:00",
       "cat": "Industry",
-      "score": 14.9,
+      "score": 13.4,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Are we in the middle of the next crypto war?",
+      "desc": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "publication": "TechCrunch",
+      "date": "2026-12-22T15:00:00+00:00",
+      "cat": "Industry",
+      "score": 13.2,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "desc": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "publication": "TechCrunch",
+      "date": "2026-12-21T21:55:48+00:00",
+      "cat": "AI Security",
+      "score": 12.5,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "desc": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "publication": "TechCrunch",
+      "date": "2026-12-21T21:35:40+00:00",
+      "cat": "AI Security",
+      "score": 12.4,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +180,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 9.0,
+      "score": 8.9,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -192,7 +192,7 @@
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 7.6,
+      "score": 7.5,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
@@ -204,7 +204,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-21T14:34:10+00:00",
       "cat": "",
-      "score": 6.8,
+      "score": 6.6,
       "sources": 1,
       "angle": "",
       "topic": "Accessibility"
