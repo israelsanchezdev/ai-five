@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:17:29.951795+00:00",
+  "updated": "2026-12-24T19:36:54.931296+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-24T14:00:33+00:00",
       "cat": "AI Security",
-      "score": 35.2,
+      "score": 35.1,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-24T17:36:29+00:00",
       "cat": "AI Security",
-      "score": 31.4,
+      "score": 31.3,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,7 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-23T17:00:00+00:00",
       "cat": "Industry",
-      "score": 20.2,
+      "score": 20.1,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-23T17:00:00+00:00",
       "cat": "Industry",
-      "score": 20.2,
+      "score": 20.1,
       "sources": 1,
       "angle": ""
     },
@@ -55,7 +55,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-23T22:19:38+00:00",
       "cat": "AI Safety",
-      "score": 15.0,
+      "score": 14.9,
       "sources": 1,
       "angle": ""
     }
@@ -68,7 +68,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-24T18:55:23+00:00",
       "cat": "AI Security",
-      "score": 26.9,
+      "score": 26.8,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-23T18:12:10+00:00",
       "cat": "AI Security",
-      "score": 23.6,
+      "score": 23.5,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +90,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-23T16:43:29+00:00",
       "cat": "AI Security",
-      "score": 23.1,
+      "score": 23.0,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,7 @@
       "publication": "FedScoop",
       "date": "2026-12-24T14:56:44+00:00",
       "cat": "AI Security",
-      "score": 20.6,
+      "score": 20.4,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +112,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-23T18:49:38+00:00",
       "cat": "AI Security",
-      "score": 18.8,
+      "score": 18.7,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +123,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-23T16:55:31+00:00",
       "cat": "AI Security",
-      "score": 18.2,
+      "score": 18.1,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +134,7 @@
       "publication": "Wired",
       "date": "2026-12-24T11:00:00+00:00",
       "cat": "Industry",
-      "score": 16.2,
+      "score": 16.1,
       "sources": 1,
       "angle": ""
     },
@@ -145,7 +145,7 @@
       "publication": "Wired",
       "date": "2026-12-24T11:00:00+00:00",
       "cat": "Industry",
-      "score": 16.2,
+      "score": 16.1,
       "sources": 1,
       "angle": ""
     },
@@ -156,7 +156,7 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-24T10:00:00+00:00",
       "cat": "Industry",
-      "score": 15.9,
+      "score": 15.8,
       "sources": 1,
       "angle": ""
     },
@@ -167,7 +167,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-24T16:01:28+00:00",
       "cat": "Industry",
-      "score": 15.9,
+      "score": 15.8,
       "sources": 1,
       "angle": ""
     }
