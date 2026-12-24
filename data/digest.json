@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-24T12:14:06.578305+00:00",
+  "updated": "2026-12-24T17:55:04.698424+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
     {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "desc": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "publication": "TechCrunch",
-      "date": "2026-12-23T18:12:10+00:00",
+      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+      "desc": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+      "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "publication": "Dark Reading",
+      "date": "2026-12-24T14:00:33+00:00",
       "cat": "AI Security",
-      "score": 26.0,
+      "score": 35.7,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "desc": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "publication": "TechCrunch",
-      "date": "2026-12-23T16:43:29+00:00",
+      "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+      "desc": "The long-awaited document was signed off by Secretary of Defense Pete Hegseth.",
+      "link": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+      "publication": "CyberScoop",
+      "date": "2026-12-24T17:36:29+00:00",
       "cat": "AI Security",
-      "score": 25.5,
+      "score": 31.9,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,7 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-23T17:00:00+00:00",
       "cat": "Industry",
-      "score": 22.6,
+      "score": 20.7,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-23T17:00:00+00:00",
       "cat": "Industry",
-      "score": 22.6,
+      "score": 20.7,
       "sources": 1,
       "angle": ""
     },
@@ -55,12 +55,56 @@
       "publication": "TechCrunch",
       "date": "2026-12-23T22:19:38+00:00",
       "cat": "AI Safety",
-      "score": 17.4,
+      "score": 15.5,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "desc": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "publication": "TechCrunch",
+      "date": "2026-12-23T18:12:10+00:00",
+      "cat": "AI Security",
+      "score": 24.1,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "desc": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "publication": "TechCrunch",
+      "date": "2026-12-23T16:43:29+00:00",
+      "cat": "AI Security",
+      "score": 23.6,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Trump’s AI task force tells agencies to address risks with existing laws",
+      "desc": "The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government.",
+      "link": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
+      "publication": "FedScoop",
+      "date": "2026-12-24T14:56:44+00:00",
+      "cat": "AI Security",
+      "score": 21.0,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Healthcare Gets New AI-Focused Playbooks",
+      "desc": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+      "publication": "Dark Reading",
+      "date": "2026-12-23T18:49:38+00:00",
+      "cat": "AI Security",
+      "score": 19.3,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
       "desc": "The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them.",
@@ -68,7 +112,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-23T16:55:31+00:00",
       "cat": "AI Security",
-      "score": 20.6,
+      "score": 18.7,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +123,7 @@
       "publication": "Wired",
       "date": "2026-12-24T11:00:00+00:00",
       "cat": "Industry",
-      "score": 18.6,
+      "score": 16.7,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +134,7 @@
       "publication": "Wired",
       "date": "2026-12-24T11:00:00+00:00",
       "cat": "Industry",
-      "score": 18.6,
+      "score": 16.7,
       "sources": 1,
       "angle": ""
     },
@@ -101,56 +145,46 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-24T10:00:00+00:00",
       "cat": "Industry",
-      "score": 18.3,
+      "score": 16.4,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-      "desc": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
-      "publication": "Dark Reading",
-      "date": "2026-12-23T20:00:16+00:00",
-      "cat": "AI Security",
-      "score": 16.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "desc": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "title": "Why tech made us feel insane this year",
+      "desc": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "publication": "TechCrunch",
-      "date": "2026-12-23T18:51:10+00:00",
+      "date": "2026-12-24T16:01:28+00:00",
       "cat": "Industry",
-      "score": 11.2,
+      "score": 16.4,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "desc": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "publication": "Wired",
-      "date": "2026-12-23T10:30:00+00:00",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "desc": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "publication": "TechCrunch",
+      "date": "2026-12-24T15:00:00+00:00",
       "cat": "Industry",
-      "score": 10.4,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-      "desc": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-      "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-      "publication": "Wired",
-      "date": "2026-12-23T07:00:00+00:00",
-      "cat": "Industry",
-      "score": 9.3,
+      "score": 16.0,
       "sources": 1,
       "angle": ""
     }
   ],
   "good": [
+    {
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "desc": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+      "link": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+      "publication": "MIT News",
+      "date": "2026-12-24T11:40:00-05:00",
+      "cat": "",
+      "score": 10.0,
+      "sources": 1,
+      "angle": "",
+      "topic": "Climate"
+    },
     {
       "title": "AI could spot early signs of Alzheimer’s in under a minute",
       "desc": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak.",
@@ -158,7 +192,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 8.1,
+      "score": 8.0,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -170,7 +204,7 @@
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 6.7,
+      "score": 6.5,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
