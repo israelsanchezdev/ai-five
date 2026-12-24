@@ -1,9 +1,20 @@
 {
-  "updated": "2026-12-24T03:19:31.712844+00:00",
+  "updated": "2026-12-24T11:33:12.573930+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "desc": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "publication": "TechCrunch",
+      "date": "2026-12-23T18:12:10+00:00",
+      "cat": "AI Security",
+      "score": 26.2,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "desc": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
@@ -11,7 +22,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-23T16:43:29+00:00",
       "cat": "AI Security",
-      "score": 28.5,
+      "score": 25.7,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +33,7 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-23T17:00:00+00:00",
       "cat": "Industry",
-      "score": 25.6,
+      "score": 22.8,
       "sources": 1,
       "angle": ""
     },
@@ -33,18 +44,7 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-23T17:00:00+00:00",
       "cat": "Industry",
-      "score": 25.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
-      "desc": "The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them.",
-      "link": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
-      "publication": "CyberScoop",
-      "date": "2026-12-23T16:55:31+00:00",
-      "cat": "AI Security",
-      "score": 23.5,
+      "score": 22.8,
       "sources": 1,
       "angle": ""
     },
@@ -55,20 +55,53 @@
       "publication": "TechCrunch",
       "date": "2026-12-23T22:19:38+00:00",
       "cat": "AI Safety",
-      "score": 20.3,
+      "score": 17.6,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
     {
-      "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
-      "desc": "The intruders relied on automated tooling that abused the platform's legitimate functions rather than a known flaw, and Ivanti has not set a date to restore service.",
-      "link": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
+      "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
+      "desc": "The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them.",
+      "link": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
       "publication": "CyberScoop",
-      "date": "2026-12-22T15:46:05+00:00",
+      "date": "2026-12-23T16:55:31+00:00",
       "cat": "AI Security",
-      "score": 20.1,
+      "score": 20.8,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "desc": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "publication": "Wired",
+      "date": "2026-12-24T11:00:00+00:00",
+      "cat": "Industry",
+      "score": 18.8,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "desc": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "publication": "Wired",
+      "date": "2026-12-24T11:00:00+00:00",
+      "cat": "Industry",
+      "score": 18.8,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "desc": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "publication": "MIT Technology Review",
+      "date": "2026-12-24T10:00:00+00:00",
+      "cat": "Industry",
+      "score": 18.5,
       "sources": 1,
       "angle": ""
     },
@@ -79,18 +112,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-23T20:00:16+00:00",
       "cat": "AI Security",
-      "score": 19.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "desc": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "publication": "Wired",
-      "date": "2026-12-22T18:00:43+00:00",
-      "cat": "AI Security",
-      "score": 17.9,
+      "score": 16.8,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +123,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-23T18:51:10+00:00",
       "cat": "Industry",
-      "score": 14.2,
+      "score": 11.4,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +134,7 @@
       "publication": "Wired",
       "date": "2026-12-23T10:30:00+00:00",
       "cat": "Industry",
-      "score": 13.4,
+      "score": 10.6,
       "sources": 1,
       "angle": ""
     },
@@ -123,51 +145,7 @@
       "publication": "Wired",
       "date": "2026-12-23T07:00:00+00:00",
       "cat": "Industry",
-      "score": 12.2,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
-      "desc": "",
-      "link": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/",
-      "publication": "CyberScoop",
-      "date": "2026-12-22T19:43:22+00:00",
-      "cat": "AI Security",
-      "score": 11.5,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Identity Security 2027: Four Predictions and Recommendations",
-      "desc": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
-      "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-      "publication": "Dark Reading",
-      "date": "2026-12-22T21:30:16+00:00",
-      "cat": "Industry",
-      "score": 7.1,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "desc": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "publication": "TechCrunch",
-      "date": "2026-12-22T21:13:30+00:00",
-      "cat": "Industry",
-      "score": 7.0,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "desc": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "publication": "TechCrunch",
-      "date": "2026-12-22T20:43:51+00:00",
-      "cat": "Industry",
-      "score": 6.8,
+      "score": 9.5,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +158,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 8.3,
+      "score": 8.1,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -192,22 +170,10 @@
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 6.9,
+      "score": 6.7,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
-    },
-    {
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "publication": "TechCrunch",
-      "date": "2026-12-21T14:34:10+00:00",
-      "cat": "",
-      "score": 6.1,
-      "sources": 1,
-      "angle": "",
-      "topic": "Accessibility"
     }
   ],
   "good_pool": [],
