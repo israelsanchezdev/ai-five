@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:55:42.484043+00:00",
+  "updated": "2026-12-25T19:04:52.431967+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-24T14:00:33+00:00",
       "cat": "AI Security",
-      "score": 27.7,
+      "score": 27.3,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-24T17:36:29+00:00",
       "cat": "AI Security",
-      "score": 23.9,
+      "score": 23.5,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-24T18:55:23+00:00",
       "cat": "AI Security",
-      "score": 19.3,
+      "score": 18.9,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-24T22:32:42+00:00",
       "cat": "Industry",
-      "score": 10.5,
+      "score": 10.2,
       "sources": 1,
       "angle": ""
     },
@@ -55,7 +55,7 @@
       "publication": "Wired",
       "date": "2026-12-24T11:00:00+00:00",
       "cat": "Industry",
-      "score": 8.7,
+      "score": 8.3,
       "sources": 1,
       "angle": ""
     }
@@ -68,7 +68,7 @@
       "publication": "FedScoop",
       "date": "2026-12-24T14:56:44+00:00",
       "cat": "AI Security",
-      "score": 13.0,
+      "score": 12.6,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "Wired",
       "date": "2026-12-24T11:00:00+00:00",
       "cat": "Industry",
-      "score": 8.7,
+      "score": 8.3,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +90,7 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-24T10:00:00+00:00",
       "cat": "Industry",
-      "score": 8.4,
+      "score": 8.0,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-24T16:01:28+00:00",
       "cat": "Industry",
-      "score": 8.4,
+      "score": 8.0,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +112,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-24T15:00:00+00:00",
       "cat": "Industry",
-      "score": 8.0,
+      "score": 7.6,
       "sources": 1,
       "angle": ""
     }
