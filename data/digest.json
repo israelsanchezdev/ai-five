@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:13:57.142839+00:00",
+  "updated": "2026-12-25T13:54:24.283965+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-24T14:00:33+00:00",
       "cat": "AI Security",
-      "score": 29.6,
+      "score": 29.0,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-24T17:36:29+00:00",
       "cat": "AI Security",
-      "score": 25.8,
+      "score": 25.2,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-24T18:55:23+00:00",
       "cat": "AI Security",
-      "score": 21.2,
+      "score": 20.7,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-24T22:32:42+00:00",
       "cat": "Industry",
-      "score": 12.4,
+      "score": 11.9,
       "sources": 1,
       "angle": ""
     },
@@ -55,7 +55,7 @@
       "publication": "Wired",
       "date": "2026-12-24T11:00:00+00:00",
       "cat": "Industry",
-      "score": 10.6,
+      "score": 10.0,
       "sources": 1,
       "angle": ""
     }
@@ -68,7 +68,7 @@
       "publication": "FedScoop",
       "date": "2026-12-24T14:56:44+00:00",
       "cat": "AI Security",
-      "score": 14.9,
+      "score": 14.3,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "Wired",
       "date": "2026-12-24T11:00:00+00:00",
       "cat": "Industry",
-      "score": 10.6,
+      "score": 10.0,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +90,7 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-24T10:00:00+00:00",
       "cat": "Industry",
-      "score": 10.3,
+      "score": 9.7,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-24T16:01:28+00:00",
       "cat": "Industry",
-      "score": 10.3,
+      "score": 9.7,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +112,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-24T15:00:00+00:00",
       "cat": "Industry",
-      "score": 9.9,
+      "score": 9.4,
       "sources": 1,
       "angle": ""
     }
@@ -131,25 +131,13 @@
       "topic": "Climate"
     },
     {
-      "title": "AI could spot early signs of Alzheimer’s in under a minute",
-      "desc": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-      "publication": "ScienceDaily",
-      "date": "2026-12-18T07:53:19-05:00",
-      "cat": "",
-      "score": 7.5,
-      "sources": 1,
-      "angle": "",
-      "topic": "Health"
-    },
-    {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "desc": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 6.1,
+      "score": 6.0,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
