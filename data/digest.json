@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T06:08:27.298641+00:00",
+  "updated": "2026-12-25T12:13:57.142839+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-24T14:00:33+00:00",
       "cat": "AI Security",
-      "score": 31.6,
+      "score": 29.6,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,18 @@
       "publication": "CyberScoop",
       "date": "2026-12-24T17:36:29+00:00",
       "cat": "AI Security",
-      "score": 27.8,
+      "score": 25.8,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Exposed servers reveal how AI agents are going after the US government",
+      "desc": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.",
+      "link": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+      "publication": "CyberScoop",
+      "date": "2026-12-24T18:55:23+00:00",
+      "cat": "AI Security",
+      "score": 21.2,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +44,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-24T22:32:42+00:00",
       "cat": "Industry",
-      "score": 14.5,
+      "score": 12.4,
       "sources": 1,
       "angle": ""
     },
@@ -44,45 +55,12 @@
       "publication": "Wired",
       "date": "2026-12-24T11:00:00+00:00",
       "cat": "Industry",
-      "score": 12.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "desc": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "publication": "TechCrunch",
-      "date": "2026-12-23T22:19:38+00:00",
-      "cat": "AI Safety",
-      "score": 11.4,
+      "score": 10.6,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
-    {
-      "title": "Exposed servers reveal how AI agents are going after the US government",
-      "desc": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.",
-      "link": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
-      "publication": "CyberScoop",
-      "date": "2026-12-24T18:55:23+00:00",
-      "cat": "AI Security",
-      "score": 23.3,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "desc": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "publication": "TechCrunch",
-      "date": "2026-12-23T18:12:10+00:00",
-      "cat": "AI Security",
-      "score": 20.0,
-      "sources": 1,
-      "angle": ""
-    },
     {
       "title": "Trump’s AI task force tells agencies to address risks with existing laws",
       "desc": "The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government.",
@@ -90,18 +68,7 @@
       "publication": "FedScoop",
       "date": "2026-12-24T14:56:44+00:00",
       "cat": "AI Security",
-      "score": 16.9,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Healthcare Gets New AI-Focused Playbooks",
-      "desc": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
-      "publication": "Dark Reading",
-      "date": "2026-12-23T18:49:38+00:00",
-      "cat": "AI Security",
-      "score": 15.2,
+      "score": 14.9,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +79,7 @@
       "publication": "Wired",
       "date": "2026-12-24T11:00:00+00:00",
       "cat": "Industry",
-      "score": 12.6,
+      "score": 10.6,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +90,7 @@
       "publication": "MIT Technology Review",
       "date": "2026-12-24T10:00:00+00:00",
       "cat": "Industry",
-      "score": 12.3,
+      "score": 10.3,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +101,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-24T16:01:28+00:00",
       "cat": "Industry",
-      "score": 12.3,
+      "score": 10.3,
       "sources": 1,
       "angle": ""
     },
@@ -145,29 +112,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-24T15:00:00+00:00",
       "cat": "Industry",
-      "score": 12.0,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-      "desc": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
-      "publication": "Dark Reading",
-      "date": "2026-12-23T20:00:16+00:00",
-      "cat": "AI Security",
-      "score": 10.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
-      "desc": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
-      "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
-      "publication": "Dark Reading",
-      "date": "2026-12-23T22:51:14+00:00",
-      "cat": "Industry",
-      "score": 6.6,
+      "score": 9.9,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +125,7 @@
       "publication": "MIT News",
       "date": "2026-12-24T11:40:00-05:00",
       "cat": "",
-      "score": 9.7,
+      "score": 9.5,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
@@ -192,7 +137,7 @@
       "publication": "ScienceDaily",
       "date": "2026-12-18T07:53:19-05:00",
       "cat": "",
-      "score": 7.7,
+      "score": 7.5,
       "sources": 1,
       "angle": "",
       "topic": "Health"
@@ -204,7 +149,7 @@
       "publication": "Google",
       "date": "2026-12-18T16:00:00+00:00",
       "cat": "",
-      "score": 6.2,
+      "score": 6.1,
       "sources": 1,
       "angle": "",
       "topic": "AI for good"
