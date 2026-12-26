@@ -1,9 +1,20 @@
 {
-  "updated": "2026-12-26T05:58:14.033698+00:00",
+  "updated": "2026-12-26T13:12:51.378763+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
+    {
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "desc": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "publication": "Wired",
+      "date": "2026-12-26T10:00:00+00:00",
+      "cat": "Industry",
+      "score": 27.9,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
       "desc": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
@@ -11,29 +22,18 @@
       "publication": "TechCrunch",
       "date": "2026-12-25T23:25:29+00:00",
       "cat": "AI Safety",
-      "score": 24.8,
+      "score": 22.4,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Exposed servers reveal how AI agents are going after the US government",
-      "desc": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.",
-      "link": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
-      "publication": "CyberScoop",
-      "date": "2026-12-24T18:55:23+00:00",
-      "cat": "AI Security",
-      "score": 15.3,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "desc": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "publication": "TechCrunch",
-      "date": "2026-12-24T22:32:42+00:00",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "desc": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "publication": "Wired",
+      "date": "2026-12-26T10:30:00+00:00",
       "cat": "Industry",
-      "score": 6.5,
+      "score": 18.1,
       "sources": 1,
       "angle": ""
     }
@@ -47,7 +47,7 @@
       "publication": "MIT News",
       "date": "2026-12-24T11:40:00-05:00",
       "cat": "",
-      "score": 9.1,
+      "score": 8.9,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
