@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T13:12:51.378763+00:00",
+  "updated": "2026-12-26T18:09:14.274051+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "Wired",
       "date": "2026-12-26T10:00:00+00:00",
       "cat": "Industry",
-      "score": 27.9,
+      "score": 26.3,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-25T23:25:29+00:00",
       "cat": "AI Safety",
-      "score": 22.4,
+      "score": 20.8,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,7 @@
       "publication": "Wired",
       "date": "2026-12-26T10:30:00+00:00",
       "cat": "Industry",
-      "score": 18.1,
+      "score": 16.4,
       "sources": 1,
       "angle": ""
     }
@@ -47,7 +47,7 @@
       "publication": "MIT News",
       "date": "2026-12-24T11:40:00-05:00",
       "cat": "",
-      "score": 8.9,
+      "score": 8.8,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
