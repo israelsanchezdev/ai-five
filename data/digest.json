@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T00:04:11.158885+00:00",
+  "updated": "2026-12-26T05:58:14.033698+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,29 +11,18 @@
       "publication": "TechCrunch",
       "date": "2026-12-25T23:25:29+00:00",
       "cat": "AI Safety",
-      "score": 26.8,
+      "score": 24.8,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
-      "desc": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
-      "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
-      "publication": "Dark Reading",
-      "date": "2026-12-24T14:00:33+00:00",
-      "cat": "AI Security",
-      "score": 25.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
-      "desc": "The long-awaited document was signed off by Secretary of Defense Pete Hegseth.",
-      "link": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+      "title": "Exposed servers reveal how AI agents are going after the US government",
+      "desc": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.",
+      "link": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
       "publication": "CyberScoop",
-      "date": "2026-12-24T17:36:29+00:00",
+      "date": "2026-12-24T18:55:23+00:00",
       "cat": "AI Security",
-      "score": 21.8,
+      "score": 15.3,
       "sources": 1,
       "angle": ""
     },
@@ -44,57 +33,12 @@
       "publication": "TechCrunch",
       "date": "2026-12-24T22:32:42+00:00",
       "cat": "Industry",
-      "score": 8.5,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "desc": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "publication": "TechCrunch",
-      "date": "2026-12-24T16:01:28+00:00",
-      "cat": "Industry",
-      "score": 6.3,
+      "score": 6.5,
       "sources": 1,
       "angle": ""
     }
   ],
-  "pool": [
-    {
-      "title": "Exposed servers reveal how AI agents are going after the US government",
-      "desc": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.",
-      "link": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
-      "publication": "CyberScoop",
-      "date": "2026-12-24T18:55:23+00:00",
-      "cat": "AI Security",
-      "score": 17.3,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Trump’s AI task force tells agencies to address risks with existing laws",
-      "desc": "The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government.",
-      "link": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
-      "publication": "FedScoop",
-      "date": "2026-12-24T14:56:44+00:00",
-      "cat": "AI Security",
-      "score": 11.0,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "desc": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "publication": "TechCrunch",
-      "date": "2026-12-24T15:00:00+00:00",
-      "cat": "Industry",
-      "score": 6.0,
-      "sources": 1,
-      "angle": ""
-    }
-  ],
+  "pool": [],
   "good": [
     {
       "title": "MIT at COP31: Progress beyond the negotiating table",
@@ -103,7 +47,7 @@
       "publication": "MIT News",
       "date": "2026-12-24T11:40:00-05:00",
       "cat": "",
-      "score": 9.3,
+      "score": 9.1,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
