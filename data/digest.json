@@ -1,9 +1,20 @@
 {
-  "updated": "2026-12-25T19:53:09.405475+00:00",
+  "updated": "2026-12-26T00:04:11.158885+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "desc": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "publication": "TechCrunch",
+      "date": "2026-12-25T23:25:29+00:00",
+      "cat": "AI Safety",
+      "score": 26.8,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
       "desc": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
@@ -11,7 +22,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-24T14:00:33+00:00",
       "cat": "AI Security",
-      "score": 27.0,
+      "score": 25.6,
       "sources": 1,
       "angle": ""
     },
@@ -22,18 +33,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-24T17:36:29+00:00",
       "cat": "AI Security",
-      "score": 23.2,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Exposed servers reveal how AI agents are going after the US government",
-      "desc": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.",
-      "link": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
-      "publication": "CyberScoop",
-      "date": "2026-12-24T18:55:23+00:00",
-      "cat": "AI Security",
-      "score": 18.7,
+      "score": 21.8,
       "sources": 1,
       "angle": ""
     },
@@ -44,53 +44,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-24T22:32:42+00:00",
       "cat": "Industry",
-      "score": 9.9,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "desc": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "publication": "Wired",
-      "date": "2026-12-24T11:00:00+00:00",
-      "cat": "Industry",
-      "score": 8.0,
-      "sources": 1,
-      "angle": ""
-    }
-  ],
-  "pool": [
-    {
-      "title": "Trump’s AI task force tells agencies to address risks with existing laws",
-      "desc": "The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government.",
-      "link": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
-      "publication": "FedScoop",
-      "date": "2026-12-24T14:56:44+00:00",
-      "cat": "AI Security",
-      "score": 12.4,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "desc": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-      "publication": "Wired",
-      "date": "2026-12-24T11:00:00+00:00",
-      "cat": "Industry",
-      "score": 8.0,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "AI is giving people an extreme case of future shock",
-      "desc": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "publication": "MIT Technology Review",
-      "date": "2026-12-24T10:00:00+00:00",
-      "cat": "Industry",
-      "score": 7.7,
+      "score": 8.5,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +55,31 @@
       "publication": "TechCrunch",
       "date": "2026-12-24T16:01:28+00:00",
       "cat": "Industry",
-      "score": 7.7,
+      "score": 6.3,
+      "sources": 1,
+      "angle": ""
+    }
+  ],
+  "pool": [
+    {
+      "title": "Exposed servers reveal how AI agents are going after the US government",
+      "desc": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.",
+      "link": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+      "publication": "CyberScoop",
+      "date": "2026-12-24T18:55:23+00:00",
+      "cat": "AI Security",
+      "score": 17.3,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Trump’s AI task force tells agencies to address risks with existing laws",
+      "desc": "The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government.",
+      "link": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
+      "publication": "FedScoop",
+      "date": "2026-12-24T14:56:44+00:00",
+      "cat": "AI Security",
+      "score": 11.0,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +90,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-24T15:00:00+00:00",
       "cat": "Industry",
-      "score": 7.4,
+      "score": 6.0,
       "sources": 1,
       "angle": ""
     }
@@ -125,7 +103,7 @@
       "publication": "MIT News",
       "date": "2026-12-24T11:40:00-05:00",
       "cat": "",
-      "score": 9.4,
+      "score": 9.3,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
