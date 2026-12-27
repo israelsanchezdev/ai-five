@@ -1,9 +1,77 @@
 {
-  "updated": "2026-12-27T16:15:30.317894+00:00",
+  "updated": "2026-12-27T20:46:50.140552+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
+    {
+      "title": "Australian companies grapple with cyber breaches in 2026",
+      "desc": "December 24 - Australia's Praemium (PPS.AX) said on Thursday a cybersecurity incident had affected a secondary data environment of its wealth management platform Powerwrap, potentially exposing personal information.",
+      "link": "https://www.reuters.com/legal/litigation/australian-cyber-breaches-mount-2026-2026-12-18/",
+      "publication": "Reuters",
+      "date": "2026-12-27T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 33.1,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Deepfake voice fraud dupes Swiss businessman into transferring millions",
+      "desc": "CEO fraud enabled by voice deepfake technology has claimed another victim, this time in Switzerland.",
+      "link": "https://www.biometricupdate.com/202601/deepfake-voice-fraud-dupes-swiss-businessman-into-transferring-millions",
+      "publication": "biometricupdate.com",
+      "date": "2026-12-27T00:00:00+00:00",
+      "cat": "AI Safety",
+      "score": 28.1,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Week 4: \"Urgent money transfer\" – CEO fraud remains a persistent threat to SMEs",
+      "desc": "In the fast pace of daily business, emails from superiors often set priorities. When senior management issues an instruction, it is usually carried out quickly and without question. This reflex is deliberately exploited in CEO fraud.",
+      "link": "https://www.bacs.admin.ch/en/26w4-en",
+      "publication": "bacs.admin.ch",
+      "date": "2026-12-27T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 28.1,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "KI-Stimme-Betrug: Schwyzer Unternehmer verliert Millionen",
+      "desc": "Ein Geschäftsinhaber aus dem Kanton Schwyz ist Opfer eines sogenannten CEO-Fraud-Versuchs geworden. Eine unbekannte Täterschaft hat zur Täuschung künstliche Intelligenz eingesetzt und so mehrere Millionen Franken erbeutet.",
+      "link": "https://www.srf.ch/news/schweiz/mittels-ki-zu-millionenbetrug-ki-stimme-betrug-schwyzer-unternehmer-verliert-millionen",
+      "publication": "srf.ch",
+      "date": "2026-12-27T00:00:00+00:00",
+      "cat": "Industry",
+      "score": 23.1,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "desc": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "publication": "TechCrunch",
+      "date": "2026-12-27T19:32:22+00:00",
+      "cat": "AI Safety",
+      "score": 21.6,
+      "sources": 1,
+      "angle": ""
+    }
+  ],
+  "pool": [
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "desc": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "publication": "TechCrunch",
+      "date": "2026-12-27T17:00:00+00:00",
+      "cat": "AI Security",
+      "score": 25.7,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "desc": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
@@ -11,7 +79,40 @@
       "publication": "TechCrunch",
       "date": "2026-12-26T21:30:32+00:00",
       "cat": "AI Security",
-      "score": 25.8,
+      "score": 24.2,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Kinatico response to cyber incident",
+      "desc": "Leading Australian “Know Your People” RegTech company, Kinatico Limited (ASX:KYP) advises that it is investigating a cyber incident relating to limited external AI agent driven activity within one of Kinatico’s legacy solutions, Cited™.",
+      "link": "https://announcements.asx.com.au/asxpdf/20261127/pdf/0774zl1023pfpc.pdf",
+      "publication": "announcements.asx.com.au",
+      "date": "2026-12-27T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 23.1,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Kinatico Cyber Incident: Personal Information of 320 Individuals Accessed After AI-Agent Activity",
+      "desc": "An Australian technology company with operations across Australia and New Zealand is investigating a cybersecurity incident involving unauthorised access to personal information held within one of its legacy software platforms.",
+      "link": "https://www.threatintel.co.nz/kinatico-cyber-incident-personal-information-of-320-individuals-accessed-after-ai-agent-activity/",
+      "publication": "threatintel.co.nz",
+      "date": "2026-12-27T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 23.1,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Kinatico Closes Its Cyber Probe and Brings Cited Back Online",
+      "desc": "Key Takeaways Kinatico has closed its investigation into the cyber incident that hit Cited, with no extra impacts found since the 27 November announcement. Cited is back online, and no other Kinatico solutions were affected.",
+      "link": "https://stockwirex.com/asx-stock-news/tech-ai/kyp-kinatico-cyber-incident-investigation-december-2026/",
+      "publication": "stockwirex.com",
+      "date": "2026-12-27T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 23.1,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +123,7 @@
       "publication": "Wired",
       "date": "2026-12-26T10:00:00+00:00",
       "cat": "Industry",
-      "score": 18.9,
+      "score": 17.4,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +134,7 @@
       "publication": "Wired",
       "date": "2026-12-27T11:00:00+00:00",
       "cat": "Industry",
-      "score": 17.2,
+      "score": 15.7,
       "sources": 1,
       "angle": ""
     },
@@ -44,31 +145,29 @@
       "publication": "Wired",
       "date": "2026-12-27T10:30:00+00:00",
       "cat": "Industry",
-      "score": 17.1,
+      "score": 15.6,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "desc": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "publication": "TechCrunch",
-      "date": "2026-12-26T18:25:12+00:00",
+      "title": "Svitto, azienda perde milioni a causa di truffatori telefonici",
+      "desc": "Dei truffatori hanno ingannato telefonicamente un imprenditore del Cantone di Svitto e sottratto alla sua azienda diversi milioni di franchi. Per perpetrare la truffa hanno anche utilizzato l’intelligenza artificiale.",
+      "link": "https://www.rsi.ch/info/svizzera/Svitto-azienda-perde-milioni-a-causa-di-truffatori-telefonici--3438249.html",
+      "publication": "rsi.ch",
+      "date": "2026-12-27T00:00:00+00:00",
       "cat": "Industry",
-      "score": 9.7,
+      "score": 13.1,
       "sources": 1,
       "angle": ""
-    }
-  ],
-  "pool": [
+    },
     {
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "desc": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "publication": "Wired",
-      "date": "2026-12-26T10:30:00+00:00",
+      "title": "L'arnaque au président se perfectionne",
+      "desc": "Un haut dirigeant de l'entreprise appelle un responsable des finances pour lui demander de réaliser un virement en urgence à un fournisseur étranger. Pas de doute, c'est bien lui.",
+      "link": "https://entrepriseromande.ch/web/er/w/l-arnaque-au-pr%C3%A9sident-se-perfectionne",
+      "publication": "entrepriseromande.ch",
+      "date": "2026-12-27T00:00:00+00:00",
       "cat": "Industry",
-      "score": 9.1,
+      "score": 13.1,
       "sources": 1,
       "angle": ""
     }
@@ -81,7 +180,7 @@
       "publication": "MIT News",
       "date": "2026-12-24T11:40:00-05:00",
       "cat": "",
-      "score": 8.3,
+      "score": 8.2,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
