@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T20:46:50.140552+00:00",
+  "updated": "2026-12-28T01:12:06.206601+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,18 @@
       "publication": "Reuters",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 33.1,
+      "score": 31.6,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "desc": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "publication": "TechCrunch",
+      "date": "2026-12-27T22:15:00+00:00",
+      "cat": "AI Security",
+      "score": 31.0,
       "sources": 1,
       "angle": ""
     },
@@ -22,18 +33,7 @@
       "publication": "biometricupdate.com",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Safety",
-      "score": 28.1,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Week 4: \"Urgent money transfer\" – CEO fraud remains a persistent threat to SMEs",
-      "desc": "In the fast pace of daily business, emails from superiors often set priorities. When senior management issues an instruction, it is usually carried out quickly and without question. This reflex is deliberately exploited in CEO fraud.",
-      "link": "https://www.bacs.admin.ch/en/26w4-en",
-      "publication": "bacs.admin.ch",
-      "date": "2026-12-27T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 28.1,
+      "score": 26.6,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "srf.ch",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "Industry",
-      "score": 23.1,
+      "score": 21.6,
       "sources": 1,
       "angle": ""
     },
@@ -55,12 +55,23 @@
       "publication": "TechCrunch",
       "date": "2026-12-27T19:32:22+00:00",
       "cat": "AI Safety",
-      "score": 21.6,
+      "score": 20.1,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
+    {
+      "title": "Week 4: \"Urgent money transfer\" – CEO fraud remains a persistent threat to SMEs",
+      "desc": "In the fast pace of daily business, emails from superiors often set priorities. When senior management issues an instruction, it is usually carried out quickly and without question. This reflex is deliberately exploited in CEO fraud.",
+      "link": "https://www.bacs.admin.ch/en/26w4-en",
+      "publication": "bacs.admin.ch",
+      "date": "2026-12-27T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 26.6,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "Asia-Pacific ends 2026 on high cyber alert",
       "desc": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
@@ -68,7 +79,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-27T17:00:00+00:00",
       "cat": "AI Security",
-      "score": 25.7,
+      "score": 24.3,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +90,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-26T21:30:32+00:00",
       "cat": "AI Security",
-      "score": 24.2,
+      "score": 22.8,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +101,7 @@
       "publication": "announcements.asx.com.au",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 23.1,
+      "score": 21.6,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +112,7 @@
       "publication": "threatintel.co.nz",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 23.1,
+      "score": 21.6,
       "sources": 1,
       "angle": ""
     },
@@ -112,18 +123,7 @@
       "publication": "stockwirex.com",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 23.1,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "You’ll Need to Update Your Phone More Often Now",
-      "desc": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-      "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-      "publication": "Wired",
-      "date": "2026-12-26T10:00:00+00:00",
-      "cat": "Industry",
-      "score": 17.4,
+      "score": 21.6,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +134,7 @@
       "publication": "Wired",
       "date": "2026-12-27T11:00:00+00:00",
       "cat": "Industry",
-      "score": 15.7,
+      "score": 14.3,
       "sources": 1,
       "angle": ""
     },
@@ -145,7 +145,7 @@
       "publication": "Wired",
       "date": "2026-12-27T10:30:00+00:00",
       "cat": "Industry",
-      "score": 15.6,
+      "score": 14.1,
       "sources": 1,
       "angle": ""
     },
@@ -156,7 +156,7 @@
       "publication": "rsi.ch",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "Industry",
-      "score": 13.1,
+      "score": 11.6,
       "sources": 1,
       "angle": ""
     },
@@ -167,7 +167,7 @@
       "publication": "entrepriseromande.ch",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "Industry",
-      "score": 13.1,
+      "score": 11.6,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +180,7 @@
       "publication": "MIT News",
       "date": "2026-12-24T11:40:00-05:00",
       "cat": "",
-      "score": 8.2,
+      "score": 8.1,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
