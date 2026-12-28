@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T08:12:58.670958+00:00",
+  "updated": "2026-12-28T12:14:18.237985+00:00",
   "news_window_hours": 84,
   "hook": "",
   "hook_for": "",
@@ -11,18 +11,18 @@
       "publication": "Reuters",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 35.4,
+      "score": 34.8,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "desc": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "publication": "TechCrunch",
-      "date": "2026-12-27T22:15:00+00:00",
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "desc": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+      "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "publication": "Wired",
+      "date": "2026-12-28T10:00:00+00:00",
       "cat": "AI Security",
-      "score": 30.6,
+      "score": 33.7,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,7 @@
       "publication": "biometricupdate.com",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Safety",
-      "score": 30.4,
+      "score": 29.8,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "srf.ch",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "Industry",
-      "score": 25.4,
+      "score": 24.8,
       "sources": 1,
       "angle": ""
     },
@@ -55,12 +55,23 @@
       "publication": "Wired",
       "date": "2026-12-26T10:00:00+00:00",
       "cat": "Industry",
-      "score": 22.4,
+      "score": 21.8,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "desc": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "publication": "TechCrunch",
+      "date": "2026-12-27T22:15:00+00:00",
+      "cat": "AI Security",
+      "score": 30.0,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "Week 4: \"Urgent money transfer\" – CEO fraud remains a persistent threat to SMEs",
       "desc": "In the fast pace of daily business, emails from superiors often set priorities. When senior management issues an instruction, it is usually carried out quickly and without question. This reflex is deliberately exploited in CEO fraud.",
@@ -68,7 +79,7 @@
       "publication": "bacs.admin.ch",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 30.4,
+      "score": 29.8,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +90,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-26T21:30:32+00:00",
       "cat": "AI Security",
-      "score": 27.0,
+      "score": 26.5,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +101,7 @@
       "publication": "announcements.asx.com.au",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 25.4,
+      "score": 24.8,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +112,7 @@
       "publication": "threatintel.co.nz",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 25.4,
+      "score": 24.8,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +123,7 @@
       "publication": "stockwirex.com",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 25.4,
+      "score": 24.8,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +134,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-27T17:00:00+00:00",
       "cat": "AI Security",
-      "score": 24.8,
+      "score": 24.3,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +145,18 @@
       "publication": "TechCrunch",
       "date": "2026-12-27T19:32:22+00:00",
       "cat": "AI Safety",
-      "score": 20.2,
+      "score": 19.6,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "desc": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "publication": "Wired",
+      "date": "2026-12-28T11:00:00+00:00",
+      "cat": "Industry",
+      "score": 18.8,
       "sources": 1,
       "angle": ""
     },
@@ -145,29 +167,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-25T23:25:29+00:00",
       "cat": "AI Safety",
-      "score": 18.9,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Vibe Printing Is the Future of Manufacturing",
-      "desc": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-      "publication": "Wired",
-      "date": "2026-12-27T11:00:00+00:00",
-      "cat": "Industry",
-      "score": 16.0,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "desc": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "publication": "Wired",
-      "date": "2026-12-27T10:30:00+00:00",
-      "cat": "Industry",
-      "score": 15.9,
+      "score": 18.3,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +180,7 @@
       "publication": "MIT News",
       "date": "2026-12-24T11:40:00-05:00",
       "cat": "",
-      "score": 7.9,
+      "score": 7.8,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
