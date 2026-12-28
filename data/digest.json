@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T21:40:43.121286+00:00",
+  "updated": "2026-12-28T23:03:08.247415+00:00",
   "news_window_hours": 84,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "Reuters",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 33.5,
+      "score": 33.3,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "Wired",
       "date": "2026-12-28T10:00:00+00:00",
       "cat": "AI Security",
-      "score": 32.3,
+      "score": 32.1,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,7 @@
       "publication": "biometricupdate.com",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Safety",
-      "score": 28.5,
+      "score": 28.3,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "srf.ch",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "Industry",
-      "score": 23.5,
+      "score": 23.3,
       "sources": 1,
       "angle": ""
     },
@@ -55,7 +55,7 @@
       "publication": "Wired",
       "date": "2026-12-26T10:00:00+00:00",
       "cat": "Industry",
-      "score": 20.5,
+      "score": 20.3,
       "sources": 1,
       "angle": ""
     }
@@ -68,7 +68,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-27T22:15:00+00:00",
       "cat": "AI Security",
-      "score": 28.7,
+      "score": 28.5,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,18 @@
       "publication": "bacs.admin.ch",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 28.5,
+      "score": 28.3,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "desc": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "publication": "TechCrunch",
+      "date": "2026-12-28T22:30:28+00:00",
+      "cat": "AI Security",
+      "score": 26.9,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +101,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-26T21:30:32+00:00",
       "cat": "AI Security",
-      "score": 25.1,
+      "score": 24.9,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +112,7 @@
       "publication": "announcements.asx.com.au",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 23.5,
+      "score": 23.3,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +123,7 @@
       "publication": "threatintel.co.nz",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 23.5,
+      "score": 23.3,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +134,7 @@
       "publication": "stockwirex.com",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 23.5,
+      "score": 23.3,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +145,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-27T17:00:00+00:00",
       "cat": "AI Security",
-      "score": 22.9,
+      "score": 22.7,
       "sources": 1,
       "angle": ""
     },
@@ -145,7 +156,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-28T16:59:13+00:00",
       "cat": "AI Security",
-      "score": 21.3,
+      "score": 21.1,
       "sources": 1,
       "angle": ""
     },
@@ -156,18 +167,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-28T14:00:00+00:00",
       "cat": "AI Security",
-      "score": 20.9,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "desc": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "publication": "TechCrunch",
-      "date": "2026-12-27T19:32:22+00:00",
-      "cat": "AI Safety",
-      "score": 18.3,
+      "score": 20.7,
       "sources": 1,
       "angle": ""
     }
