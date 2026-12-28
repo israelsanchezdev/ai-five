@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T01:12:06.206601+00:00",
-  "news_window_hours": 36,
+  "updated": "2026-12-28T08:12:58.670958+00:00",
+  "news_window_hours": 84,
   "hook": "",
   "hook_for": "",
   "top5": [
@@ -11,7 +11,7 @@
       "publication": "Reuters",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 31.6,
+      "score": 35.4,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-27T22:15:00+00:00",
       "cat": "AI Security",
-      "score": 31.0,
+      "score": 30.6,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,7 @@
       "publication": "biometricupdate.com",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Safety",
-      "score": 26.6,
+      "score": 30.4,
       "sources": 1,
       "angle": ""
     },
@@ -44,18 +44,18 @@
       "publication": "srf.ch",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "Industry",
-      "score": 21.6,
+      "score": 25.4,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "desc": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "publication": "TechCrunch",
-      "date": "2026-12-27T19:32:22+00:00",
-      "cat": "AI Safety",
-      "score": 20.1,
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "desc": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "publication": "Wired",
+      "date": "2026-12-26T10:00:00+00:00",
+      "cat": "Industry",
+      "score": 22.4,
       "sources": 1,
       "angle": ""
     }
@@ -68,18 +68,7 @@
       "publication": "bacs.admin.ch",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 26.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "desc": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "publication": "TechCrunch",
-      "date": "2026-12-27T17:00:00+00:00",
-      "cat": "AI Security",
-      "score": 24.3,
+      "score": 30.4,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +79,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-26T21:30:32+00:00",
       "cat": "AI Security",
-      "score": 22.8,
+      "score": 27.0,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +90,7 @@
       "publication": "announcements.asx.com.au",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 21.6,
+      "score": 25.4,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +101,7 @@
       "publication": "threatintel.co.nz",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 21.6,
+      "score": 25.4,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +112,40 @@
       "publication": "stockwirex.com",
       "date": "2026-12-27T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 21.6,
+      "score": 25.4,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "desc": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "publication": "TechCrunch",
+      "date": "2026-12-27T17:00:00+00:00",
+      "cat": "AI Security",
+      "score": 24.8,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "desc": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "publication": "TechCrunch",
+      "date": "2026-12-27T19:32:22+00:00",
+      "cat": "AI Safety",
+      "score": 20.2,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "desc": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "publication": "TechCrunch",
+      "date": "2026-12-25T23:25:29+00:00",
+      "cat": "AI Safety",
+      "score": 18.9,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +156,7 @@
       "publication": "Wired",
       "date": "2026-12-27T11:00:00+00:00",
       "cat": "Industry",
-      "score": 14.3,
+      "score": 16.0,
       "sources": 1,
       "angle": ""
     },
@@ -145,29 +167,7 @@
       "publication": "Wired",
       "date": "2026-12-27T10:30:00+00:00",
       "cat": "Industry",
-      "score": 14.1,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Svitto, azienda perde milioni a causa di truffatori telefonici",
-      "desc": "Dei truffatori hanno ingannato telefonicamente un imprenditore del Cantone di Svitto e sottratto alla sua azienda diversi milioni di franchi. Per perpetrare la truffa hanno anche utilizzato l’intelligenza artificiale.",
-      "link": "https://www.rsi.ch/info/svizzera/Svitto-azienda-perde-milioni-a-causa-di-truffatori-telefonici--3438249.html",
-      "publication": "rsi.ch",
-      "date": "2026-12-27T00:00:00+00:00",
-      "cat": "Industry",
-      "score": 11.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "L'arnaque au président se perfectionne",
-      "desc": "Un haut dirigeant de l'entreprise appelle un responsable des finances pour lui demander de réaliser un virement en urgence à un fournisseur étranger. Pas de doute, c'est bien lui.",
-      "link": "https://entrepriseromande.ch/web/er/w/l-arnaque-au-pr%C3%A9sident-se-perfectionne",
-      "publication": "entrepriseromande.ch",
-      "date": "2026-12-27T00:00:00+00:00",
-      "cat": "Industry",
-      "score": 11.6,
+      "score": 15.9,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +180,7 @@
       "publication": "MIT News",
       "date": "2026-12-24T11:40:00-05:00",
       "cat": "",
-      "score": 8.1,
+      "score": 7.9,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
