@@ -1,9 +1,20 @@
 {
-  "updated": "2026-12-29T12:14:08.664187+00:00",
+  "updated": "2026-12-29T18:53:09.894251+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
+    {
+      "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+      "desc": "Attackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said.",
+      "link": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+      "publication": "CyberScoop",
+      "date": "2026-12-29T17:37:06+00:00",
+      "cat": "AI Security",
+      "score": 31.6,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "The Worst Hacks of 2026",
       "desc": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
@@ -11,29 +22,18 @@
       "publication": "Wired",
       "date": "2026-12-29T10:00:00+00:00",
       "cat": "AI Security",
-      "score": 33.3,
+      "score": 31.0,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "The Most Dangerous People on the Internet in 2026",
-      "desc": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
-      "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
-      "publication": "Wired",
-      "date": "2026-12-28T10:00:00+00:00",
+      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "desc": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "publication": "Dark Reading",
+      "date": "2026-12-29T14:30:00+00:00",
       "cat": "AI Security",
-      "score": 25.3,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "desc": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "publication": "TechCrunch",
-      "date": "2026-12-28T22:30:28+00:00",
-      "cat": "AI Security",
-      "score": 22.4,
+      "score": 25.5,
       "sources": 1,
       "angle": ""
     },
@@ -44,23 +44,56 @@
       "publication": "Wired",
       "date": "2026-12-29T11:00:00+00:00",
       "cat": "Industry",
-      "score": 18.6,
+      "score": 16.4,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Can a word-guessing game keep AI under control?",
-      "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "desc": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "publication": "TechCrunch",
-      "date": "2026-12-28T21:27:00+00:00",
+      "date": "2026-12-29T16:05:00+00:00",
       "cat": "Industry",
-      "score": 12.1,
+      "score": 16.1,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
+    {
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "desc": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+      "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "publication": "Wired",
+      "date": "2026-12-28T10:00:00+00:00",
+      "cat": "AI Security",
+      "score": 23.0,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+      "desc": "As cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s deleting the data.",
+      "link": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
+      "publication": "CyberScoop",
+      "date": "2026-12-29T17:34:19+00:00",
+      "cat": "AI Security",
+      "score": 21.6,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "desc": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "publication": "TechCrunch",
+      "date": "2026-12-28T22:30:28+00:00",
+      "cat": "AI Security",
+      "score": 20.2,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "In 2027, the hardest part of remediation will be the fix itself",
       "desc": "AI is accelerating the discovery of software flaws, but fixing them inside interconnected dependencies and rapidly growing AI model supply chains will pose the real challenge for security teams in 2027.",
@@ -68,7 +101,18 @@
       "publication": "CyberScoop",
       "date": "2026-12-29T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 21.6,
+      "score": 19.4,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "desc": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "publication": "TechCrunch",
+      "date": "2026-12-29T15:45:00+00:00",
+      "cat": "Industry",
+      "score": 16.0,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +123,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-28T16:59:13+00:00",
       "cat": "AI Security",
-      "score": 15.6,
+      "score": 13.4,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +134,18 @@
       "publication": "Dark Reading",
       "date": "2026-12-28T14:00:00+00:00",
       "cat": "AI Security",
-      "score": 14.6,
+      "score": 12.4,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "publication": "TechCrunch",
+      "date": "2026-12-28T21:27:00+00:00",
+      "cat": "Industry",
+      "score": 9.9,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +156,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-28T20:33:01+00:00",
       "cat": "Industry",
-      "score": 11.8,
+      "score": 9.6,
       "sources": 1,
       "angle": ""
     },
@@ -112,18 +167,7 @@
       "publication": "Ars Technica",
       "date": "2026-12-28T13:00:38+00:00",
       "cat": "Industry",
-      "score": 11.3,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Math Drama Is Officially the Sexiest Drama",
-      "desc": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
-      "publication": "Wired",
-      "date": "2026-12-28T11:00:00+00:00",
-      "cat": "Industry",
-      "score": 10.6,
+      "score": 9.0,
       "sources": 1,
       "angle": ""
     }
@@ -136,7 +180,7 @@
       "publication": "MIT News",
       "date": "2026-12-24T11:40:00-05:00",
       "cat": "",
-      "score": 7.2,
+      "score": 7.1,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
