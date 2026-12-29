@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-29T02:27:05.127747+00:00",
-  "news_window_hours": 84,
+  "updated": "2026-12-29T11:05:55.105221+00:00",
+  "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
     {
-      "title": "Australian companies grapple with cyber breaches in 2026",
-      "desc": "December 24 - Australia's Praemium (PPS.AX) said on Thursday a cybersecurity incident had affected a secondary data environment of its wealth management platform Powerwrap, potentially exposing personal information.",
-      "link": "https://www.reuters.com/legal/litigation/australian-cyber-breaches-mount-2026-2026-12-18/",
-      "publication": "Reuters",
-      "date": "2026-12-27T00:00:00+00:00",
+      "title": "The Worst Hacks of 2026",
+      "desc": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+      "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "publication": "Wired",
+      "date": "2026-12-29T10:00:00+00:00",
       "cat": "AI Security",
-      "score": 32.8,
+      "score": 33.6,
       "sources": 1,
       "angle": ""
     },
@@ -22,64 +22,7 @@
       "publication": "Wired",
       "date": "2026-12-28T10:00:00+00:00",
       "cat": "AI Security",
-      "score": 31.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Deepfake voice fraud dupes Swiss businessman into transferring millions",
-      "desc": "CEO fraud enabled by voice deepfake technology has claimed another victim, this time in Switzerland.",
-      "link": "https://www.biometricupdate.com/202601/deepfake-voice-fraud-dupes-swiss-businessman-into-transferring-millions",
-      "publication": "biometricupdate.com",
-      "date": "2026-12-27T00:00:00+00:00",
-      "cat": "AI Safety",
-      "score": 27.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "KI-Stimme-Betrug: Schwyzer Unternehmer verliert Millionen",
-      "desc": "Ein Geschäftsinhaber aus dem Kanton Schwyz ist Opfer eines sogenannten CEO-Fraud-Versuchs geworden. Eine unbekannte Täterschaft hat zur Täuschung künstliche Intelligenz eingesetzt und so mehrere Millionen Franken erbeutet.",
-      "link": "https://www.srf.ch/news/schweiz/mittels-ki-zu-millionenbetrug-ki-stimme-betrug-schwyzer-unternehmer-verliert-millionen",
-      "publication": "srf.ch",
-      "date": "2026-12-27T00:00:00+00:00",
-      "cat": "Industry",
-      "score": 22.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "You’ll Need to Update Your Phone More Often Now",
-      "desc": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-      "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-      "publication": "Wired",
-      "date": "2026-12-26T10:00:00+00:00",
-      "cat": "Industry",
-      "score": 19.8,
-      "sources": 1,
-      "angle": ""
-    }
-  ],
-  "pool": [
-    {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "desc": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "publication": "TechCrunch",
-      "date": "2026-12-27T22:15:00+00:00",
-      "cat": "AI Security",
-      "score": 28.0,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Week 4: \"Urgent money transfer\" – CEO fraud remains a persistent threat to SMEs",
-      "desc": "In the fast pace of daily business, emails from superiors often set priorities. When senior management issues an instruction, it is usually carried out quickly and without question. This reflex is deliberately exploited in CEO fraud.",
-      "link": "https://www.bacs.admin.ch/en/26w4-en",
-      "publication": "bacs.admin.ch",
-      "date": "2026-12-27T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 27.8,
+      "score": 25.6,
       "sources": 1,
       "angle": ""
     },
@@ -90,62 +33,42 @@
       "publication": "TechCrunch",
       "date": "2026-12-28T22:30:28+00:00",
       "cat": "AI Security",
-      "score": 26.4,
+      "score": 22.8,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "desc": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "title": "Get Ready for AI in Your Brain",
+      "desc": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "publication": "Wired",
+      "date": "2026-12-29T11:00:00+00:00",
+      "cat": "Industry",
+      "score": 19.0,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "publication": "TechCrunch",
-      "date": "2026-12-26T21:30:32+00:00",
-      "cat": "AI Security",
-      "score": 24.4,
+      "date": "2026-12-28T21:27:00+00:00",
+      "cat": "Industry",
+      "score": 12.5,
       "sources": 1,
       "angle": ""
-    },
+    }
+  ],
+  "pool": [
     {
-      "title": "Kinatico response to cyber incident",
-      "desc": "Leading Australian “Know Your People” RegTech company, Kinatico Limited (ASX:KYP) advises that it is investigating a cyber incident relating to limited external AI agent driven activity within one of Kinatico’s legacy solutions, Cited™.",
-      "link": "https://announcements.asx.com.au/asxpdf/20261127/pdf/0774zl1023pfpc.pdf",
-      "publication": "announcements.asx.com.au",
-      "date": "2026-12-27T00:00:00+00:00",
+      "title": "In 2027, the hardest part of remediation will be the fix itself",
+      "desc": "AI is accelerating the discovery of software flaws, but fixing them inside interconnected dependencies and rapidly growing AI model supply chains will pose the real challenge for security teams in 2027.",
+      "link": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/",
+      "publication": "CyberScoop",
+      "date": "2026-12-29T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 22.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Kinatico Cyber Incident: Personal Information of 320 Individuals Accessed After AI-Agent Activity",
-      "desc": "An Australian technology company with operations across Australia and New Zealand is investigating a cybersecurity incident involving unauthorised access to personal information held within one of its legacy software platforms.",
-      "link": "https://www.threatintel.co.nz/kinatico-cyber-incident-personal-information-of-320-individuals-accessed-after-ai-agent-activity/",
-      "publication": "threatintel.co.nz",
-      "date": "2026-12-27T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 22.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Kinatico Closes Its Cyber Probe and Brings Cited Back Online",
-      "desc": "Key Takeaways Kinatico has closed its investigation into the cyber incident that hit Cited, with no extra impacts found since the 27 November announcement. Cited is back online, and no other Kinatico solutions were affected.",
-      "link": "https://stockwirex.com/asx-stock-news/tech-ai/kyp-kinatico-cyber-incident-investigation-december-2026/",
-      "publication": "stockwirex.com",
-      "date": "2026-12-27T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 22.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "desc": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "publication": "TechCrunch",
-      "date": "2026-12-27T17:00:00+00:00",
-      "cat": "AI Security",
-      "score": 22.2,
+      "score": 22.0,
       "sources": 1,
       "angle": ""
     },
@@ -156,7 +79,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-28T16:59:13+00:00",
       "cat": "AI Security",
-      "score": 20.6,
+      "score": 16.0,
       "sources": 1,
       "angle": ""
     },
@@ -167,7 +90,40 @@
       "publication": "Dark Reading",
       "date": "2026-12-28T14:00:00+00:00",
       "cat": "AI Security",
-      "score": 20.2,
+      "score": 15.0,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "desc": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "publication": "TechCrunch",
+      "date": "2026-12-28T20:33:01+00:00",
+      "cat": "Industry",
+      "score": 12.2,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "desc": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "publication": "Ars Technica",
+      "date": "2026-12-28T13:00:38+00:00",
+      "cat": "Industry",
+      "score": 11.6,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "desc": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "publication": "Wired",
+      "date": "2026-12-28T11:00:00+00:00",
+      "cat": "Industry",
+      "score": 11.0,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +136,7 @@
       "publication": "MIT News",
       "date": "2026-12-24T11:40:00-05:00",
       "cat": "",
-      "score": 7.5,
+      "score": 7.3,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
