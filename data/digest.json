@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:30:21.175974+00:00",
+  "updated": "2026-12-29T20:53:56.099907+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-29T17:37:06+00:00",
       "cat": "AI Security",
-      "score": 31.0,
+      "score": 30.9,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "Wired",
       "date": "2026-12-29T10:00:00+00:00",
       "cat": "AI Security",
-      "score": 30.5,
+      "score": 30.4,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,18 @@
       "publication": "Dark Reading",
       "date": "2026-12-29T14:30:00+00:00",
       "cat": "AI Security",
-      "score": 25.0,
+      "score": 24.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "desc": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "publication": "TechCrunch",
+      "date": "2026-12-29T20:15:00+00:00",
+      "cat": "Industry",
+      "score": 16.8,
       "sources": 1,
       "angle": ""
     },
@@ -44,18 +55,7 @@
       "publication": "Wired",
       "date": "2026-12-29T11:00:00+00:00",
       "cat": "Industry",
-      "score": 15.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "desc": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "publication": "TechCrunch",
-      "date": "2026-12-29T16:05:00+00:00",
-      "cat": "Industry",
-      "score": 15.5,
+      "score": 15.7,
       "sources": 1,
       "angle": ""
     }
@@ -68,7 +68,7 @@
       "publication": "Wired",
       "date": "2026-12-28T10:00:00+00:00",
       "cat": "AI Security",
-      "score": 22.5,
+      "score": 22.4,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-29T17:34:19+00:00",
       "cat": "AI Security",
-      "score": 21.0,
+      "score": 20.9,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +90,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-28T22:30:28+00:00",
       "cat": "AI Security",
-      "score": 19.7,
+      "score": 19.5,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,18 @@
       "publication": "CyberScoop",
       "date": "2026-12-29T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 18.8,
+      "score": 18.7,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "desc": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "publication": "TechCrunch",
+      "date": "2026-12-29T16:05:00+00:00",
+      "cat": "Industry",
+      "score": 15.4,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +123,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-29T15:45:00+00:00",
       "cat": "Industry",
-      "score": 15.4,
+      "score": 15.3,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +134,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-28T16:59:13+00:00",
       "cat": "AI Security",
-      "score": 12.8,
+      "score": 12.7,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +145,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-28T14:00:00+00:00",
       "cat": "AI Security",
-      "score": 11.8,
+      "score": 11.7,
       "sources": 1,
       "angle": ""
     },
@@ -145,7 +156,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-28T21:27:00+00:00",
       "cat": "Industry",
-      "score": 9.3,
+      "score": 9.2,
       "sources": 1,
       "angle": ""
     },
@@ -156,18 +167,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-28T20:33:01+00:00",
       "cat": "Industry",
-      "score": 9.0,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "2026 was the year that AI changed security forever",
-      "desc": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "publication": "Ars Technica",
-      "date": "2026-12-28T13:00:38+00:00",
-      "cat": "Industry",
-      "score": 8.5,
+      "score": 8.9,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +180,7 @@
       "publication": "MIT News",
       "date": "2026-12-24T11:40:00-05:00",
       "cat": "",
-      "score": 7.1,
+      "score": 7.0,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
