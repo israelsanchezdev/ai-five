@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T20:21:09.118035+00:00",
+  "updated": "2026-12-30T22:09:07.987008+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -10,17 +10,6 @@
       "link": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
       "publication": "CyberScoop",
       "date": "2026-12-29T17:37:06+00:00",
-      "cat": "AI Security",
-      "score": 23.1,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "The Worst Hacks of 2026",
-      "desc": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
-      "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-      "publication": "Wired",
-      "date": "2026-12-29T10:00:00+00:00",
       "cat": "AI Security",
       "score": 22.5,
       "sources": 1,
@@ -33,7 +22,18 @@
       "publication": "CyberScoop",
       "date": "2026-12-30T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 18.9,
+      "score": 18.3,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "desc": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "publication": "Dark Reading",
+      "date": "2026-12-29T14:30:00+00:00",
+      "cat": "AI Security",
+      "score": 16.4,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "Wired",
       "date": "2026-12-30T11:00:00+00:00",
       "cat": "Industry",
-      "score": 15.9,
+      "score": 15.3,
       "sources": 1,
       "angle": ""
     },
@@ -55,23 +55,12 @@
       "publication": "TechCrunch",
       "date": "2026-12-30T15:27:00+00:00",
       "cat": "Industry",
-      "score": 15.4,
+      "score": 14.8,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
-    {
-      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
-      "desc": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
-      "publication": "Dark Reading",
-      "date": "2026-12-29T14:30:00+00:00",
-      "cat": "AI Security",
-      "score": 17.0,
-      "sources": 1,
-      "angle": ""
-    },
     {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "desc": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
@@ -79,7 +68,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-29T23:23:56+00:00",
       "cat": "AI Security",
-      "score": 15.0,
+      "score": 14.4,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +79,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-29T17:34:19+00:00",
       "cat": "AI Security",
-      "score": 13.1,
+      "score": 12.5,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +90,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-29T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 10.9,
+      "score": 10.3,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +101,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-30T02:00:00+00:00",
       "cat": "Industry",
-      "score": 10.9,
+      "score": 10.3,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +112,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-30T00:02:26+00:00",
       "cat": "Industry",
-      "score": 10.2,
+      "score": 9.6,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +123,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-29T20:15:00+00:00",
       "cat": "Industry",
-      "score": 9.0,
+      "score": 8.4,
       "sources": 1,
       "angle": ""
     },
@@ -145,7 +134,7 @@
       "publication": "Wired",
       "date": "2026-12-29T11:00:00+00:00",
       "cat": "Industry",
-      "score": 7.9,
+      "score": 7.3,
       "sources": 1,
       "angle": ""
     },
@@ -156,7 +145,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-29T16:05:00+00:00",
       "cat": "Industry",
-      "score": 7.6,
+      "score": 7.0,
       "sources": 1,
       "angle": ""
     },
@@ -167,7 +156,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-29T15:45:00+00:00",
       "cat": "Industry",
-      "score": 7.5,
+      "score": 6.9,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +169,7 @@
       "publication": "MIT News",
       "date": "2026-12-24T11:40:00-05:00",
       "cat": "",
-      "score": 6.5,
+      "score": 6.4,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
