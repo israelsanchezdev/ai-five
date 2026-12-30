@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:43:18.905111+00:00",
+  "updated": "2026-12-30T07:57:08.497685+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-29T17:37:06+00:00",
       "cat": "AI Security",
-      "score": 29.6,
+      "score": 27.2,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "Wired",
       "date": "2026-12-29T10:00:00+00:00",
       "cat": "AI Security",
-      "score": 29.1,
+      "score": 26.7,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,18 @@
       "publication": "Dark Reading",
       "date": "2026-12-29T14:30:00+00:00",
       "cat": "AI Security",
-      "score": 23.6,
+      "score": 21.2,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+      "desc": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+      "publication": "Dark Reading",
+      "date": "2026-12-30T02:00:00+00:00",
+      "cat": "Industry",
+      "score": 15.0,
       "sources": 1,
       "angle": ""
     },
@@ -44,18 +55,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-30T00:02:26+00:00",
       "cat": "Industry",
-      "score": 16.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "desc": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "publication": "TechCrunch",
-      "date": "2026-12-29T20:15:00+00:00",
-      "cat": "Industry",
-      "score": 15.5,
+      "score": 14.4,
       "sources": 1,
       "angle": ""
     }
@@ -68,7 +68,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-29T23:23:56+00:00",
       "cat": "AI Security",
-      "score": 21.6,
+      "score": 19.1,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-29T17:34:19+00:00",
       "cat": "AI Security",
-      "score": 19.6,
+      "score": 17.2,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +90,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-28T22:30:28+00:00",
       "cat": "AI Security",
-      "score": 18.3,
+      "score": 15.9,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,18 @@
       "publication": "CyberScoop",
       "date": "2026-12-29T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 17.4,
+      "score": 15.0,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "desc": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "publication": "TechCrunch",
+      "date": "2026-12-29T20:15:00+00:00",
+      "cat": "Industry",
+      "score": 13.1,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +123,7 @@
       "publication": "Wired",
       "date": "2026-12-29T11:00:00+00:00",
       "cat": "Industry",
-      "score": 14.4,
+      "score": 12.0,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +134,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-29T16:05:00+00:00",
       "cat": "Industry",
-      "score": 14.1,
+      "score": 11.7,
       "sources": 1,
       "angle": ""
     },
@@ -134,29 +145,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-29T15:45:00+00:00",
       "cat": "Industry",
-      "score": 14.0,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Google is putting crypto-cracking guardrails on Gemini",
-      "desc": "Google is restricting how its newest Gemini models can be used against the cryptography that protects most of the internet.",
-      "link": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
-      "publication": "CyberScoop",
-      "date": "2026-12-28T16:59:13+00:00",
-      "cat": "AI Security",
-      "score": 11.4,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
-      "desc": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
-      "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
-      "publication": "Dark Reading",
-      "date": "2026-12-28T14:00:00+00:00",
-      "cat": "AI Security",
-      "score": 10.4,
+      "score": 11.6,
       "sources": 1,
       "angle": ""
     },
@@ -167,7 +156,18 @@
       "publication": "TechCrunch",
       "date": "2026-12-28T21:27:00+00:00",
       "cat": "Industry",
-      "score": 7.9,
+      "score": 5.5,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "desc": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "publication": "TechCrunch",
+      "date": "2026-12-28T20:33:01+00:00",
+      "cat": "Industry",
+      "score": 5.2,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +180,7 @@
       "publication": "MIT News",
       "date": "2026-12-24T11:40:00-05:00",
       "cat": "",
-      "score": 7.0,
+      "score": 6.8,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
