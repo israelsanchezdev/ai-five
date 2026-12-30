@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:53:56.099907+00:00",
+  "updated": "2026-12-30T00:43:18.905111+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-29T17:37:06+00:00",
       "cat": "AI Security",
-      "score": 30.9,
+      "score": 29.6,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "Wired",
       "date": "2026-12-29T10:00:00+00:00",
       "cat": "AI Security",
-      "score": 30.4,
+      "score": 29.1,
       "sources": 1,
       "angle": ""
     },
@@ -33,42 +33,42 @@
       "publication": "Dark Reading",
       "date": "2026-12-29T14:30:00+00:00",
       "cat": "AI Security",
-      "score": 24.9,
+      "score": 23.6,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "desc": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "desc": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "publication": "TechCrunch",
-      "date": "2026-12-29T20:15:00+00:00",
+      "date": "2026-12-30T00:02:26+00:00",
       "cat": "Industry",
       "score": 16.8,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "Get Ready for AI in Your Brain",
-      "desc": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "publication": "Wired",
-      "date": "2026-12-29T11:00:00+00:00",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "desc": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "publication": "TechCrunch",
+      "date": "2026-12-29T20:15:00+00:00",
       "cat": "Industry",
-      "score": 15.7,
+      "score": 15.5,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
     {
-      "title": "The Most Dangerous People on the Internet in 2026",
-      "desc": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
-      "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
-      "publication": "Wired",
-      "date": "2026-12-28T10:00:00+00:00",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "desc": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "publication": "TechCrunch",
+      "date": "2026-12-29T23:23:56+00:00",
       "cat": "AI Security",
-      "score": 22.4,
+      "score": 21.6,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-29T17:34:19+00:00",
       "cat": "AI Security",
-      "score": 20.9,
+      "score": 19.6,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +90,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-28T22:30:28+00:00",
       "cat": "AI Security",
-      "score": 19.5,
+      "score": 18.3,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,18 @@
       "publication": "CyberScoop",
       "date": "2026-12-29T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 18.7,
+      "score": 17.4,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Get Ready for AI in Your Brain",
+      "desc": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "publication": "Wired",
+      "date": "2026-12-29T11:00:00+00:00",
+      "cat": "Industry",
+      "score": 14.4,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +123,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-29T16:05:00+00:00",
       "cat": "Industry",
-      "score": 15.4,
+      "score": 14.1,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +134,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-29T15:45:00+00:00",
       "cat": "Industry",
-      "score": 15.3,
+      "score": 14.0,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +145,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-28T16:59:13+00:00",
       "cat": "AI Security",
-      "score": 12.7,
+      "score": 11.4,
       "sources": 1,
       "angle": ""
     },
@@ -145,7 +156,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-28T14:00:00+00:00",
       "cat": "AI Security",
-      "score": 11.7,
+      "score": 10.4,
       "sources": 1,
       "angle": ""
     },
@@ -156,18 +167,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-28T21:27:00+00:00",
       "cat": "Industry",
-      "score": 9.2,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "desc": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "publication": "TechCrunch",
-      "date": "2026-12-28T20:33:01+00:00",
-      "cat": "Industry",
-      "score": 8.9,
+      "score": 7.9,
       "sources": 1,
       "angle": ""
     }
