@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T07:57:08.497685+00:00",
+  "updated": "2026-12-30T12:14:19.491684+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-29T17:37:06+00:00",
       "cat": "AI Security",
-      "score": 27.2,
+      "score": 25.8,
       "sources": 1,
       "angle": ""
     },
@@ -22,18 +22,29 @@
       "publication": "Wired",
       "date": "2026-12-29T10:00:00+00:00",
       "cat": "AI Security",
-      "score": 26.7,
+      "score": 25.3,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
-      "desc": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
-      "publication": "Dark Reading",
-      "date": "2026-12-29T14:30:00+00:00",
+      "title": "How AI can help federal cyber defenders outpace adversaries",
+      "desc": "Federal security teams can use AI to piece together evidence across fragmented systems, helping agencies contain AI-enabled intrusions quickly without unnecessarily shutting down critical government services.",
+      "link": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/",
+      "publication": "CyberScoop",
+      "date": "2026-12-30T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 21.2,
+      "score": 21.6,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "desc": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "publication": "Wired",
+      "date": "2026-12-30T11:00:00+00:00",
+      "cat": "Industry",
+      "score": 18.6,
       "sources": 1,
       "angle": ""
     },
@@ -44,23 +55,23 @@
       "publication": "Dark Reading",
       "date": "2026-12-30T02:00:00+00:00",
       "cat": "Industry",
-      "score": 15.0,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "desc": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "publication": "TechCrunch",
-      "date": "2026-12-30T00:02:26+00:00",
-      "cat": "Industry",
-      "score": 14.4,
+      "score": 13.6,
       "sources": 1,
       "angle": ""
     }
   ],
   "pool": [
+    {
+      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "desc": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "publication": "Dark Reading",
+      "date": "2026-12-29T14:30:00+00:00",
+      "cat": "AI Security",
+      "score": 19.8,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "desc": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
@@ -68,7 +79,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-29T23:23:56+00:00",
       "cat": "AI Security",
-      "score": 19.1,
+      "score": 17.7,
       "sources": 1,
       "angle": ""
     },
@@ -79,18 +90,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-29T17:34:19+00:00",
       "cat": "AI Security",
-      "score": 17.2,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "desc": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "publication": "TechCrunch",
-      "date": "2026-12-28T22:30:28+00:00",
-      "cat": "AI Security",
-      "score": 15.9,
+      "score": 15.8,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,18 @@
       "publication": "CyberScoop",
       "date": "2026-12-29T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 15.0,
+      "score": 13.6,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "desc": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "publication": "TechCrunch",
+      "date": "2026-12-30T00:02:26+00:00",
+      "cat": "Industry",
+      "score": 12.9,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +123,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-29T20:15:00+00:00",
       "cat": "Industry",
-      "score": 13.1,
+      "score": 11.7,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +134,7 @@
       "publication": "Wired",
       "date": "2026-12-29T11:00:00+00:00",
       "cat": "Industry",
-      "score": 12.0,
+      "score": 10.6,
       "sources": 1,
       "angle": ""
     },
@@ -134,7 +145,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-29T16:05:00+00:00",
       "cat": "Industry",
-      "score": 11.7,
+      "score": 10.3,
       "sources": 1,
       "angle": ""
     },
@@ -145,29 +156,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-29T15:45:00+00:00",
       "cat": "Industry",
-      "score": 11.6,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Can a word-guessing game keep AI under control?",
-      "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "publication": "TechCrunch",
-      "date": "2026-12-28T21:27:00+00:00",
-      "cat": "Industry",
-      "score": 5.5,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "desc": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "publication": "TechCrunch",
-      "date": "2026-12-28T20:33:01+00:00",
-      "cat": "Industry",
-      "score": 5.2,
+      "score": 10.2,
       "sources": 1,
       "angle": ""
     }
@@ -180,7 +169,7 @@
       "publication": "MIT News",
       "date": "2026-12-24T11:40:00-05:00",
       "cat": "",
-      "score": 6.8,
+      "score": 6.7,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
