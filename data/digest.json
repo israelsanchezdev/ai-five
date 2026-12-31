@@ -1,28 +1,50 @@
 {
-  "updated": "2026-12-31T18:58:57.148604+00:00",
+  "updated": "2026-12-31T20:16:11.793182+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
     {
-      "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
-      "desc": "AI has compressed vulnerability weaponization from 60 days to under an hour, turning aging, unpatchable legacy hardware—and the delayed shift to post-quantum encryption—into the defining cyber risk of the era",
-      "link": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed/",
-      "publication": "CyberScoop",
-      "date": "2026-12-31T11:00:00+00:00",
+      "title": "Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware",
+      "desc": "A Russian-language operator used the Agentic Offensive Framework to replace ROM, game-mod, and software downloads with malware. Censys traced the campaign through files left on the operator’s server.",
+      "link": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+      "publication": "censys.com",
+      "date": "2026-12-31T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 24.3,
+      "score": 28.2,
       "sources": 1,
       "angle": ""
     },
     {
-      "title": "The Good News: Cybersecurity's Bright Spots in 2026",
-      "desc": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
-      "publication": "Dark Reading",
-      "date": "2026-12-31T14:00:00+00:00",
+      "title": "Vimm’s Lair downloads taken offline after hacker turns ROMs into malware",
+      "desc": "Vimm’s Lair, one of the internet’s oldest ROM sites, has disabled downloads after hackers replaced its game files with malware on December 21.",
+      "link": "https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/",
+      "publication": "dexerto.com",
+      "date": "2026-12-31T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 20.3,
+      "score": 28.2,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Crédit Mutuel Arkéa annonce avoir été victime d’une attaque",
+      "desc": "Le Crédit Mutuel Arkéa annonce avoir été victime d’une attaque ayant permis la réalisation d’opérations frauduleuses.",
+      "link": "https://www.cm-arkea.com/arkea/banque/assurances/pa_38367/fr/credit-mutuel-arkea-annonce-avoir-ete-victime-d-une-attaque",
+      "publication": "cm-arkea.com",
+      "date": "2026-12-31T00:00:00+00:00",
+      "cat": "Industry",
+      "score": 23.2,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "desc": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "publication": "TechCrunch",
+      "date": "2026-12-31T19:27:58+00:00",
+      "cat": "Industry",
+      "score": 16.7,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +55,42 @@
       "publication": "TechCrunch",
       "date": "2026-12-31T18:30:00+00:00",
       "cat": "Model Releases",
-      "score": 16.8,
+      "score": 16.4,
+      "sources": 1,
+      "angle": ""
+    }
+  ],
+  "pool": [
+    {
+      "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
+      "desc": "AI has compressed vulnerability weaponization from 60 days to under an hour, turning aging, unpatchable legacy hardware—and the delayed shift to post-quantum encryption—into the defining cyber risk of the era",
+      "link": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed/",
+      "publication": "CyberScoop",
+      "date": "2026-12-31T11:00:00+00:00",
+      "cat": "AI Security",
+      "score": 23.9,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "Vimm's Lair: News",
+      "desc": "On December 21 Vimm's Lair was targeted by a cyberattack using generative AI. The attacker placed a virus on the server and redirected all downloads in the Emulation Lair and The Vault to serve it.",
+      "link": "https://vimm.net/news",
+      "publication": "vimm.net",
+      "date": "2026-12-31T00:00:00+00:00",
+      "cat": "AI Security",
+      "score": 23.2,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+      "desc": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+      "publication": "Dark Reading",
+      "date": "2026-12-31T14:00:00+00:00",
+      "cat": "AI Security",
+      "score": 19.9,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +101,7 @@
       "publication": "Wired",
       "date": "2026-12-31T11:00:00+00:00",
       "cat": "Industry",
-      "score": 16.3,
+      "score": 15.9,
       "sources": 1,
       "angle": ""
     },
@@ -55,12 +112,10 @@
       "publication": "Wired",
       "date": "2026-12-31T10:30:00+00:00",
       "cat": "Industry",
-      "score": 16.2,
+      "score": 15.7,
       "sources": 1,
       "angle": ""
-    }
-  ],
-  "pool": [
+    },
     {
       "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
       "desc": "",
@@ -68,7 +123,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-31T14:30:54+00:00",
       "cat": "Industry",
-      "score": 15.5,
+      "score": 15.1,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +134,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-30T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 11.3,
+      "score": 10.9,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +145,7 @@
       "publication": "Wired",
       "date": "2026-12-30T11:00:00+00:00",
       "cat": "Industry",
-      "score": 8.3,
+      "score": 7.9,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +156,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-30T15:27:00+00:00",
       "cat": "Industry",
-      "score": 7.8,
+      "score": 7.4,
       "sources": 1,
       "angle": ""
     }
