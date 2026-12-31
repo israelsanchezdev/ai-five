@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T18:49:44.486846+00:00",
+  "updated": "2026-12-31T18:58:57.148604+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-31T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 24.4,
+      "score": 24.3,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-31T14:00:00+00:00",
       "cat": "AI Security",
-      "score": 20.4,
+      "score": 20.3,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-31T18:30:00+00:00",
       "cat": "Model Releases",
-      "score": 16.9,
+      "score": 16.8,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "Wired",
       "date": "2026-12-31T11:00:00+00:00",
       "cat": "Industry",
-      "score": 16.4,
+      "score": 16.3,
       "sources": 1,
       "angle": ""
     },
@@ -68,7 +68,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-31T14:30:54+00:00",
       "cat": "Industry",
-      "score": 15.6,
+      "score": 15.5,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-30T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 11.4,
+      "score": 11.3,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +90,7 @@
       "publication": "Wired",
       "date": "2026-12-30T11:00:00+00:00",
       "cat": "Industry",
-      "score": 8.4,
+      "score": 8.3,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-30T15:27:00+00:00",
       "cat": "Industry",
-      "score": 7.9,
+      "score": 7.8,
       "sources": 1,
       "angle": ""
     }
