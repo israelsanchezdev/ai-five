@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T12:14:01.763546+00:00",
+  "updated": "2026-12-31T18:49:44.486846+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,29 @@
       "publication": "CyberScoop",
       "date": "2026-12-31T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 26.6,
+      "score": 24.4,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+      "desc": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+      "publication": "Dark Reading",
+      "date": "2026-12-31T14:00:00+00:00",
+      "cat": "AI Security",
+      "score": 20.4,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "desc": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "publication": "TechCrunch",
+      "date": "2026-12-31T18:30:00+00:00",
+      "cat": "Model Releases",
+      "score": 16.9,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +44,7 @@
       "publication": "Wired",
       "date": "2026-12-31T11:00:00+00:00",
       "cat": "Industry",
-      "score": 18.6,
+      "score": 16.4,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +55,20 @@
       "publication": "Wired",
       "date": "2026-12-31T10:30:00+00:00",
       "cat": "Industry",
-      "score": 18.4,
+      "score": 16.2,
+      "sources": 1,
+      "angle": ""
+    }
+  ],
+  "pool": [
+    {
+      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "desc": "",
+      "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+      "publication": "Dark Reading",
+      "date": "2026-12-31T14:30:54+00:00",
+      "cat": "Industry",
+      "score": 15.6,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +79,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-30T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 13.6,
+      "score": 11.4,
       "sources": 1,
       "angle": ""
     },
@@ -55,12 +90,10 @@
       "publication": "Wired",
       "date": "2026-12-30T11:00:00+00:00",
       "cat": "Industry",
-      "score": 10.6,
+      "score": 8.4,
       "sources": 1,
       "angle": ""
-    }
-  ],
-  "pool": [
+    },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "desc": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
@@ -68,36 +101,12 @@
       "publication": "TechCrunch",
       "date": "2026-12-30T15:27:00+00:00",
       "cat": "Industry",
-      "score": 10.1,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
-      "desc": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
-      "publication": "Dark Reading",
-      "date": "2026-12-30T02:00:00+00:00",
-      "cat": "Industry",
-      "score": 5.6,
+      "score": 7.9,
       "sources": 1,
       "angle": ""
     }
   ],
-  "good": [
-    {
-      "title": "MIT at COP31: Progress beyond the negotiating table",
-      "desc": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
-      "link": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
-      "publication": "MIT News",
-      "date": "2026-12-24T11:40:00-05:00",
-      "cat": "",
-      "score": 6.1,
-      "sources": 1,
-      "angle": "",
-      "topic": "Climate"
-    }
-  ],
+  "good": [],
   "good_pool": [],
   "feeds": {
     "ok": [
