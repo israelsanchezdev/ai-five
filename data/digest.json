@@ -1,17 +1,28 @@
 {
-  "updated": "2026-12-31T02:46:02.384423+00:00",
+  "updated": "2026-12-31T11:03:04.765967+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
     {
-      "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
-      "desc": "Attackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said.",
-      "link": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+      "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
+      "desc": "AI has compressed vulnerability weaponization from 60 days to under an hour, turning aging, unpatchable legacy hardware—and the delayed shift to post-quantum encryption—into the defining cyber risk of the era",
+      "link": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed/",
       "publication": "CyberScoop",
-      "date": "2026-12-29T17:37:06+00:00",
+      "date": "2026-12-31T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 21.0,
+      "score": 27.0,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "desc": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "publication": "Wired",
+      "date": "2026-12-31T10:30:00+00:00",
+      "cat": "Industry",
+      "score": 18.8,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +33,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-30T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 16.7,
+      "score": 14.0,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +44,7 @@
       "publication": "Wired",
       "date": "2026-12-30T11:00:00+00:00",
       "cat": "Industry",
-      "score": 13.7,
+      "score": 11.0,
       "sources": 1,
       "angle": ""
     },
@@ -44,10 +55,12 @@
       "publication": "TechCrunch",
       "date": "2026-12-30T15:27:00+00:00",
       "cat": "Industry",
-      "score": 13.2,
+      "score": 10.5,
       "sources": 1,
       "angle": ""
-    },
+    }
+  ],
+  "pool": [
     {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "desc": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
@@ -55,20 +68,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-29T23:23:56+00:00",
       "cat": "AI Security",
-      "score": 12.9,
-      "sources": 1,
-      "angle": ""
-    }
-  ],
-  "pool": [
-    {
-      "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
-      "desc": "As cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s deleting the data.",
-      "link": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
-      "publication": "CyberScoop",
-      "date": "2026-12-29T17:34:19+00:00",
-      "cat": "AI Security",
-      "score": 10.9,
+      "score": 10.1,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-30T02:00:00+00:00",
       "cat": "Industry",
-      "score": 8.7,
+      "score": 6.0,
       "sources": 1,
       "angle": ""
     },
@@ -89,39 +89,6 @@
       "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "publication": "TechCrunch",
       "date": "2026-12-30T00:02:26+00:00",
-      "cat": "Industry",
-      "score": 8.1,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "desc": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "publication": "TechCrunch",
-      "date": "2026-12-29T20:15:00+00:00",
-      "cat": "Industry",
-      "score": 6.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "desc": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "publication": "TechCrunch",
-      "date": "2026-12-29T16:05:00+00:00",
-      "cat": "Industry",
-      "score": 5.4,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "desc": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "publication": "TechCrunch",
-      "date": "2026-12-29T15:45:00+00:00",
       "cat": "Industry",
       "score": 5.3,
       "sources": 1,
@@ -136,7 +103,7 @@
       "publication": "MIT News",
       "date": "2026-12-24T11:40:00-05:00",
       "cat": "",
-      "score": 6.3,
+      "score": 6.1,
       "sources": 1,
       "angle": "",
       "topic": "Climate"
