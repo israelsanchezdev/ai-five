@@ -1,66 +1,9 @@
 {
-  "updated": "2027-01-01T08:26:27.036554+00:00",
+  "updated": "2027-01-01T12:14:00.615917+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
-    {
-      "title": "Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware",
-      "desc": "A Russian-language operator used the Agentic Offensive Framework to replace ROM, game-mod, and software downloads with malware. Censys traced the campaign through files left on the operator’s server.",
-      "link": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
-      "publication": "censys.com",
-      "date": "2026-12-31T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 24.2,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Vimm’s Lair downloads taken offline after hacker turns ROMs into malware",
-      "desc": "Vimm’s Lair, one of the internet’s oldest ROM sites, has disabled downloads after hackers replaced its game files with malware on December 21.",
-      "link": "https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/",
-      "publication": "dexerto.com",
-      "date": "2026-12-31T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 24.2,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Crédit Mutuel Arkéa annonce avoir été victime d’une attaque",
-      "desc": "Le Crédit Mutuel Arkéa annonce avoir été victime d’une attaque ayant permis la réalisation d’opérations frauduleuses.",
-      "link": "https://www.cm-arkea.com/arkea/banque/assurances/pa_38367/fr/credit-mutuel-arkea-annonce-avoir-ete-victime-d-une-attaque",
-      "publication": "cm-arkea.com",
-      "date": "2026-12-31T00:00:00+00:00",
-      "cat": "Industry",
-      "score": 19.2,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "AI is coming up with math that even experts find strange",
-      "desc": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "publication": "TechCrunch",
-      "date": "2026-12-31T19:27:58+00:00",
-      "cat": "Industry",
-      "score": 12.7,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "desc": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "publication": "TechCrunch",
-      "date": "2026-12-31T18:30:00+00:00",
-      "cat": "Model Releases",
-      "score": 12.4,
-      "sources": 1,
-      "angle": ""
-    }
-  ],
-  "pool": [
     {
       "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
       "desc": "AI has compressed vulnerability weaponization from 60 days to under an hour, turning aging, unpatchable legacy hardware—and the delayed shift to post-quantum encryption—into the defining cyber risk of the era",
@@ -68,18 +11,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-31T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 19.9,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "Vimm's Lair: News",
-      "desc": "On December 21 Vimm's Lair was targeted by a cyberattack using generative AI. The attacker placed a virus on the server and redirected all downloads in the Emulation Lair and The Vault to serve it.",
-      "link": "https://vimm.net/news",
-      "publication": "vimm.net",
-      "date": "2026-12-31T00:00:00+00:00",
-      "cat": "AI Security",
-      "score": 19.2,
+      "score": 18.6,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +22,29 @@
       "publication": "Dark Reading",
       "date": "2026-12-31T14:00:00+00:00",
       "cat": "AI Security",
-      "score": 15.9,
+      "score": 14.6,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "desc": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "publication": "TechCrunch",
+      "date": "2026-12-31T19:27:58+00:00",
+      "cat": "Industry",
+      "score": 11.4,
+      "sources": 1,
+      "angle": ""
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "desc": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "publication": "TechCrunch",
+      "date": "2026-12-31T18:30:00+00:00",
+      "cat": "Model Releases",
+      "score": 11.1,
       "sources": 1,
       "angle": ""
     },
@@ -101,10 +55,12 @@
       "publication": "Wired",
       "date": "2026-12-31T11:00:00+00:00",
       "cat": "Industry",
-      "score": 11.9,
+      "score": 10.6,
       "sources": 1,
       "angle": ""
-    },
+    }
+  ],
+  "pool": [
     {
       "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
       "desc": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
@@ -112,7 +68,7 @@
       "publication": "Wired",
       "date": "2026-12-31T10:30:00+00:00",
       "cat": "Industry",
-      "score": 11.7,
+      "score": 10.4,
       "sources": 1,
       "angle": ""
     },
@@ -123,7 +79,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-31T14:30:54+00:00",
       "cat": "Industry",
-      "score": 11.0,
+      "score": 9.8,
       "sources": 1,
       "angle": ""
     }
