@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T20:38:32.644084+00:00",
+  "updated": "2027-01-01T00:42:25.262091+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
@@ -11,7 +11,7 @@
       "publication": "censys.com",
       "date": "2026-12-31T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 28.1,
+      "score": 26.8,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +22,7 @@
       "publication": "dexerto.com",
       "date": "2026-12-31T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 28.1,
+      "score": 26.8,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +33,7 @@
       "publication": "cm-arkea.com",
       "date": "2026-12-31T00:00:00+00:00",
       "cat": "Industry",
-      "score": 23.1,
+      "score": 21.8,
       "sources": 1,
       "angle": ""
     },
@@ -44,7 +44,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-31T19:27:58+00:00",
       "cat": "Industry",
-      "score": 16.6,
+      "score": 15.3,
       "sources": 1,
       "angle": ""
     },
@@ -55,7 +55,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-31T18:30:00+00:00",
       "cat": "Model Releases",
-      "score": 16.3,
+      "score": 14.9,
       "sources": 1,
       "angle": ""
     }
@@ -68,7 +68,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-31T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 23.8,
+      "score": 22.4,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +79,7 @@
       "publication": "vimm.net",
       "date": "2026-12-31T00:00:00+00:00",
       "cat": "AI Security",
-      "score": 23.1,
+      "score": 21.8,
       "sources": 1,
       "angle": ""
     },
@@ -90,7 +90,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-31T14:00:00+00:00",
       "cat": "AI Security",
-      "score": 19.8,
+      "score": 18.4,
       "sources": 1,
       "angle": ""
     },
@@ -101,7 +101,7 @@
       "publication": "Wired",
       "date": "2026-12-31T11:00:00+00:00",
       "cat": "Industry",
-      "score": 15.8,
+      "score": 14.4,
       "sources": 1,
       "angle": ""
     },
@@ -112,7 +112,7 @@
       "publication": "Wired",
       "date": "2026-12-31T10:30:00+00:00",
       "cat": "Industry",
-      "score": 15.6,
+      "score": 14.3,
       "sources": 1,
       "angle": ""
     },
@@ -123,29 +123,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-31T14:30:54+00:00",
       "cat": "Industry",
-      "score": 15.0,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "How AI can help federal cyber defenders outpace adversaries",
-      "desc": "Federal security teams can use AI to piece together evidence across fragmented systems, helping agencies contain AI-enabled intrusions quickly without unnecessarily shutting down critical government services.",
-      "link": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/",
-      "publication": "CyberScoop",
-      "date": "2026-12-30T11:00:00+00:00",
-      "cat": "AI Security",
-      "score": 10.8,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "desc": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "publication": "Wired",
-      "date": "2026-12-30T11:00:00+00:00",
-      "cat": "Industry",
-      "score": 7.8,
+      "score": 13.6,
       "sources": 1,
       "angle": ""
     },
@@ -156,7 +134,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-30T15:27:00+00:00",
       "cat": "Industry",
-      "score": 7.3,
+      "score": 5.9,
       "sources": 1,
       "angle": ""
     }
