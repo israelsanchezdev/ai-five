@@ -1,9 +1,20 @@
 {
-  "updated": "2027-01-01T17:29:10.407722+00:00",
+  "updated": "2027-01-01T18:59:52.586461+00:00",
   "news_window_hours": 36,
   "hook": "",
   "hook_for": "",
   "top5": [
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "desc": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "publication": "TechCrunch",
+      "date": "2027-01-01T18:00:00+00:00",
+      "cat": "Industry",
+      "score": 16.7,
+      "sources": 1,
+      "angle": ""
+    },
     {
       "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
       "desc": "AI has compressed vulnerability weaponization from 60 days to under an hour, turning aging, unpatchable legacy hardware—and the delayed shift to post-quantum encryption—into the defining cyber risk of the era",
@@ -11,7 +22,7 @@
       "publication": "CyberScoop",
       "date": "2026-12-31T11:00:00+00:00",
       "cat": "AI Security",
-      "score": 16.8,
+      "score": 16.3,
       "sources": 1,
       "angle": ""
     },
@@ -22,7 +33,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-31T14:00:00+00:00",
       "cat": "AI Security",
-      "score": 12.8,
+      "score": 12.3,
       "sources": 1,
       "angle": ""
     },
@@ -33,7 +44,7 @@
       "publication": "TechCrunch",
       "date": "2026-12-31T19:27:58+00:00",
       "cat": "Industry",
-      "score": 9.7,
+      "score": 9.2,
       "sources": 1,
       "angle": ""
     },
@@ -44,17 +55,6 @@
       "publication": "TechCrunch",
       "date": "2026-12-31T18:30:00+00:00",
       "cat": "Model Releases",
-      "score": 9.3,
-      "sources": 1,
-      "angle": ""
-    },
-    {
-      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-      "desc": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-      "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-      "publication": "Wired",
-      "date": "2026-12-31T11:00:00+00:00",
-      "cat": "Industry",
       "score": 8.8,
       "sources": 1,
       "angle": ""
@@ -62,13 +62,24 @@
   ],
   "pool": [
     {
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "desc": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+      "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "publication": "Wired",
+      "date": "2026-12-31T11:00:00+00:00",
+      "cat": "Industry",
+      "score": 8.3,
+      "sources": 1,
+      "angle": ""
+    },
+    {
       "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
       "desc": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
       "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
       "publication": "Wired",
       "date": "2026-12-31T10:30:00+00:00",
       "cat": "Industry",
-      "score": 8.7,
+      "score": 8.2,
       "sources": 1,
       "angle": ""
     },
@@ -79,7 +90,7 @@
       "publication": "Dark Reading",
       "date": "2026-12-31T14:30:54+00:00",
       "cat": "Industry",
-      "score": 8.0,
+      "score": 7.5,
       "sources": 1,
       "angle": ""
     }
